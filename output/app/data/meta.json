@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-11-29",
   "boards": [
     {
       "category": "academic",
@@ -25,15 +25,7 @@
       "id": "notice-04f9a84e582c",
       "name": "IT대학 자율학부 · 학부 공지사항",
       "saved": 49,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": "2026-12-31",
-          "kind": "new",
-          "postId": "knu-it-it1790050032:729",
-          "title": "2026학년도 2학기 군입대 휴학원 수기접수 안내(26.11.25~12.31)"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032"
     },
     {
@@ -59,8 +51,37 @@
       "collected": true,
       "id": "notice-f5bf5684020e",
       "name": "간호학과 · 학부 공지사항",
-      "saved": 110,
-      "today": [],
+      "saved": 113,
+      "today": [
+        {
+          "date": "2026-11-28",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-nurse-nur1624533209:5114",
+          "title": "[강북삼성병원] 2027년 제4기 「널스지니어스」 모집 안내"
+        },
+        {
+          "date": "2026-11-28",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-nurse-nur1624533209:5115",
+          "title": "고려대학교 안산병원 [2027 예비간호사를 위한 임상현장 적응역량 향상과정] 모집 안내"
+        },
+        {
+          "date": "2026-11-28",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-nurse-nur1624533209:5116",
+          "title": "[고대안암병원] 「예비간호사를 위한 임상현장 적응역량 향상과정」참가자 모집 안내"
+        },
+        {
+          "date": "2026-11-25",
+          "deadline": "2026-11-30",
+          "kind": "deadline",
+          "postId": "knu-nurse-nur1624533209:5110",
+          "title": "2026년도 '스트레스 관리법' 특강 개최"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209"
     },
     {
@@ -105,15 +126,7 @@
       "id": "notice-a6afbe817dd2",
       "name": "경영학부 · 학부 공지사항",
       "saved": 80,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-kbiz-kbi1623370557:5908",
-          "title": "겨울방학 중 학부사무실 국가근로 장학생 선발 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/kbiz/sub.htm?nav_code=kbi1623370557"
     },
     {
@@ -185,36 +198,7 @@
       "id": "notice-f3ba4290e5dd",
       "name": "국악학과 · 공지사항",
       "saved": 61,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": "2027-01-05",
-          "kind": "new",
-          "postId": "knu-kmusic-kmu1622609949:1572",
-          "title": "2026학년도 2학기 대학원 학위논문 심사 합격자 원문파일 제출 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-kmusic-kmu1622609949:1569",
-          "title": "2026학년도 2학기 응급처치 및 심폐소생술 실습 결과 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-kmusic-kmu1622609949:1570",
-          "title": "2027학년도 1학기 연계전공 이수대상자 선발 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-kmusic-kmu1622609949:1571",
-          "title": "2027학년도 1학기 융합전공 이수대상자 선발 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/kmusic/sub.htm?nav_code=kmu1622609949"
     },
     {
@@ -225,53 +209,11 @@
       "saved": 98,
       "today": [
         {
-          "date": "2026-11-27",
-          "deadline": "2027-01-04",
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:327",
-          "title": "(~1.4)★2026년 2차 임용대비 특강(1월 7일) 신청 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": "2027-01-04",
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:328",
-          "title": "(~1.4)★임용시험(국어 2차) 심층면접 지도 특강 신청 안내★"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:322",
-          "title": "2026학년도 2학기 대학원 학위논문 심사 합격자 원문파일 제출 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:323",
-          "title": "＜학과사무실 운영 관련 안내(11/27(금))>"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:324",
-          "title": "정전계획(생물관 등 3개동) 알림"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:325",
-          "title": "(11.28) 사범대학 건물 일시 폐쇄"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:326",
-          "title": "(~11.30.)★12월 2일 수요일 14-17시 국어교육과 수업 시연 문제풀이 임용특강(2차 대비) 신청 안내★"
+          "date": "2026-11-24",
+          "deadline": "2026-11-30",
+          "kind": "deadline",
+          "postId": "knu-koredu-kor1622459695:319",
+          "title": "(~11.30)2026 예비교원을 위한 AI융합교육 워크숍 with Google 운영 안내 및 홍보"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/koredu/sub.htm?nav_code=kor1622459695"
@@ -381,15 +323,7 @@
       "id": "notice-30f51dd33791",
       "name": "동물생명공학과 · 공지사항",
       "saved": 31,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-anibiotech-ani1622629991:1211",
-          "title": "2026학년도 2학기 대학원 학위논문 심사 합격자 원문 파일 제출 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/anibiotech/sub.htm?nav_code=ani1622629991"
     },
     {
@@ -407,22 +341,7 @@
       "id": "notice-ddfc5b2ca163",
       "name": "로봇공학과 · 공지사항",
       "saved": 183,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": "2027-01-05",
-          "kind": "new",
-          "postId": "knu-robot-rob1623632307:903",
-          "title": "[대학원] 2026학년도 2학기 학위논문(완성논문) 표절예방 검증 프로그램 결과 제출 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-robot-rob1623632307:901",
-          "title": "[대학원] 2026학년도 2학기 대학원 학위논문 심사 합격자 원문파일 제출 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?nav_code=rob1623632307"
     },
     {
@@ -440,15 +359,7 @@
       "id": "notice-956827a355a7",
       "name": "문헌정보학과 · 학부공지사항",
       "saved": 53,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-lis-lis1622460108:1210",
-          "title": "2026학년도 사회과학대학 문헌정보학과 콜로키움(특강) 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/lis/sub.htm?nav_code=lis1622460108"
     },
     {
@@ -466,15 +377,7 @@
       "id": "notice-f4ac509b75c4",
       "name": "물리학과 · 공지사항",
       "saved": 158,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-physics-phy1645592197:4833",
-          "title": "2026학년도 2학기 대학원 학위논문 심사 합격자 원문파일 제출 안내(저작권 동의시 제출할 서류 없음/조건부동의 및 비동의 학생만 1월15일(금)까지 학과사무실로 서류 제출하여 주시기 바랍니다.)"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/physics/sub.htm?nav_code=phy1645592197"
     },
     {
@@ -528,7 +431,15 @@
       "id": "notice-2ae1ca96e3de",
       "name": "사범대학 · 공지사항",
       "saved": 45,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-11-26",
+          "deadline": "2026-11-30",
+          "kind": "deadline",
+          "postId": "knu-education-edu1623200393:434",
+          "title": "[미래교육센터] 2026 예비교원을 위한 AI 융합교육 워크숍 with Google 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/education/sub.htm?nav_code=edu1623200393"
     },
     {
@@ -573,15 +484,7 @@
       "id": "notice-8b73f625639c",
       "name": "산림생태보호학과 · 공지사항",
       "saved": 40,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-fore-for1622704960:526",
-          "title": "2027년 1학기 농림축산식품부(청년창업농장학금)장학생 선발공고"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/fore/sub.htm?nav_code=for1622704960"
     },
     {
@@ -680,7 +583,15 @@
       "id": "notice-472ae4378387",
       "name": "수학과 · 공지사항",
       "saved": 2867,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-11-25",
+          "deadline": "2026-11-30",
+          "kind": "deadline",
+          "postId": "knu-math-mat1623029308:3494",
+          "title": "[학부-교직] 2026 예비교원을 위한 AI융합교육 워크숍 with Google 운영 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/math/sub.htm?nav_code=mat1623029308"
     },
     {
@@ -700,18 +611,11 @@
       "saved": 82,
       "today": [
         {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-mobility-mob1692863999:492",
-          "title": "[대학원공지]2026학년도 2학기 대학원 학위논문 심사 합격자 원문파일 제출 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-mobility-mob1692863999:493",
-          "title": "융합전공(AI미래모빌리티 융합전공) 관련 추가 안내"
+          "date": "2026-11-26",
+          "deadline": "2026-11-30",
+          "kind": "deadline",
+          "postId": "knu-mobility-mob1692863999:491",
+          "title": "[앵커사업] 2026학년도 동계 글로벌 역량강화 프로그램 중복지원자 지원 철회 안내"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/mobility/sub.htm?nav_code=mob1692863999"
@@ -722,15 +626,7 @@
       "id": "notice-cc19e513d407",
       "name": "스마트생물산업기계공학과 · 공지사항",
       "saved": 52,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-bime-bim1622180687:1441",
-          "title": "2026학년도 동계방학 교내 근로장학생 선발"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/bime/sub.htm?nav_code=bim1622180687"
     },
     {
@@ -829,7 +725,15 @@
       "id": "notice-6b16f01d1a75",
       "name": "식품자원경제학과 · 공지사항",
       "saved": 74,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-11-25",
+          "deadline": "2026-11-30",
+          "kind": "deadline",
+          "postId": "knu-knuagec-knu1623134126:3272",
+          "title": "[글로컬대학사업 연구중점학과] 대학원생 및 학·석사연계과정생 생활장학금 지원계획"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/knuagec/sub.htm?nav_code=knu1623134126"
     },
     {
@@ -928,15 +832,7 @@
       "id": "notice-3834483dc081",
       "name": "원예과학과 · 공지사항",
       "saved": 44,
-      "today": [
-        {
-          "date": "2026-11-25",
-          "deadline": "2026-12-01",
-          "kind": "deadline",
-          "postId": "knu-horti-hor1622609861:1695",
-          "title": "2026학년도 동계방학 교내 근로장학생 신청 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/horti/sub.htm?nav_code=hor1622609861"
     },
     {
@@ -980,8 +876,16 @@
       "collected": true,
       "id": "notice-7dfeec322405",
       "name": "응용화학공학부 · 공지사항",
-      "saved": 91,
-      "today": [],
+      "saved": 92,
+      "today": [
+        {
+          "date": "2026-11-28",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-knuce-knu1762850029:422",
+          "title": "[건설산업교육원] 플랜트산업 전문인력 양성과정(화공, 환경) 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/knuce/sub.htm?nav_code=knu1762850029"
     },
     {
@@ -999,22 +903,7 @@
       "id": "notice-e1ec1bf0eb87",
       "name": "의생명융합공학과 · 공지사항",
       "saved": 172,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": "2027-01-05",
-          "kind": "new",
-          "postId": "knu-bcst2-bcs1611061294:903",
-          "title": "[대학원] 2026학년도 2학기 학위논문(완성논문) 표절예방 검증 프로그램 결과 제출 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-bcst2-bcs1611061294:902",
-          "title": "[대학원] 2026학년도 2학기 대학원 학위논문 심사 합격자 원문파일 제출 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?nav_code=bcs1611061294"
     },
     {
@@ -1023,15 +912,7 @@
       "id": "notice-a363da417a07",
       "name": "의학과 · 공지",
       "saved": 111,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-med-notice001:25991",
-          "title": "(대학원) 2026 KNU NEXT BK21 성과포럼 개최 안내"
-        }
-      ],
+      "today": [],
       "url": "http://med.knu.ac.kr/pages/sub.htm?nav_code=knu1670583748"
     },
     {
@@ -1040,15 +921,7 @@
       "id": "notice-b34ee1a00417",
       "name": "인공지능시스템학과 · 공지사항",
       "saved": 169,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-computer-sub6_1_a:29539",
-          "title": "2026년 하반기 안전교육 미이수자 확인 및 안전교육 이수 방법 안내 (2026.11.27. 기준)"
-        }
-      ],
+      "today": [],
       "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&lang=kor"
     },
     {
@@ -1129,15 +1002,7 @@
       "id": "notice-9a0b59b2a2b4",
       "name": "자율미래인재학부 · 공지사항",
       "saved": 33,
-      "today": [
-        {
-          "date": "2026-11-24",
-          "deadline": "2026-12-01",
-          "kind": "deadline",
-          "postId": "knu-sofi-sof1741566884:578",
-          "title": "★2026학년도 동계방학 교내 근로장학생 신청 및 선발 일정 안내★"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/sofi/sub.htm?nav_code=sof1741566884"
     },
     {
@@ -1164,29 +1029,7 @@
       "id": "notice-df44dd8507c1",
       "name": "전자공학부 · 공지사항",
       "saved": 324,
-      "today": [
-        {
-          "date": "2026-11-28",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-see-notice:105906",
-          "title": "[김대현 교수] 2026년 1학기 지도교수 상담 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-see-notice:105904",
-          "title": "[김민영 교수] 2026학년도 2학기 지도교수 상담 공지-12월 7일(월)"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-see-notice:105905",
-          "title": "[이경운 교수] 운영체제 연구실 27학년도 학부연구생 모집"
-        }
-      ],
+      "today": [],
       "url": "https://see.knu.ac.kr/content/board/notice.html"
     },
     {
@@ -1231,7 +1074,15 @@
       "id": "notice-b8ebd17a5dca",
       "name": "정치외교학과 · 학부 공지사항",
       "saved": 46,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-06-26",
+          "deadline": "2026-11-30",
+          "kind": "deadline",
+          "postId": "knu-politics-pol1614071864:1023",
+          "title": "2026년 이영환장학기금 지원사업 \"국내 학술대회 발표자 장학금\" 신청 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/politics/sub.htm?nav_code=pol1614071864"
     },
     {
@@ -1248,8 +1099,37 @@
       "collected": true,
       "id": "notice-6b04da14aae1",
       "name": "중어중문학과 · 공지사항",
-      "saved": 109,
-      "today": [],
+      "saved": 113,
+      "today": [
+        {
+          "date": "2026-11-27",
+          "deadline": "2026-11-30",
+          "kind": "new",
+          "postId": "knu-chinese-notice:13704",
+          "title": "2026 예비교원을 위한 AI융합교육 워크숍 with Google 운영 안내 및 홍보 협조 요청"
+        },
+        {
+          "date": "2026-11-27",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-chinese-notice:13705",
+          "title": "2027학년도 1학기 농어촌희망재단 청년창업농장학생 선발 안내"
+        },
+        {
+          "date": "2026-11-27",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-chinese-notice:13706",
+          "title": "2026학년도 동계방학 교내 근로장학생 학생 신청 안내"
+        },
+        {
+          "date": "2026-11-27",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-chinese-notice:13707",
+          "title": "2026년 국립대학육성사업 동계 영어집중프로그램(KELP) 안내"
+        }
+      ],
       "url": "https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice"
     },
     {
@@ -1366,22 +1246,7 @@
       "id": "notice-7414782e7dbb",
       "name": "치의학과 · 공지사항",
       "saved": 154,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-dent-k1news:4589",
-          "title": "[대학원혁신] 2026 KNU NEXT BK21 성과포럼 개최 및 전시장 운영 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-dent-k1news:4590",
-          "title": "2027년 1월 대학원생 마음건강증진캠프 수요조사"
-        }
-      ],
+      "today": [],
       "url": "https://dent.knu.ac.kr/sub/board.html?bid=k1news"
     },
     {
@@ -1390,15 +1255,7 @@
       "id": "notice-fefffa32e24c",
       "name": "컴퓨터학부 · 공지사항",
       "saved": 169,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-computer-sub6_1_a:29539",
-          "title": "2026년 하반기 안전교육 미이수자 확인 및 안전교육 이수 방법 안내 (2026.11.27. 기준)"
-        }
-      ],
+      "today": [],
       "url": "https://computer.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&lang=kor"
     },
     {
@@ -1443,15 +1300,7 @@
       "id": "notice-d13e4abb0470",
       "name": "해양학전공 · 공지사항",
       "saved": 59,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-ocean-oce1623632597:1601",
-          "title": "[대학원] 2026학년도 2학기 대학원 학위논문 심사 합격자 원문파일 제출 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/ocean/sub.htm?nav_code=oce1623632597"
     },
     {
@@ -1460,15 +1309,7 @@
       "id": "notice-4a41e1328a3e",
       "name": "행정학부 · 공지사항",
       "saved": 122,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-puad-pua1623029519:4111",
-          "title": "[장학] 2027학년도 1학기 농어촌희망재단 청년창업농장학생 선발 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/puad/sub.htm?nav_code=pua1623029519"
     },
     {
@@ -1504,15 +1345,7 @@
       "id": "notice-101538fb6a8e",
       "name": "환경공학과 · 학부 공지사항",
       "saved": 44,
-      "today": [
-        {
-          "date": "2026-11-27",
-          "deadline": "2026-12-01",
-          "kind": "new",
-          "postId": "knu-env-env1624500229:1140",
-          "title": "[안내] 대구공공시설관리공단 현장실습 모집(3명)"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/env/sub.htm?nav_code=env1624500229"
     },
     {
@@ -1539,7 +1372,15 @@
       "id": "notice-aibootcamp",
       "name": "AI부트캠프 · 알림",
       "saved": 12,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-11-23",
+          "deadline": "2026-12-02",
+          "kind": "deadline",
+          "postId": "knu-aibootcamp-notices:2026-11-23-winter-internship-recruitment",
+          "title": "2026 동계 첨단분야 인턴십(현장실습) 참여학생을 모집합니다"
+        }
+      ],
       "url": "https://aibootcamp.knu.ac.kr/notices/"
     },
     {
@@ -1572,2931 +1413,109 @@
   ],
   "cafes": [
     {
-      "days": [
-        {
-          "date": "2026-11-23",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "백미밥",
-                "홍합탕",
-                "안동찜닭",
-                "당근라페샐러드",
-                "연두부&양념장",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-24",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "백미밥",
-                "소고기감자국",
-                "청양짜장소스★",
-                "군만두&파절이★",
-                "초코스모어토스트",
-                "배추무침/깍두기"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-25",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "귀리밥",
-                "부추계란국",
-                "고추장불고기★",
-                "들기름쫄면",
-                "이색나물&비빔고추장",
-                "열무김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-26",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "비트밥",
-                "부대찌개★",
-                "청양순살크림찜닭★",
-                "춘권튀김&소스",
-                "감자샐러드&모닝빵",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-27",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "백미밥",
-                "꽃게탕",
-                "돈육김치찜★",
-                "샐러드파스타",
-                "고구마맛탕",
-                "깍두기"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-28",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-46",
-      "menuFrom": "2026-11-23",
+      "menuFrom": null,
       "name": "GP감꽃 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=46"
     },
     {
-      "days": [
-        {
-          "date": "2026-11-23",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "순두부백탕",
-                "안동식매콤찜닭",
-                "한식잡채★",
-                "들깨고사리볶음",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "들깨미역국",
-                "바베큐폭찹★",
-                "햄오믈렛★",
-                "숙주나물무침",
-                "직접담근김치",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-24",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "청양초된장찌개",
-                "오삼불고기★",
-                "야채튀김&초간장",
-                "시금치나물무침",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "콩가루우거지국",
-                "깐풍기",
-                "쫄짜장면★",
-                "해파리냉채",
-                "직접담근김치",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-25",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "피홍합탕",
-                "생선까스&타르타르",
-                "순대매콤볶음★",
-                "오리엔탈샐러드",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "냉이무국",
-                "수육★",
-                "비빔막국수",
-                "상추&쌈장",
-                "직접담근김치",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-26",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "재첩국",
-                "인절미탕수육★",
-                "양념물어묵",
-                "청양초미역줄기볶음",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "만두국★",
-                "함박스테이크&소스★",
-                "나폴리탄파스타★",
-                "콘슬로우",
-                "직접담근김치",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-27",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "육개장",
-                "간장치킨",
-                "베이컨감자채볶음★",
-                "파송송무우생채",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "콩나물국",
-                "돈육스테이크소스볶음★",
-                "단호박튀김&초간장",
-                "브로컬리숙회&초고추장",
-                "직접담근김치",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-28",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-85",
-      "menuFrom": "2026-11-23",
+      "menuFrom": null,
       "name": "공학관 교직원 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=85"
     },
     {
-      "days": [
-        {
-          "date": "2026-11-23",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "육회비빔밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "통다리살오븐구이&매콤볶음밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "산더미오리주물럭(2인)"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "등심돈가스&제육볶음★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "참치덮밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "불고기바베큐덮밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "따로소고기국밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순두부찌개정식★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "대패삼겹즉석떡볶이(2인)★"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이돈육양념찜★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "꼬마부대찌개★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "뚝배기알밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈뚝배기알밥"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이비빔밥&된장찌개"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "뚝배기치즈김치볶음밥"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면"
-              ],
-              "price": 3000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면&밥"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면★"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "최루탄라면"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": "10:00~14:30",
-              "label": "중식",
-              "menu": [
-                "최루탄라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "등심돈가스&제육볶음★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "따로소고기국밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "순두부찌개정식★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "육회비빔밥",
-                "17:00~1900"
-              ],
-              "price": 6500
-            }
-          ],
-          "hours": "10:00~14:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-24",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "쟁반수육★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치킨난반&매콤볶음밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "돼지고기김치구이(2인)★"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "등심돈가스&스프★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "땡초우동&주먹밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치킨마요/매운치킨마요"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "따로소고기국밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "된장찌개정식"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "삼겹살김치전골(2인)★"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이돈육양념찜★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "꼬마부대찌개★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "뚝배기알밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈뚝배기알밥"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이비빔밥&된장찌개"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "불고기치즈뚝배기★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면"
-              ],
-              "price": 3000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면&밥"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면★"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "최루탄라면"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": "10:00~14:30",
-              "label": "중식",
-              "menu": [
-                "최루탄라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "등심돈가스&스프★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "따로소고기국밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "땡초우동&주먹밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "불고기치즈뚝배기★",
-                "17:00~1900"
-              ],
-              "price": 5500
-            }
-          ],
-          "hours": "10:00~14:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-25",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "육회비빔밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "통다리살오븐구이&매콤볶음밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "산더미오리주물럭(2인)"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "등심돈가스&제육볶음★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "참치덮밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고기듬뿍잡채밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "특돼지국밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순두부찌개정식★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "대패삼겹즉석떡볶이(2인)★"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이돈육양념찜★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "꼬마부대찌개★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "뚝배기알밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈뚝배기알밥"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이비빔밥&된장찌개"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "뚝배기치즈김치볶음밥"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면"
-              ],
-              "price": 3000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면&밥"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면★"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "최루탄라면"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": "10:00~14:30",
-              "label": "중식",
-              "menu": [
-                "최루탄라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "등심돈가스&스프★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "특돼지국밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "양푼이돈육양념찜"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "통다리살오븐구이&매콤볶음밥",
-                "17:00~1900"
-              ],
-              "price": 6500
-            }
-          ],
-          "hours": "10:00~14:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-26",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "쟁반수육★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치킨난반&매콤볶음밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "돼지고기김치구이(2인)★"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "등심돈가스&스프★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "땡초우동&주먹밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "훈제오리덮밥"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "특돼지국밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "된장찌개정식"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "삼겹살김치전골(2인)★"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이돈육양념찜★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "꼬마부대찌개★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "뚝배기알밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈뚝배기알밥"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이비빔밥&된장찌개"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "불고기치즈뚝배기★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면"
-              ],
-              "price": 3000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면&밥"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면★"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "최루탄라면"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": "10:00~14:30",
-              "label": "중식",
-              "menu": [
-                "최루탄라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "등심돈가스&스프★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "특돼지국밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "꼬마삼겹김치찌개★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "훈제오리덮밥",
-                "17:00~1900"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "10:00~14:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-27",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "육회비빔밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "통다리살오븐구이&매콤볶음밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "산더미오리주물럭(2인)"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "등심돈가스&제육볶음★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "참치덮밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "오므라이스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "특돼지국밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순두부찌개정식★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "대패삼겹즉석떡볶이(2인)★"
-              ],
-              "price": 12000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이돈육양념찜★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "꼬마부대찌개★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "뚝배기알밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈뚝배기알밥"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "양푼이비빔밥&된장찌개"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "뚝배기치즈김치볶음밥"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면"
-              ],
-              "price": 3000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "떡라면&밥"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면★"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "만두라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "최루탄라면"
-              ],
-              "price": 3500
-            },
-            {
-              "head": 1,
-              "hours": "10:00~14:30",
-              "label": "중식",
-              "menu": [
-                "최루탄라면&밥★"
-              ],
-              "price": 4000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "등심돈가스&스프★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "특돼지국밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "양푼이비빔밥&된장찌개"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "뚝배기치즈김치볶음밥",
-                "17:00~1900"
-              ],
-              "price": 5500
-            }
-          ],
-          "hours": "10:00~14:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-28",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-86",
-      "menuFrom": "2026-11-23",
+      "menuFrom": null,
       "name": "공학관 학생 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=86"
     },
     {
-      "days": [
-        {
-          "date": "2026-11-23",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "흰밥",
-                "순두부김치국",
-                "뿌링클치킨",
-                "&요거소스",
-                "토마토미트파스타★",
-                "블루베리샐러드",
-                "깍두기"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-24",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "흰밥",
-                "황태백짬뽕",
-                "치즈콩불★",
-                "갈릭김떡만강정★",
-                "닭가슴살겨자냉채",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-25",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "꼬막미역영양밥",
-                "*양념장",
-                "유부장국",
-                "들깨백닭볶음",
-                "마라떡볶이",
-                "꽃맛살샐러드",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-26",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "흰밥",
-                "소고기무국",
-                "바베큐제육불고기★",
-                "유자꿔바로우★",
-                "쫄자장",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-27",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "마늘볶음밥",
-                "피쉬볼어묵탕",
-                "칠리크랩",
-                "알떡함박스테이크★",
-                "&데미그라스소스",
-                "양념청경채찜",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-28",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-bokji",
-      "menuFrom": "2026-11-23",
+      "menuFrom": null,
       "name": "복지관 교직원 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=36"
     },
     {
-      "days": [
-        {
-          "date": "2026-11-23",
-          "groups": [
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "감자수제비버섯크림뇨끼★",
-                "닭강정",
-                "흰밥",
-                "두부된장국",
-                "배추김치"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "중국식계란볶음밥",
-                "해물짬뽕★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "불고기비빔밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "바지락순두부국",
-                "버섯불고기",
-                "캠핑소세지볶음★",
-                "청경채무생채",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-24",
-          "groups": [
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "얼큰토마토국물파스타",
-                "트리플함박★",
-                "흰밥",
-                "콩나물국",
-                "배추김치"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "마라탕",
-                "꿔바로우★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "육회비빔밥"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "다슬기국",
-                "고추장불고기★",
-                "새우까스&칠리소스",
-                "치커리오이무침",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-25",
-          "groups": [
-            {
-              "head": 3,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치킨스테이크갈릭파스타",
-                "꼬마부시브래드",
-                "(11:00~13:",
-                "흰밥",
-                "계란양파국",
-                "배추김치"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕새우메밀소바",
-                "대왕유부초밥"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "닭가슴살비빔밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "동태무국",
-                "치즈닭갈비",
-                "물만두강정★",
-                "염다시마&브로콜리",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "13:00~17:00",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-26",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "삼계솥밥",
-                "흰밥",
-                "감자다시마국",
-                "배추김치"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "수육★&메밀막국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "오삼비빔밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "나가사끼짬뽕★",
-                "숯불제육불고기★",
-                "야채고로케&케찹",
-                "냉면야채초무침",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-27",
-          "groups": [
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "김치함박스테이크★",
-                "핫도그★",
-                "흰밥",
-                "어묵무국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "대파갈비살덮밥",
-                "캐플주스"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "제육치즈돌솥★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "만둣국★",
-                "훈제오리볶음우동",
-                "감자스팸볶음★",
-                "마카로니과일샐러드",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-28",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-35",
-      "menuFrom": "2026-11-23",
+      "menuFrom": null,
       "name": "정보센터 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=35"
     },
     {
-      "days": [
-        {
-          "date": "2026-11-23",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "흰밥",
-                "모듬어묵국",
-                "순살뿌링클치킨",
-                "두부양념구이",
-                "참깨비빔우동",
-                "초코바",
-                "배추김치"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 3,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "닭다리나가사키",
-                "짬뽕&",
-                "떡갈비납작밥★",
-                "흰밥",
-                "두부된장국",
-                "배추김치"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "참치비빔밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:30",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:30",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-24",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "(大)떡만두국밥★",
-                "함박스테이크★*",
-                "브라운소스",
-                "양파초무침",
-                "요구르트",
-                "깍두기"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 4,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "알리고치즈감자",
-                "바베큐조림★",
-                "&크로와상",
-                "&샐러드",
-                "흰밥",
-                "들깨미역국",
-                "배추김치"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "육회비빔밥"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:30",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:30",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-25",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "미니우동",
-                "북성로불고기덮밥★",
-                "캐플주스",
-                "배추김치"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "콩불냄비★&",
-                "갈비만두★",
-                "흰밥",
-                "콩가루배추국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "닭불고기비빔밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:30",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:30",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-26",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "흰밥",
-                "소고기무국",
-                "들깨백닭볶음",
-                "소떡소떡꼬치구이★",
-                "야채비빔만두★",
-                "크리스피롤",
-                "배추김치"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "핫바베큐치밥",
-                "흰밥",
-                "수제비국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "불고기비빔밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:00",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-27",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "콩나물국",
-                "참치베이컨볶음밥★",
-                "와플&메이플시럽",
-                "요구르트",
-                "배추김치"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "불고기파스타",
-                "&마늘빵",
-                "흰밥",
-                "떡국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "오삼비빔밥★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:30",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:30",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-11-28",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-37",
-      "menuFrom": "2026-11-23",
+      "menuFrom": null,
       "name": "카페테리아 첨성",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=37"
     }
   ],
-  "checkedAt": "01:59",
+  "checkedAt": "02:23",
   "collection": {
-    "date": "2026-11-28",
+    "date": "2026-11-29",
     "failedBoards": [
       {
         "name": "사회학과 · 학부 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))"
+          "요청 실패: https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))"
         ],
         "source_board_id": "knu-socio-soc1622181477"
       },
       {
+        "name": "스마트모빌리티공학과 · 공지사항",
+        "reasons": [
+          "요청 실패: https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(2040 bytes read, 8200 more expected)', IncompleteRead(2040 bytes read, 8200 more expected))"
+        ],
+        "source_board_id": "knu-mobility-mob1692863999"
+      },
+      {
         "name": "원예과학과 · 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))"
+          "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))",
+          "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTQmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected))"
         ],
         "source_board_id": "knu-horti-hor1622609861"
       },
       {
-        "name": "토목공학과 · 공지사항",
+        "name": "의류학과 · 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected))",
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(2040 bytes read, 8200 more expected)', IncompleteRead(2040 bytes read, 8200 more expected))"
+          "요청 실패: https://home.knu.ac.kr/HOME/fashion/sub.htm?mode=view&mv_data=aWR4PTkyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTgxMyZ0YWJsZT1leF9iYnNfZGF0YV9mYXNoaW9uJm5hdl9jb2RlPWZhczE2MjMxMzQ0NDQmY29kZT1rSU90TU9xcm5raUomc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))"
         ],
-        "source_board_id": "knu-civil-civ1614066197"
+        "source_board_id": "knu-fashion-fas1623134444"
       },
       {
-        "name": "중어중문학과 · 공지사항",
+        "name": "토목공학과 · 공지사항",
         "reasons": [
-          "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x70965c1da7d0>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))",
+          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(10232 bytes read, 8 more expected)', IncompleteRead(10232 bytes read, 8 more expected))"
         ],
-        "source_board_id": "knu-chinese-notice"
+        "source_board_id": "knu-civil-civ1614066197"
       }
     ],
-    "lastCollectedAt": "2026-11-28T01:59:06+09:00",
+    "lastCollectedAt": "2026-11-29T02:23:54+09:00",
     "meals": {
       "todayFailed": 0,
       "todayNotCollected": 6,
@@ -4504,9 +1523,9 @@
       "total": 6
     },
     "physicalBoards": 140,
-    "todayFailed": 4,
+    "todayFailed": 5,
     "todayNotCollected": 0,
-    "todaySuccess": 136
+    "todaySuccess": 135
   },
   "departments": [
     {
@@ -6286,32 +3305,36 @@
   ],
   "issues": [
     {
-      "source": "weather",
-      "text": "요청 실패: https://api.open-meteo.com/v1/forecast?latitude=35.87028&longitude=128.59111&daily=weather_code%2Ctemperature_2m_min%2Ctemperature_2m_max%2Cprecipitation_probability_max&timezone=Asia%2FSeoul&start_date=2026-11-28&end_date=2026-11-28: HTTPSConnectionPool(host='api.open-meteo.com', port=443): Read timed out. (read timeout=10)"
-    },
-    {
       "source": "meals",
       "text": "오늘 식단은 로컬에서 아직 수집하지 않았습니다"
     },
     {
       "source": "notice-1268b7a10e0b",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-f310e00db70c",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(2040 bytes read, 8200 more expected)', IncompleteRead(2040 bytes read, 8200 more expected)) (https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
     },
     {
       "source": "notice-3834483dc081",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-3834483dc081",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTQmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected)) (https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTQmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-ad22d5b4a9e9",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/fashion/sub.htm?mode=view&mv_data=aWR4PTkyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTgxMyZ0YWJsZT1leF9iYnNfZGF0YV9mYXNoaW9uJm5hdl9jb2RlPWZhczE2MjMxMzQ0NDQmY29kZT1rSU90TU9xcm5raUomc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/fashion/sub.htm?mode=view&mv_data=aWR4PTkyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTgxMyZ0YWJsZT1leF9iYnNfZGF0YV9mYXNoaW9uJm5hdl9jb2RlPWZhczE2MjMxMzQ0NDQmY29kZT1rSU90TU9xcm5raUomc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
     },
     {
       "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(2040 bytes read, 8200 more expected)', IncompleteRead(2040 bytes read, 8200 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-6b04da14aae1",
-      "text": "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x70965c1da7d0>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)')) (https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(10232 bytes read, 8 more expected)', IncompleteRead(10232 bytes read, 8 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-ddb70636c525",
@@ -6326,15 +3349,7 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-fd04b6b6208e",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
       "source": "notice-0158c1288046",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-8d0ba20b8a78",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -6346,15 +3361,7 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-ca78d3fd3c51",
-      "text": "knu-koredu-kor1622459695:326: 본문을 온전히 읽지 못했습니다 (image-only)"
-    },
-    {
       "source": "notice-b7eb69e8405d",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-2fdcd3cab366",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -6384,10 +3391,6 @@
     {
       "source": "notice-fe90b8f3beb7",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-956827a355a7",
-      "text": "knu-lis-lis1622460108:1210: 본문을 온전히 읽지 못했습니다 (image-only)"
     },
     {
       "source": "notice-7e56cbeca2ee",
@@ -6426,10 +3429,6 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-0b9f7e3a61e0",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
       "source": "notice-f9d9ecdb1284",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -6458,10 +3457,6 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-99ea5018f469",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
       "source": "notice-7fcf94c45b4e",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -6478,15 +3473,7 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-1abc9573202c",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
       "source": "notice-f95f0e2ac40d",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-74558916c320",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -6494,15 +3481,7 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-ad22d5b4a9e9",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
       "source": "notice-ecd686f730b2",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-5c6cbaba27ab",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -6523,22 +3502,6 @@
     },
     {
       "source": "notice-e08af12e34e3",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-450caf336106",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-8b2d3f025a39",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-c4b1c79994bd",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-6b04da14aae1",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -6570,10 +3533,6 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-7414782e7dbb",
-      "text": "knu-dent-k1news:4589: 본문을 온전히 읽지 못했습니다 (image-only)"
-    },
-    {
       "source": "notice-f14e44ae5bb9",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -6595,10 +3554,6 @@
     },
     {
       "source": "notice-459a4805de72",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-5a80fc96a24d",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -6923,10 +3878,10 @@
     "status": "empty"
   },
   "weather": {
-    "max": null,
-    "min": null,
-    "rain": null,
-    "status": "failed",
-    "summary": null
+    "max": 7.3,
+    "min": 0.2,
+    "rain": 0,
+    "status": "ok",
+    "summary": "대체로 맑음"
   }
 }
