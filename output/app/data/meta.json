@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-29",
+  "asOf": "2026-11-30",
   "boards": [
     {
       "category": "academic",
@@ -53,27 +53,6 @@
       "name": "간호학과 · 학부 공지사항",
       "saved": 113,
       "today": [
-        {
-          "date": "2026-11-28",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-nurse-nur1624533209:5114",
-          "title": "[강북삼성병원] 2027년 제4기 「널스지니어스」 모집 안내"
-        },
-        {
-          "date": "2026-11-28",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-nurse-nur1624533209:5115",
-          "title": "고려대학교 안산병원 [2027 예비간호사를 위한 임상현장 적응역량 향상과정] 모집 안내"
-        },
-        {
-          "date": "2026-11-28",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-nurse-nur1624533209:5116",
-          "title": "[고대안암병원] 「예비간호사를 위한 임상현장 적응역량 향상과정」참가자 모집 안내"
-        },
         {
           "date": "2026-11-25",
           "deadline": "2026-11-30",
@@ -832,7 +811,15 @@
       "id": "notice-3834483dc081",
       "name": "원예과학과 · 공지사항",
       "saved": 44,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-11-25",
+          "deadline": "2026-12-01",
+          "kind": "deadline",
+          "postId": "knu-horti-hor1622609861:1695",
+          "title": "2026학년도 동계방학 교내 근로장학생 신청 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/horti/sub.htm?nav_code=hor1622609861"
     },
     {
@@ -877,15 +864,7 @@
       "id": "notice-7dfeec322405",
       "name": "응용화학공학부 · 공지사항",
       "saved": 92,
-      "today": [
-        {
-          "date": "2026-11-28",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-knuce-knu1762850029:422",
-          "title": "[건설산업교육원] 플랜트산업 전문인력 양성과정(화공, 환경) 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/knuce/sub.htm?nav_code=knu1762850029"
     },
     {
@@ -1002,7 +981,15 @@
       "id": "notice-9a0b59b2a2b4",
       "name": "자율미래인재학부 · 공지사항",
       "saved": 33,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-11-24",
+          "deadline": "2026-12-01",
+          "kind": "deadline",
+          "postId": "knu-sofi-sof1741566884:578",
+          "title": "★2026학년도 동계방학 교내 근로장학생 신청 및 선발 일정 안내★"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/sofi/sub.htm?nav_code=sof1741566884"
     },
     {
@@ -1028,8 +1015,16 @@
       "collected": true,
       "id": "notice-df44dd8507c1",
       "name": "전자공학부 · 공지사항",
-      "saved": 324,
-      "today": [],
+      "saved": 325,
+      "today": [
+        {
+          "date": "2026-11-29",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-see-notice:105907",
+          "title": "[공준호 교수] 2026년도 2학기 지도교수 상담 공지"
+        }
+      ],
       "url": "https://see.knu.ac.kr/content/board/notice.html"
     },
     {
@@ -1104,30 +1099,9 @@
         {
           "date": "2026-11-27",
           "deadline": "2026-11-30",
-          "kind": "new",
+          "kind": "deadline",
           "postId": "knu-chinese-notice:13704",
           "title": "2026 예비교원을 위한 AI융합교육 워크숍 with Google 운영 안내 및 홍보 협조 요청"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-chinese-notice:13705",
-          "title": "2027학년도 1학기 농어촌희망재단 청년창업농장학생 선발 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-chinese-notice:13706",
-          "title": "2026학년도 동계방학 교내 근로장학생 학생 신청 안내"
-        },
-        {
-          "date": "2026-11-27",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-chinese-notice:13707",
-          "title": "2026년 국립대학육성사업 동계 영어집중프로그램(KELP) 안내"
         }
       ],
       "url": "https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice"
@@ -1345,7 +1319,15 @@
       "id": "notice-101538fb6a8e",
       "name": "환경공학과 · 학부 공지사항",
       "saved": 44,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-11-27",
+          "deadline": "2026-12-01",
+          "kind": "deadline",
+          "postId": "knu-env-env1624500229:1140",
+          "title": "[안내] 대구공공시설관리공단 현장실습 모집(3명)"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/env/sub.htm?nav_code=env1624500229"
     },
     {
@@ -1372,15 +1354,7 @@
       "id": "notice-aibootcamp",
       "name": "AI부트캠프 · 알림",
       "saved": 12,
-      "today": [
-        {
-          "date": "2026-11-23",
-          "deadline": "2026-12-02",
-          "kind": "deadline",
-          "postId": "knu-aibootcamp-notices:2026-11-23-winter-internship-recruitment",
-          "title": "2026 동계 첨단분야 인턴십(현장실습) 참여학생을 모집합니다"
-        }
-      ],
+      "today": [],
       "url": "https://aibootcamp.knu.ac.kr/notices/"
     },
     {
@@ -1473,49 +1447,43 @@
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=37"
     }
   ],
-  "checkedAt": "02:23",
+  "checkedAt": "02:10",
   "collection": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "failedBoards": [
       {
         "name": "사회학과 · 학부 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))"
+          "요청 실패: https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))"
         ],
         "source_board_id": "knu-socio-soc1622181477"
       },
       {
         "name": "스마트모빌리티공학과 · 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(2040 bytes read, 8200 more expected)', IncompleteRead(2040 bytes read, 8200 more expected))"
+          "요청 실패: https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))"
         ],
         "source_board_id": "knu-mobility-mob1692863999"
       },
       {
         "name": "원예과학과 · 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))",
+          "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))",
           "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTQmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected))"
         ],
         "source_board_id": "knu-horti-hor1622609861"
       },
       {
-        "name": "의류학과 · 공지사항",
-        "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/fashion/sub.htm?mode=view&mv_data=aWR4PTkyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTgxMyZ0YWJsZT1leF9iYnNfZGF0YV9mYXNoaW9uJm5hdl9jb2RlPWZhczE2MjMxMzQ0NDQmY29kZT1rSU90TU9xcm5raUomc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))"
-        ],
-        "source_board_id": "knu-fashion-fas1623134444"
-      },
-      {
         "name": "토목공학과 · 공지사항",
         "reasons": [
           "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))",
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(10232 bytes read, 8 more expected)', IncompleteRead(10232 bytes read, 8 more expected))"
+          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))",
+          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected))"
         ],
         "source_board_id": "knu-civil-civ1614066197"
       }
     ],
-    "lastCollectedAt": "2026-11-29T02:23:54+09:00",
+    "lastCollectedAt": "2026-11-30T02:10:12+09:00",
     "meals": {
       "todayFailed": 0,
       "todayNotCollected": 6,
@@ -1523,9 +1491,9 @@
       "total": 6
     },
     "physicalBoards": 140,
-    "todayFailed": 5,
+    "todayFailed": 4,
     "todayNotCollected": 0,
-    "todaySuccess": 135
+    "todaySuccess": 136
   },
   "departments": [
     {
@@ -3310,23 +3278,19 @@
     },
     {
       "source": "notice-1268b7a10e0b",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/socio/sub.htm?mode=view&mv_data=aWR4PTQwMjImc3RhcnRQYWdlPTAmbGlzdE5vPTE3ODgmdGFibGU9ZXhfYmJzX2RhdGFfc29jaW8mbmF2X2NvZGU9c29jMTYyMjE4MTQ3NyZjb2RlPWNNRzFVVm91UFVlYyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-f310e00db70c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(2040 bytes read, 8200 more expected)', IncompleteRead(2040 bytes read, 8200 more expected)) (https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTQ5MyZzdGFydFBhZ2U9MCZsaXN0Tm89NDM3JnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
     },
     {
       "source": "notice-3834483dc081",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTUmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-3834483dc081",
       "text": "요청 실패: https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTQmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected)) (https://home.knu.ac.kr/HOME/horti/sub.htm?mode=view&mv_data=aWR4PTE2OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTEyOTQmdGFibGU9ZXhfYmJzX2RhdGFfaG9ydGkmbmF2X2NvZGU9aG9yMTYyMjYwOTg2MSZjb2RlPTBaVURuRkZCOUdNWiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-ad22d5b4a9e9",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/fashion/sub.htm?mode=view&mv_data=aWR4PTkyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTgxMyZ0YWJsZT1leF9iYnNfZGF0YV9mYXNoaW9uJm5hdl9jb2RlPWZhczE2MjMxMzQ0NDQmY29kZT1rSU90TU9xcm5raUomc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/fashion/sub.htm?mode=view&mv_data=aWR4PTkyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTgxMyZ0YWJsZT1leF9iYnNfZGF0YV9mYXNoaW9uJm5hdl9jb2RlPWZhczE2MjMxMzQ0NDQmY29kZT1rSU90TU9xcm5raUomc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
     },
     {
       "source": "notice-ccc3a94a1fa5",
@@ -3334,7 +3298,11 @@
     },
     {
       "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(10232 bytes read, 8 more expected)', IncompleteRead(10232 bytes read, 8 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MTEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-ccc3a94a1fa5",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMDImc3RhcnRQYWdlPTAmbGlzdE5vPTI2MDgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-ddb70636c525",
@@ -3349,7 +3317,15 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-fd04b6b6208e",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
       "source": "notice-0158c1288046",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-8d0ba20b8a78",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -3362,6 +3338,10 @@
     },
     {
       "source": "notice-b7eb69e8405d",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-2fdcd3cab366",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -3429,6 +3409,10 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-0b9f7e3a61e0",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
       "source": "notice-f9d9ecdb1284",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -3457,7 +3441,15 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-99ea5018f469",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
       "source": "notice-7fcf94c45b4e",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-16f98ec95fc6",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -3473,7 +3465,15 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-1abc9573202c",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
       "source": "notice-f95f0e2ac40d",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-74558916c320",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -3482,6 +3482,10 @@
     },
     {
       "source": "notice-ecd686f730b2",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-5c6cbaba27ab",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -3502,6 +3506,10 @@
     },
     {
       "source": "notice-e08af12e34e3",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-c4b1c79994bd",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -3554,6 +3562,10 @@
     },
     {
       "source": "notice-459a4805de72",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-5a80fc96a24d",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -3878,10 +3890,10 @@
     "status": "empty"
   },
   "weather": {
-    "max": 7.3,
-    "min": 0.2,
+    "max": 16.5,
+    "min": 0.9,
     "rain": 0,
     "status": "ok",
-    "summary": "대체로 맑음"
+    "summary": "맑음"
   }
 }
