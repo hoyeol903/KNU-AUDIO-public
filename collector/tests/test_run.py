@@ -272,10 +272,10 @@ def test_known_deadline_preserved_or_flagged_after_body_change(tmp_path):
     path = tmp_path / 'notices.json'
     collect(FixtureClient(), CHANNEL, db_path=path, max_pages=1)
     row = {k: v for k, v in load_notices(path)[0].items() if k in INPUT_FIELDS}
-    row['deadline'] = '2026-12-01'
+    row['deadline'] = '2099-12-01'
     upsert_notices([row], path=path)
     collect(FixtureClient(), CHANNEL, db_path=path, max_pages=1)
-    assert load_notices(path)[0]['deadline'] == '2026-12-01'
+    assert load_notices(path)[0]['deadline'] == '2099-12-01'
     row['body'] = '이전에 확인한 다른 원문'
     upsert_notices([row], path=path)
     report = collect(FixtureClient(), CHANNEL, db_path=path, max_pages=1)
