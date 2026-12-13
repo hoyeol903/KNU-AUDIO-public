@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-14",
   "boards": [
     {
       "category": "academic",
@@ -124,15 +124,7 @@
       "id": "notice-7ff56c3af3e0",
       "name": "고분자공학과 · 학사 공지사항",
       "saved": 113,
-      "today": [
-        {
-          "date": "2026-12-04",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-knupolymer-knu1623888520:1760",
-          "title": "2026학년도 한국대학사회봉사협의회 우수 대학생 봉사자 회장상 표창자 추천"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/knupolymer/sub.htm?nav_code=knu1623888520"
     },
     {
@@ -312,15 +304,7 @@
       "id": "notice-ddfc5b2ca163",
       "name": "로봇공학과 · 공지사항",
       "saved": 218,
-      "today": [
-        {
-          "date": "2026-12-01",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-robot-rob1623632307:910",
-          "title": "[안내] 「KNU Lab to IDEA」 참가 학생 모집 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?nav_code=rob1623632307"
     },
     {
@@ -346,8 +330,23 @@
       "collected": true,
       "id": "notice-ec96ad09ef78",
       "name": "물리교육과 · 공지사항",
-      "saved": 72,
-      "today": [],
+      "saved": 73,
+      "today": [
+        {
+          "date": "2026-12-13",
+          "deadline": "2027-01-07",
+          "kind": "new",
+          "postId": "knu-physed-phy1623371316:5057",
+          "title": "2027학년도 지방 국립대학교 전액 장학금 제도 안내"
+        },
+        {
+          "date": "2026-12-10",
+          "deadline": "2026-12-15",
+          "kind": "deadline",
+          "postId": "knu-physed-phy1623371316:5054",
+          "title": "2027학년도 1학기 수강신청 프로그램 점검을 위한 학생점검단 추천"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/physed/sub.htm?nav_code=phy1623371316"
     },
     {
@@ -858,15 +857,7 @@
       "id": "notice-e1ec1bf0eb87",
       "name": "의생명융합공학과 · 공지사항",
       "saved": 205,
-      "today": [
-        {
-          "date": "2026-12-01",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-bcst2-bcs1611061294:910",
-          "title": "[안내] 「KNU Lab to IDEA」 참가 학생 모집 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?nav_code=bcs1611061294"
     },
     {
@@ -882,13 +873,6 @@
           "kind": "deadline",
           "postId": "knu-med-notice001:26011",
           "title": "2026학년도 한국대학사회봉사협의회 우수 대학생 봉사자 회장상 표창자 추천"
-        },
-        {
-          "date": "2026-12-07",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-med-notice001:25999",
-          "title": "(대학원)『KNU Lab to IDEA(대학원생 맞춤형 사업계획서 작성 및 IR 피칭 교육)』 홍보 안내"
         }
       ],
       "url": "http://med.knu.ac.kr/pages/sub.htm?nav_code=knu1670583748"
@@ -902,31 +886,10 @@
       "today": [
         {
           "date": "2026-12-09",
-          "deadline": "2026-12-13",
-          "kind": "deadline",
-          "postId": "knu-computer-sub6_1_a:29566",
-          "title": "[중심대학]2026년도 하반기 SW마일리지 장학금 지급 대상자 및 제출자료 안내"
-        },
-        {
-          "date": "2026-12-09",
           "deadline": "2026-12-14",
           "kind": "deadline",
           "postId": "knu-computer-sub6_1_a:29564",
           "title": "[교직] 2027년 2월 및 8월 졸업예정자에 대한 교직 적성 및 인성검사(추가) 수요 조사(12/14. 14시까지)"
-        },
-        {
-          "date": "2026-12-07",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-computer-sub6_1_a:29554",
-          "title": "2027학년도 제14기 운해장학재단 장학생 모집 안내(~12. 16.)"
-        },
-        {
-          "date": "2026-12-07",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-computer-sub6_1_a:29555",
-          "title": "[2026.2학기 조기취업 출석인정] 학기말 서류 제출 안내(~12/16(수). 15시까지 제출요망)"
         },
         {
           "date": "2026-11-30",
@@ -934,13 +897,6 @@
           "kind": "deadline",
           "postId": "knu-computer-sub6_1_a:29541",
           "title": "[AI부트캠프사업단] 2026 KNU 미니 텍스코어(Mini TeX-Corps) 1박 2일 고객 탐색 창업 캠프 참가자 모집 (~12/14)"
-        },
-        {
-          "date": "2026-11-17",
-          "deadline": "2026-12-13",
-          "kind": "deadline",
-          "postId": "knu-computer-sub6_1_a:29522",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집"
         }
       ],
       "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&lang=kor"
@@ -1057,13 +1013,6 @@
           "kind": "deadline",
           "postId": "knu-see-notice:105969",
           "title": "[AI부트캠프사업단] 2026 KNU 미니 텍스코어(Mini TeX-Corps) 1박 2일 고객 탐색 창업 캠프 참가자 모집 (~12/14)"
-        },
-        {
-          "date": "2026-11-18",
-          "deadline": "2026-12-13",
-          "kind": "deadline",
-          "postId": "knu-see-notice:105858",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집"
         }
       ],
       "url": "https://see.knu.ac.kr/content/board/notice.html"
@@ -1128,15 +1077,7 @@
       "id": "notice-6b04da14aae1",
       "name": "중어중문학과 · 공지사항",
       "saved": 133,
-      "today": [
-        {
-          "date": "2026-12-10",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-chinese-notice:13717",
-          "title": "2026학년도 2학기 조기취업 출석인정 대상자 학기말 서류 제출 안내"
-        }
-      ],
+      "today": [],
       "url": "https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice"
     },
     {
@@ -1265,31 +1206,10 @@
       "today": [
         {
           "date": "2026-12-09",
-          "deadline": "2026-12-13",
-          "kind": "deadline",
-          "postId": "knu-computer-sub6_1_a:29566",
-          "title": "[중심대학]2026년도 하반기 SW마일리지 장학금 지급 대상자 및 제출자료 안내"
-        },
-        {
-          "date": "2026-12-09",
           "deadline": "2026-12-14",
           "kind": "deadline",
           "postId": "knu-computer-sub6_1_a:29564",
           "title": "[교직] 2027년 2월 및 8월 졸업예정자에 대한 교직 적성 및 인성검사(추가) 수요 조사(12/14. 14시까지)"
-        },
-        {
-          "date": "2026-12-07",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-computer-sub6_1_a:29554",
-          "title": "2027학년도 제14기 운해장학재단 장학생 모집 안내(~12. 16.)"
-        },
-        {
-          "date": "2026-12-07",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-computer-sub6_1_a:29555",
-          "title": "[2026.2학기 조기취업 출석인정] 학기말 서류 제출 안내(~12/16(수). 15시까지 제출요망)"
         },
         {
           "date": "2026-11-30",
@@ -1297,13 +1217,6 @@
           "kind": "deadline",
           "postId": "knu-computer-sub6_1_a:29541",
           "title": "[AI부트캠프사업단] 2026 KNU 미니 텍스코어(Mini TeX-Corps) 1박 2일 고객 탐색 창업 캠프 참가자 모집 (~12/14)"
-        },
-        {
-          "date": "2026-11-17",
-          "deadline": "2026-12-13",
-          "kind": "deadline",
-          "postId": "knu-computer-sub6_1_a:29522",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집"
         }
       ],
       "url": "https://computer.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&lang=kor"
@@ -1367,15 +1280,7 @@
       "id": "notice-4a41e1328a3e",
       "name": "행정학부 · 공지사항",
       "saved": 136,
-      "today": [
-        {
-          "date": "2026-12-07",
-          "deadline": "2026-12-16",
-          "kind": "deadline",
-          "postId": "knu-puad-pua1623029519:4121",
-          "title": "★PSAT★ 2026학년도 행정학부 5급 PSAT 심화 모의고사 신청 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/puad/sub.htm?nav_code=pua1623029519"
     },
     {
@@ -1539,73 +1444,11 @@
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=37"
     }
   ],
-  "checkedAt": "02:21",
+  "checkedAt": "02:03",
   "collection": {
-    "date": "2026-12-13",
-    "failedBoards": [
-      {
-        "name": "IT대학 자율학부 · 학부 공지사항",
-        "reasons": [
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mv_data=c3RhcnRQYWdlPTMwJmNvZGU9S1owY1I0OU1mdjhFJm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZ0YWJsZT1leF9iYnNfZGF0YV9pdCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9JnZpZXdfY2F0ZTM9JnZpZXdfY2F0ZTQ9JnZpZXdfY2F0ZTU9%7C%7C: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mv_data=c3RhcnRQYWdlPTMwJmNvZGU9S1owY1I0OU1mdjhFJm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZ0YWJsZT1leF9iYnNfZGF0YV9pdCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9JnZpZXdfY2F0ZTM9JnZpZXdfY2F0ZTQ9JnZpZXdfY2F0ZTU9%7C%7C",
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNyZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNyZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9",
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMiZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMiZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9",
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNSZzdGFydFBhZ2U9MCZsaXN0Tm89MTY5JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNSZzdGFydFBhZ2U9MCZsaXN0Tm89MTY5JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9",
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9",
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMyZzdGFydFBhZ2U9MCZsaXN0Tm89MTY3JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMyZzdGFydFBhZ2U9MCZsaXN0Tm89MTY3JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9",
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9",
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MCZsaXN0Tm89MTYzJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MCZsaXN0Tm89MTYzJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
-        ],
-        "source_board_id": "knu-it-it1790050032"
-      },
-      {
-        "name": "가정교육과 · 학부 공지사항",
-        "reasons": [
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250"
-        ],
-        "source_board_id": "knu-homeedu-hom1622521250"
-      },
-      {
-        "name": "간호학과 · 공지사항",
-        "reasons": [
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185"
-        ],
-        "source_board_id": "knu-nurse-nur1624533185"
-      },
-      {
-        "name": "간호학과 · 학부 공지사항",
-        "reasons": [
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209",
-          "HTTP 오류: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MTgmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MTgmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
-        ],
-        "source_board_id": "knu-nurse-nur1624533209"
-      },
-      {
-        "name": "축산학과 · 공지사항",
-        "reasons": [
-          "공지 목록 구조가 없습니다"
-        ],
-        "source_board_id": "knu-zootechny-zoo1622709676"
-      },
-      {
-        "name": "토목공학과 · 공지사항",
-        "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mv_data=c3RhcnRQYWdlPTEwJmNvZGU9Y2l0bXFyS1RZaXFlJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPSZ2aWV3X2NhdGUzPSZ2aWV3X2NhdGU0PSZ2aWV3X2NhdGU1PQ==||: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30)",
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjUmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30)",
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjQmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjQmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30)",
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjMmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30)",
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjEmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30)"
-        ],
-        "source_board_id": "knu-civil-civ1614066197"
-      },
-      {
-        "name": "한문학과 · 학부 공지사항",
-        "reasons": [
-          "공지 목록 구조가 없습니다"
-        ],
-        "source_board_id": "knu-hanmun-han1624361542"
-      }
-    ],
-    "lastCollectedAt": "2026-12-13T02:21:01+09:00",
+    "date": "2026-12-14",
+    "failedBoards": [],
+    "lastCollectedAt": "2026-12-14T02:03:39+09:00",
     "meals": {
       "todayFailed": 0,
       "todayNotCollected": 6,
@@ -1613,9 +1456,9 @@
       "total": 6
     },
     "physicalBoards": 140,
-    "todayFailed": 7,
+    "todayFailed": 0,
     "todayNotCollected": 0,
-    "todaySuccess": 133
+    "todaySuccess": 140
   },
   "departments": [
     {
@@ -3403,91 +3246,7 @@
       "text": "오늘 식단은 로컬에서 아직 수집하지 않았습니다"
     },
     {
-      "source": "notice-04f9a84e582c",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mv_data=c3RhcnRQYWdlPTMwJmNvZGU9S1owY1I0OU1mdjhFJm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZ0YWJsZT1leF9iYnNfZGF0YV9pdCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9JnZpZXdfY2F0ZTM9JnZpZXdfY2F0ZTQ9JnZpZXdfY2F0ZTU9%7C%7C: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mv_data=c3RhcnRQYWdlPTMwJmNvZGU9S1owY1I0OU1mdjhFJm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZ0YWJsZT1leF9iYnNfZGF0YV9pdCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9JnZpZXdfY2F0ZTM9JnZpZXdfY2F0ZTQ9JnZpZXdfY2F0ZTU9%7C%7C (https://home.knu.ac.kr/HOME/it/sub.htm?mv_data=c3RhcnRQYWdlPTMwJmNvZGU9S1owY1I0OU1mdjhFJm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZ0YWJsZT1leF9iYnNfZGF0YV9pdCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9JnZpZXdfY2F0ZTM9JnZpZXdfY2F0ZTQ9JnZpZXdfY2F0ZTU9||)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNyZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNyZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNyZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMiZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMiZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMiZzdGFydFBhZ2U9MCZsaXN0Tm89MTcwJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNSZzdGFydFBhZ2U9MCZsaXN0Tm89MTY5JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNSZzdGFydFBhZ2U9MCZsaXN0Tm89MTY5JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNSZzdGFydFBhZ2U9MCZsaXN0Tm89MTY5JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMyZzdGFydFBhZ2U9MCZsaXN0Tm89MTY3JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMyZzdGFydFBhZ2U9MCZsaXN0Tm89MTY3JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMyZzdGFydFBhZ2U9MCZsaXN0Tm89MTY3JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MCZsaXN0Tm89MTYzJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MCZsaXN0Tm89MTYzJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MCZsaXN0Tm89MTYzJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
       "source": "notice-7537783c05b0",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250 (https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250)"
-    },
-    {
-      "source": "notice-56d213db968e",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185 (https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185)"
-    },
-    {
-      "source": "notice-f5bf5684020e",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209 (https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209)"
-    },
-    {
-      "source": "notice-f5bf5684020e",
-      "text": "HTTP 오류: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MTgmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: 404 Client Error: Not Found for url: https://kcheck.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MTgmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MTgmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-d6c272c6c7db",
-      "text": "공지 목록 구조가 없습니다 (https://home.knu.ac.kr/HOME/zootechny/sub.htm?nav_code=zoo1622709676)"
-    },
-    {
-      "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mv_data=c3RhcnRQYWdlPTEwJmNvZGU9Y2l0bXFyS1RZaXFlJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPSZ2aWV3X2NhdGUzPSZ2aWV3X2NhdGU0PSZ2aWV3X2NhdGU1PQ==||: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30) (https://home.knu.ac.kr/HOME/civil/sub.htm?mv_data=c3RhcnRQYWdlPTEwJmNvZGU9Y2l0bXFyS1RZaXFlJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPSZ2aWV3X2NhdGUzPSZ2aWV3X2NhdGU0PSZ2aWV3X2NhdGU1PQ==||)"
-    },
-    {
-      "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjUmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjUmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjQmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjQmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjQmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjQmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjMmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjMmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjEmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Read timed out. (read timeout=30) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjEmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjEmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-3d2a3e87207a",
-      "text": "공지 목록 구조가 없습니다 (https://home.knu.ac.kr/HOME/hanmun/sub.htm?nav_code=han1624361542)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-7537783c05b0",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-56d213db968e",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -4064,10 +3823,10 @@
     "status": "failed"
   },
   "weather": {
-    "max": 7.4,
-    "min": 4.1,
-    "rain": 96,
+    "max": 7.1,
+    "min": 4.2,
+    "rain": 100,
     "status": "ok",
-    "summary": "약한 이슬비"
+    "summary": "이슬비"
   }
 }
