@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "segments": [
     {
-      "audio": "55e80a6d7ac93a780877f5503a9794e02130f1889f9e31c4bc01cc87649ed6e0.mp3",
+      "audio": "a7496b17717b0ad7436f17df08efb9a08f78c0d9d13e4c00cd12d516efe07790.mp3",
       "channel_id": "intro",
       "cues": [
         {
@@ -11,141 +11,122 @@
           "text": "안녕하세요, 좋은 아침이에요! 오늘 알아두면 좋을 학교 소식을 짧게 전해 드릴게요."
         },
         {
-          "end_sec": 16.08,
+          "end_sec": 14.568,
           "start_sec": 6.984,
-          "text": "비가 올 수 있으니 우산을 챙기고, 길이 미끄러울 수 있어 조심하세요. 아침엔 선선하니 얇은 겉옷 하나 챙기세요."
+          "text": "우산은 가방에 넣어 두고, 비가 오면 천천히 걸어 주세요. 등굣길에는 겉옷 하나 걸치면 좋아요."
         }
       ],
-      "duration_sec": 16.08,
+      "duration_sec": 14.568,
       "id": "intro",
       "items": [
         {
           "dday": null,
-          "detail": "최저 4.1° / 최고 7.4° · 비 올 확률 96%",
+          "detail": "최저 4.2° / 최고 7.1° · 비 올 확률 100%",
           "postId": null,
           "section": "날씨",
-          "title": "약한 이슬비",
+          "title": "이슬비",
           "url": null
         }
       ],
-      "script": "안녕하세요, 좋은 아침이에요! 오늘 알아두면 좋을 학교 소식을 짧게 전해 드릴게요. 비가 올 수 있으니 우산을 챙기고, 길이 미끄러울 수 있어 조심하세요. 아침엔 선선하니 얇은 겉옷 하나 챙기세요.",
+      "script": "안녕하세요, 좋은 아침이에요! 오늘 알아두면 좋을 학교 소식을 짧게 전해 드릴게요. 우산은 가방에 넣어 두고, 비가 오면 천천히 걸어 주세요. 등굣길에는 겉옷 하나 걸치면 좋아요.",
       "title": "인사·날씨"
     },
     {
-      "audio": "8e69ecdd60e85b24d5f3ebd23cd7d90c50e6a85751684125f211bd0cbf59893b.mp3",
-      "channel_id": "fe8037f5cff8cd6ede79fc52",
+      "audio": "1882bc30cfacf073ec976f360fb59a10ba428ed57d9ecbbec12776c2a9e232b8.mp3",
+      "channel_id": "c782ac6966fd0a39d186bbc9",
       "channel_ids": [
-        "notice-7ff56c3af3e0"
+        "notice-ec96ad09ef78"
       ],
       "cues": [
         {
-          "end_sec": 7.848,
+          "end_sec": 9.336,
           "start_sec": 0,
-          "text": "경북대 재학생 중 크누큐브 등록자 1명을 12월 16일 15시까지 자원봉사센터로 추천하세요."
+          "text": "2027학년도 1학기 수강신청 점검단 신청 기한은 12월 15일까지입니다. 학과사무실에서 서식 제출 가능해요."
         }
       ],
-      "duration_sec": 7.848,
-      "id": "fe8037f5cff8cd6ede79fc52",
+      "duration_sec": 9.336,
+      "id": "c782ac6966fd0a39d186bbc9",
       "items": [
         {
-          "channel_id": "notice-7ff56c3af3e0",
+          "channel_id": "notice-ec96ad09ef78",
           "dday": null,
-          "detail": "고분자공학과 · 학사 공지사항 · 2026-12-04",
-          "postId": "knu-knupolymer-knu1623888520:1760",
+          "detail": "물리교육과 · 공지사항 · 2026-12-10",
+          "postId": "knu-physed-phy1623371316:5054",
           "section": "마감 임박",
-          "title": "2026학년도 한국대학사회봉사협의회 우수 대학생 봉사자 회장상 표창자 추천",
-          "url": "https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NjAmc3RhcnRQYWdlPTEwJmxpc3RObz01NjkmdGFibGU9ZXhfYmJzX2RhdGFfa251cG9seW1lciZuYXZfY29kZT1rbnUxNjIzODg4NTIwJmNvZGU9WldMYThlNVNFdW1hJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2027학년도 1학기 수강신청 프로그램 점검을 위한 학생점검단 추천",
+          "url": "https://home.knu.ac.kr/HOME/physed/sub.htm?mode=view&mv_data=aWR4PTUwNTQmc3RhcnRQYWdlPTAmbGlzdE5vPTQ3MzAmdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2VkJm5hdl9jb2RlPXBoeTE2MjMzNzEzMTYmY29kZT1WanFOcTl2bDVYa20mc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
-          "channel_id": "notice-7ff56c3af3e0",
-          "deadline": "2026-12-16",
-          "postId": "knu-knupolymer-knu1623888520:1760",
-          "posted_at": "2026-12-04",
+          "channel_id": "notice-ec96ad09ef78",
+          "deadline": "2026-12-15",
+          "postId": "knu-physed-phy1623371316:5054",
+          "posted_at": "2026-12-10",
           "reason": "reminder",
-          "title": "2026학년도 한국대학사회봉사협의회 우수 대학생 봉사자 회장상 표창자 추천",
-          "url": "https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NjAmc3RhcnRQYWdlPTEwJmxpc3RObz01NjkmdGFibGU9ZXhfYmJzX2RhdGFfa251cG9seW1lciZuYXZfY29kZT1rbnUxNjIzODg4NTIwJmNvZGU9WldMYThlNVNFdW1hJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2027학년도 1학기 수강신청 프로그램 점검을 위한 학생점검단 추천",
+          "url": "https://home.knu.ac.kr/HOME/physed/sub.htm?mode=view&mv_data=aWR4PTUwNTQmc3RhcnRQYWdlPTAmbGlzdE5vPTQ3MzAmdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2VkJm5hdl9jb2RlPXBoeTE2MjMzNzEzMTYmY29kZT1WanFOcTl2bDVYa20mc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "경북대 재학생 중 크누큐브 등록자 1명을 12월 16일 15시까지 자원봉사센터로 추천하세요.",
-      "title": "2026학년도 한국대학사회봉사협의회 우수 대학생 봉사자 회장상 표창자 추천"
+      "script": "2027학년도 1학기 수강신청 점검단 신청 기한은 12월 15일까지입니다. 학과사무실에서 서식 제출 가능해요.",
+      "title": "2027학년도 1학기 수강신청 프로그램 점검을 위한 학생점검단 추천"
     },
     {
-      "audio": "0255a0d599d8f74d81cb08efde2b4b9bc248c4966b04a6cd383d8bb31ff213ca.mp3",
-      "channel_id": "029645fd7bb622a1352c71af",
+      "audio": "25d65b5ab3dafc1640a2b1784342c80334e4512228410c01e2bfe63e15064777.mp3",
+      "channel_id": "515d683b14d472b25bdaf5f3",
       "channel_ids": [
-        "notice-ddfc5b2ca163",
-        "notice-e1ec1bf0eb87"
+        "notice-ec96ad09ef78"
       ],
       "cues": [
         {
-          "end_sec": 8.88,
+          "end_sec": 9.792,
           "start_sec": 0,
-          "text": "대학원생 120명 내외가 참가하는 'KNU Lab to IDEA' 참가 신청은 12월 16일까지 QR코드로 접수합니다."
+          "text": "2027학년도 지방국립대 전액장학금 신청은 1월 7일까지. 국가장학금 필수 신청, 추가지원은 약정 체결 후 가능."
         }
       ],
-      "duration_sec": 8.88,
-      "id": "029645fd7bb622a1352c71af",
+      "duration_sec": 9.792,
+      "id": "515d683b14d472b25bdaf5f3",
       "items": [
         {
-          "channel_id": "notice-ddfc5b2ca163",
+          "channel_id": "notice-ec96ad09ef78",
           "dday": null,
-          "detail": "로봇공학과 · 공지사항 · 2026-12-01",
-          "postId": "knu-robot-rob1623632307:910",
-          "section": "마감 임박",
-          "title": "[안내] 「KNU Lab to IDEA」 참가 학생 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?mode=view&mv_data=aWR4PTkxMCZzdGFydFBhZ2U9MjAmbGlzdE5vPTgxMSZ0YWJsZT1leF9iYnNfZGF0YV9yb2JvdCZuYXZfY29kZT1yb2IxNjIzNjMyMzA3JmNvZGU9MnJUODE4UGxYVDN0JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        },
-        {
-          "channel_id": "notice-e1ec1bf0eb87",
-          "dday": null,
-          "detail": "의생명융합공학과 · 공지사항 · 2026-12-01",
-          "postId": "knu-bcst2-bcs1611061294:910",
-          "section": "마감 임박",
-          "title": "[안내] 「KNU Lab to IDEA」 참가 학생 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTkxMCZzdGFydFBhZ2U9MjAmbGlzdE5vPTc5NiZ0YWJsZT1leF9iYnNfZGF0YV9iY3N0MiZuYXZfY29kZT1iY3MxNjExMDYxMjk0JmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0mc2VjcmV0X21vZGU9MA=="
+          "detail": "물리교육과 · 공지사항 · 2026-12-13",
+          "postId": "knu-physed-phy1623371316:5057",
+          "section": "소식",
+          "title": "2027학년도 지방 국립대학교 전액 장학금 제도 안내",
+          "url": "https://home.knu.ac.kr/HOME/physed/sub.htm?mode=view&mv_data=aWR4PTUwNTcmc3RhcnRQYWdlPTAmbGlzdE5vPTQ3MzMmdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2VkJm5hdl9jb2RlPXBoeTE2MjMzNzEzMTYmY29kZT1WanFOcTl2bDVYa20mc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
-          "channel_id": "notice-ddfc5b2ca163",
-          "deadline": "2026-12-16",
-          "postId": "knu-robot-rob1623632307:910",
-          "posted_at": "2026-12-01",
-          "reason": "reminder",
-          "title": "[안내] 「KNU Lab to IDEA」 참가 학생 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?mode=view&mv_data=aWR4PTkxMCZzdGFydFBhZ2U9MjAmbGlzdE5vPTgxMSZ0YWJsZT1leF9iYnNfZGF0YV9yb2JvdCZuYXZfY29kZT1yb2IxNjIzNjMyMzA3JmNvZGU9MnJUODE4UGxYVDN0JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        },
-        {
-          "channel_id": "notice-e1ec1bf0eb87",
-          "deadline": "2026-12-16",
-          "postId": "knu-bcst2-bcs1611061294:910",
-          "posted_at": "2026-12-01",
-          "reason": "reminder",
-          "title": "[안내] 「KNU Lab to IDEA」 참가 학생 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTkxMCZzdGFydFBhZ2U9MjAmbGlzdE5vPTc5NiZ0YWJsZT1leF9iYnNfZGF0YV9iY3N0MiZuYXZfY29kZT1iY3MxNjExMDYxMjk0JmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0mc2VjcmV0X21vZGU9MA=="
+          "channel_id": "notice-ec96ad09ef78",
+          "deadline": "2027-01-07",
+          "postId": "knu-physed-phy1623371316:5057",
+          "posted_at": "2026-12-13",
+          "reason": "new",
+          "title": "2027학년도 지방 국립대학교 전액 장학금 제도 안내",
+          "url": "https://home.knu.ac.kr/HOME/physed/sub.htm?mode=view&mv_data=aWR4PTUwNTcmc3RhcnRQYWdlPTAmbGlzdE5vPTQ3MzMmdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2VkJm5hdl9jb2RlPXBoeTE2MjMzNzEzMTYmY29kZT1WanFOcTl2bDVYa20mc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "대학원생 120명 내외가 참가하는 'KNU Lab to IDEA' 참가 신청은 12월 16일까지 QR코드로 접수합니다.",
-      "title": "[안내] 「KNU Lab to IDEA」 참가 학생 모집 안내"
+      "script": "2027학년도 지방국립대 전액장학금 신청은 1월 7일까지. 국가장학금 필수 신청, 추가지원은 약정 체결 후 가능.",
+      "title": "2027학년도 지방 국립대학교 전액 장학금 제도 안내"
     },
     {
-      "audio": "115b9073bb41d73049f9ff3147ebd0cf3deb90dbe8846039da380048753a4153.mp3",
+      "audio": "2eb950d9cf95265cb8d97124d7c6df3e9eda822a75e8c60b5e96e39a97351c42.mp3",
       "channel_id": "dc84101311bcf7511167a517",
       "channel_ids": [
         "notice-b5e6a10e952e"
       ],
       "cues": [
         {
-          "end_sec": 7.728,
+          "end_sec": 8.112,
           "start_sec": 0,
-          "text": "경북대 재학생 중 크누큐브 등록자 1명을 12월 14일 17시까지 학과사무실로 추천서 제출"
+          "text": "경북대 재학생 중 크누큐브 등록자 1명을 12월 14일 17시까지 학과사무실로 추천서 제출하세요."
         }
       ],
-      "duration_sec": 7.728,
+      "duration_sec": 8.112,
       "id": "dc84101311bcf7511167a517",
       "items": [
         {
@@ -170,7 +151,7 @@
           "url": "https://home.knu.ac.kr/HOME/bio/sub.htm?mode=view&mv_data=aWR4PTI1MjYmc3RhcnRQYWdlPTEwJmxpc3RObz0yMjM2JnRhYmxlPWV4X2Jic19kYXRhX2JpbyZuYXZfY29kZT1iaW8xNjE2MTE3MTUxJmNvZGU9ajFEczhMbjdEcHlTJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
-      "script": "경북대 재학생 중 크누큐브 등록자 1명을 12월 14일 17시까지 학과사무실로 추천서 제출",
+      "script": "경북대 재학생 중 크누큐브 등록자 1명을 12월 14일 17시까지 학과사무실로 추천서 제출하세요.",
       "title": "2026년도 우수 대학생 봉사자 회장상 표창 대상자 추천 안내"
     },
     {
@@ -215,19 +196,19 @@
       "title": "[학부] 2026학년도 한국대학사회봉사협의회 우수 대학생 봉사자 회장상 표창자 신청 안내"
     },
     {
-      "audio": "b1f325154b822b2034ac8302bb805a7580ce4c6ca6359dd8ec2cbc8ec1331e6f.mp3",
+      "audio": "07b1917d777fe4809340e11b8fdd4dbabb0e03ccc2a3b6a5614b2725d0dd9f85.mp3",
       "channel_id": "59c8c8a68081f26abb74ced3",
       "channel_ids": [
         "notice-3d2a3e87207a"
       ],
       "cues": [
         {
-          "end_sec": 9.48,
+          "end_sec": 10.752,
           "start_sec": 0,
-          "text": "지속적으로 봉사하는 경북대 재학생을 대상으로, 12월 14일 15시까지 학과사무실에 추천서를 원본 제출하세요."
+          "text": "지속적으로 봉사하는 경북대 학생은 12월 14일 15시까지 학과사무실로 추천서 원본 제출하세요. 크누큐브 등록 기준으로 선발합니다."
         }
       ],
-      "duration_sec": 9.48,
+      "duration_sec": 10.752,
       "id": "59c8c8a68081f26abb74ced3",
       "items": [
         {
@@ -252,105 +233,23 @@
           "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc0OTgmc3RhcnRQYWdlPTEwJmxpc3RObz0zMDI5JnRhYmxlPWV4X2Jic19kYXRhX2hhbm11biZuYXZfY29kZT1oYW4xNjI0MzYxNTQyJmNvZGU9Tkd6TUxqYmJYRDhTJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
-      "script": "지속적으로 봉사하는 경북대 재학생을 대상으로, 12월 14일 15시까지 학과사무실에 추천서를 원본 제출하세요.",
+      "script": "지속적으로 봉사하는 경북대 학생은 12월 14일 15시까지 학과사무실로 추천서 원본 제출하세요. 크누큐브 등록 기준으로 선발합니다.",
       "title": "2026학년도 한국대학사회봉사협의회 우수 대학생 봉사자 회장상 표창자 추천 안내(~12/14)"
     },
     {
-      "audio": "f13562065e93d10c1bfa93e5803bb329c8ab732204bcf96e638ddbb058cde378.mp3",
-      "channel_id": "a68476102f474e1209bf3dd4",
-      "channel_ids": [
-        "notice-4a41e1328a3e"
-      ],
-      "cues": [
-        {
-          "end_sec": 8.04,
-          "start_sec": 0,
-          "text": "행정학부 5급 PSAT 심화 모의고사 신청 기한 12월 16일까지. 구글폼으로 신청하세요."
-        }
-      ],
-      "duration_sec": 8.04,
-      "id": "a68476102f474e1209bf3dd4",
-      "items": [
-        {
-          "channel_id": "notice-4a41e1328a3e",
-          "dday": null,
-          "detail": "행정학부 · 공지사항 · 2026-12-07",
-          "postId": "knu-puad-pua1623029519:4121",
-          "section": "마감 임박",
-          "title": "★PSAT★ 2026학년도 행정학부 5급 PSAT 심화 모의고사 신청 안내",
-          "url": "https://home.knu.ac.kr/HOME/puad/sub.htm?mode=view&mv_data=aWR4PTQxMjEmc3RhcnRQYWdlPTAmbGlzdE5vPTIxNzEmdGFibGU9ZXhfYmJzX2RhdGFfcHVhZCZuYXZfY29kZT1wdWExNjIzMDI5NTE5JmNvZGU9OVh0VDBtZzVITGkzJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-4a41e1328a3e",
-          "deadline": "2026-12-16",
-          "postId": "knu-puad-pua1623029519:4121",
-          "posted_at": "2026-12-07",
-          "reason": "reminder",
-          "title": "★PSAT★ 2026학년도 행정학부 5급 PSAT 심화 모의고사 신청 안내",
-          "url": "https://home.knu.ac.kr/HOME/puad/sub.htm?mode=view&mv_data=aWR4PTQxMjEmc3RhcnRQYWdlPTAmbGlzdE5vPTIxNzEmdGFibGU9ZXhfYmJzX2RhdGFfcHVhZCZuYXZfY29kZT1wdWExNjIzMDI5NTE5JmNvZGU9OVh0VDBtZzVITGkzJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        }
-      ],
-      "script": "행정학부 5급 PSAT 심화 모의고사 신청 기한 12월 16일까지. 구글폼으로 신청하세요.",
-      "title": "★PSAT★ 2026학년도 행정학부 5급 PSAT 심화 모의고사 신청 안내"
-    },
-    {
-      "audio": "c86d3477b8f7cdabf299dd9eb8f4f812f810e4fe9e5fb3dd969075f06012dab4.mp3",
-      "channel_id": "c04ecf68b4b9e1d28babbb3c",
-      "channel_ids": [
-        "notice-df44dd8507c1"
-      ],
-      "cues": [
-        {
-          "end_sec": 16.2,
-          "start_sec": 0,
-          "text": "두산로보틱스, AI·로봇 엔지니어 양성과정(초급) 13기 모집. 현재 ~ 12월 13일까지 지원 가능. 개강은 12월 28일. 전액 무료. 국민내일배움카드 필수. 신청: dr-rokey.com/apply"
-        }
-      ],
-      "duration_sec": 16.2,
-      "id": "c04ecf68b4b9e1d28babbb3c",
-      "items": [
-        {
-          "channel_id": "notice-df44dd8507c1",
-          "dday": null,
-          "detail": "전자공학부 · 공지사항 · 2026-11-18",
-          "postId": "knu-see-notice:105858",
-          "section": "마감 임박",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집",
-          "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105858&gtid=notice&opt=&sword=&page=3&f_opt_1="
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-df44dd8507c1",
-          "deadline": "2026-12-13",
-          "postId": "knu-see-notice:105858",
-          "posted_at": "2026-11-18",
-          "reason": "reminder",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집",
-          "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105858&gtid=notice&opt=&sword=&page=3&f_opt_1="
-        }
-      ],
-      "script": "두산로보틱스, AI·로봇 엔지니어 양성과정(초급) 13기 모집. 현재 ~ 12월 13일까지 지원 가능. 개강은 12월 28일. 전액 무료. 국민내일배움카드 필수. 신청: dr-rokey.com/apply",
-      "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집"
-    },
-    {
-      "audio": "3baed1188822f05134a5484f0dfc8552bb96cb4fb586a8698efcf5696896af5b.mp3",
+      "audio": "7de17ce57116b4ebdff0e6fd779f68f824d186162fb1f2f1c3403210544fa033.mp3",
       "channel_id": "68abc7629460a0f2c5fb2f87",
       "channel_ids": [
         "notice-df44dd8507c1"
       ],
       "cues": [
         {
-          "end_sec": 14.064,
+          "end_sec": 10.416,
           "start_sec": 0,
-          "text": "AI부트캠프사업단, 2026 KNU 미니 텍스코어 1박 2일 캠프 참가자 모집. 신청 마감 12월 14일까지. WHO·WHAT·WHY를 2~3줄로 작성해 주세요."
+          "text": "AI부트캠프사업단, 2026 KNU 미니 텍스코어 캠프 참가자 모집. 12월 14일까지 신청 마감. 구글 폼으로 신청하세요."
         }
       ],
-      "duration_sec": 14.064,
+      "duration_sec": 10.416,
       "id": "68abc7629460a0f2c5fb2f87",
       "items": [
         {
@@ -375,131 +274,11 @@
           "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105969&gtid=notice&opt=&sword=&page=1&f_opt_1="
         }
       ],
-      "script": "AI부트캠프사업단, 2026 KNU 미니 텍스코어 1박 2일 캠프 참가자 모집. 신청 마감 12월 14일까지. WHO·WHAT·WHY를 2~3줄로 작성해 주세요.",
+      "script": "AI부트캠프사업단, 2026 KNU 미니 텍스코어 캠프 참가자 모집. 12월 14일까지 신청 마감. 구글 폼으로 신청하세요.",
       "title": "[AI부트캠프사업단] 2026 KNU 미니 텍스코어(Mini TeX-Corps) 1박 2일 고객 탐색 창업 캠프 참가자 모집 (~12/14)"
     },
     {
-      "audio": "135b470c0266289d9648afd25dfb67667ef70784bdce60c7b945058bda5214fc.mp3",
-      "channel_id": "77ebb7be6f9352ccecd1e350",
-      "channel_ids": [
-        "notice-b34ee1a00417",
-        "notice-fefffa32e24c"
-      ],
-      "cues": [
-        {
-          "end_sec": 16.248,
-          "start_sec": 0,
-          "text": "두산로보틱스, AI·로봇 엔지니어 양성과정(초급) 13기 모집. 현재 ~ 12월 13일까지 지원 가능. 개강은 12월 28일. 교육비 무료. 국민내일배움카드 필수. 신청: dr-rokey.com/apply"
-        }
-      ],
-      "duration_sec": 16.248,
-      "id": "77ebb7be6f9352ccecd1e350",
-      "items": [
-        {
-          "channel_id": "notice-b34ee1a00417",
-          "dday": null,
-          "detail": "인공지능시스템학과 · 공지사항 · 2026-11-17",
-          "postId": "knu-computer-sub6_1_a:29522",
-          "section": "마감 임박",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29522&page=4"
-        },
-        {
-          "channel_id": "notice-fefffa32e24c",
-          "dday": null,
-          "detail": "컴퓨터학부 · 공지사항 · 2026-11-17",
-          "postId": "knu-computer-sub6_1_a:29522",
-          "section": "마감 임박",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29522&page=4"
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-b34ee1a00417",
-          "deadline": "2026-12-13",
-          "postId": "knu-computer-sub6_1_a:29522",
-          "posted_at": "2026-11-17",
-          "reason": "reminder",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29522&page=4"
-        },
-        {
-          "channel_id": "notice-fefffa32e24c",
-          "deadline": "2026-12-13",
-          "postId": "knu-computer-sub6_1_a:29522",
-          "posted_at": "2026-11-17",
-          "reason": "reminder",
-          "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29522&page=4"
-        }
-      ],
-      "script": "두산로보틱스, AI·로봇 엔지니어 양성과정(초급) 13기 모집. 현재 ~ 12월 13일까지 지원 가능. 개강은 12월 28일. 교육비 무료. 국민내일배움카드 필수. 신청: dr-rokey.com/apply",
-      "title": "[두산로보틱스] “AI·로봇 엔지니어 양성과정(초급) - 13기 모집"
-    },
-    {
-      "audio": "3ea27f22cca1558567390bb7e5271a5914eb71a622f48779a9859512678b9389.mp3",
-      "channel_id": "c8d18707b1ea779deb4bf1f5",
-      "channel_ids": [
-        "notice-b34ee1a00417",
-        "notice-fefffa32e24c"
-      ],
-      "cues": [
-        {
-          "end_sec": 20.04,
-          "start_sec": 0,
-          "text": "2026학년도 하반기 SW마일리지 지급 대상자에 대해 명단 확인 후, 12월 13일까지 이메일로 서류 제출하세요. 제출서류는 재학증명서, 신분증 통장 사본, 개인정보활용동의서 2부, 필수교육 이수증입니다. 마일스톤 정보도 반드시 입력해 주세요."
-        }
-      ],
-      "duration_sec": 20.04,
-      "id": "c8d18707b1ea779deb4bf1f5",
-      "items": [
-        {
-          "channel_id": "notice-b34ee1a00417",
-          "dday": null,
-          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-09",
-          "postId": "knu-computer-sub6_1_a:29566",
-          "section": "마감 임박",
-          "title": "[중심대학]2026년도 하반기 SW마일리지 장학금 지급 대상자 및 제출자료 안내",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29566"
-        },
-        {
-          "channel_id": "notice-fefffa32e24c",
-          "dday": null,
-          "detail": "컴퓨터학부 · 공지사항 · 2026-12-09",
-          "postId": "knu-computer-sub6_1_a:29566",
-          "section": "마감 임박",
-          "title": "[중심대학]2026년도 하반기 SW마일리지 장학금 지급 대상자 및 제출자료 안내",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29566"
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-b34ee1a00417",
-          "deadline": "2026-12-13",
-          "postId": "knu-computer-sub6_1_a:29566",
-          "posted_at": "2026-12-09",
-          "reason": "reminder",
-          "title": "[중심대학]2026년도 하반기 SW마일리지 장학금 지급 대상자 및 제출자료 안내",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29566"
-        },
-        {
-          "channel_id": "notice-fefffa32e24c",
-          "deadline": "2026-12-13",
-          "postId": "knu-computer-sub6_1_a:29566",
-          "posted_at": "2026-12-09",
-          "reason": "reminder",
-          "title": "[중심대학]2026년도 하반기 SW마일리지 장학금 지급 대상자 및 제출자료 안내",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29566"
-        }
-      ],
-      "script": "2026학년도 하반기 SW마일리지 지급 대상자에 대해 명단 확인 후, 12월 13일까지 이메일로 서류 제출하세요. 제출서류는 재학증명서, 신분증 통장 사본, 개인정보활용동의서 2부, 필수교육 이수증입니다. 마일스톤 정보도 반드시 입력해 주세요.",
-      "title": "[중심대학]2026년도 하반기 SW마일리지 장학금 지급 대상자 및 제출자료 안내"
-    },
-    {
-      "audio": "79ee2a2a8a15abd2cd3a9874f49e57851513ed99ee5d8d8c4c4a4e4dbe8b7a2a.mp3",
+      "audio": "acde197dea0838e0efce1cf86073cfe8fc669b3b38d170a3d284374201d1dbdc.mp3",
       "channel_id": "2de08aefd54d61d96a0d0f6a",
       "channel_ids": [
         "notice-b34ee1a00417",
@@ -507,12 +286,12 @@
       ],
       "cues": [
         {
-          "end_sec": 11.064,
+          "end_sec": 8.64,
           "start_sec": 0,
-          "text": "AI부트캠프사업단, 2026 KNU 미니 텍스코어 캠프 참가자 모집. 12월 14일까지 신청 마감. 누구나 1박 2일 프로그램 참여 가능."
+          "text": "AI부트캠프사업단, 2026 KNU 미니 텍스코어 캠프 참가자 모집 ~12월 14일까지 신청 가능"
         }
       ],
-      "duration_sec": 11.064,
+      "duration_sec": 8.64,
       "id": "2de08aefd54d61d96a0d0f6a",
       "items": [
         {
@@ -555,11 +334,11 @@
           "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29541&page=3"
         }
       ],
-      "script": "AI부트캠프사업단, 2026 KNU 미니 텍스코어 캠프 참가자 모집. 12월 14일까지 신청 마감. 누구나 1박 2일 프로그램 참여 가능.",
+      "script": "AI부트캠프사업단, 2026 KNU 미니 텍스코어 캠프 참가자 모집 ~12월 14일까지 신청 가능",
       "title": "[AI부트캠프사업단] 2026 KNU 미니 텍스코어(Mini TeX-Corps) 1박 2일 고객 탐색 창업 캠프 참가자 모집 (~12/14)"
     },
     {
-      "audio": "5ead5845685cf6204f7016d8d7c3474a2793ae0342ecc57f0aa592d3526fc5cc.mp3",
+      "audio": "e453b0ba0b1dfe5bff6c562d373cb324a6003daaacdab02df29b2a62c7ca3c96.mp3",
       "channel_id": "108812ffbbe3fe9ef3d40f8c",
       "channel_ids": [
         "notice-b34ee1a00417",
@@ -567,12 +346,12 @@
       ],
       "cues": [
         {
-          "end_sec": 12.768,
+          "end_sec": 12.072,
           "start_sec": 0,
-          "text": "2027년 2월·8월 졸업예정자 중, 교직 적성·인성검사 1회 또는 2회 미충족자에 대해 추가 수요 조사가 진행돼요. 12월 14일 14시까지 신청 마감입니다."
+          "text": "2027년 2월·8월 졸업자 중, 교직 적성·인성검사 1회 또는 2회 미충족자들은 12월 14일 14시까지 scse 메일로 [붙임]서식 제출하세요."
         }
       ],
-      "duration_sec": 12.768,
+      "duration_sec": 12.072,
       "id": "108812ffbbe3fe9ef3d40f8c",
       "items": [
         {
@@ -615,184 +394,23 @@
           "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29564"
         }
       ],
-      "script": "2027년 2월·8월 졸업예정자 중, 교직 적성·인성검사 1회 또는 2회 미충족자에 대해 추가 수요 조사가 진행돼요. 12월 14일 14시까지 신청 마감입니다.",
+      "script": "2027년 2월·8월 졸업자 중, 교직 적성·인성검사 1회 또는 2회 미충족자들은 12월 14일 14시까지 scse 메일로 [붙임]서식 제출하세요.",
       "title": "[교직] 2027년 2월 및 8월 졸업예정자에 대한 교직 적성 및 인성검사(추가) 수요 조사(12/14. 14시까지)"
     },
     {
-      "audio": "9bd72e8e81855bc31d723f36d780eb0412669306f929c70efdf7f55e1b8d0e84.mp3",
-      "channel_id": "abc0463130fd8e321bd30213",
-      "channel_ids": [
-        "notice-b34ee1a00417",
-        "notice-fefffa32e24c"
-      ],
-      "cues": [
-        {
-          "end_sec": 8.232,
-          "start_sec": 0,
-          "text": "2027학년도 제14기 운해장학재단 장학생 모집 안내\n신청서 및 서류를 12월 16일까지 제출하세요."
-        }
-      ],
-      "duration_sec": 8.232,
-      "id": "abc0463130fd8e321bd30213",
-      "items": [
-        {
-          "channel_id": "notice-b34ee1a00417",
-          "dday": null,
-          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-07",
-          "postId": "knu-computer-sub6_1_a:29554",
-          "section": "마감 임박",
-          "title": "2027학년도 제14기 운해장학재단 장학생 모집 안내(~12. 16.)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29554&page=2"
-        },
-        {
-          "channel_id": "notice-fefffa32e24c",
-          "dday": null,
-          "detail": "컴퓨터학부 · 공지사항 · 2026-12-07",
-          "postId": "knu-computer-sub6_1_a:29554",
-          "section": "마감 임박",
-          "title": "2027학년도 제14기 운해장학재단 장학생 모집 안내(~12. 16.)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29554&page=2"
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-b34ee1a00417",
-          "deadline": "2026-12-16",
-          "postId": "knu-computer-sub6_1_a:29554",
-          "posted_at": "2026-12-07",
-          "reason": "reminder",
-          "title": "2027학년도 제14기 운해장학재단 장학생 모집 안내(~12. 16.)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29554&page=2"
-        },
-        {
-          "channel_id": "notice-fefffa32e24c",
-          "deadline": "2026-12-16",
-          "postId": "knu-computer-sub6_1_a:29554",
-          "posted_at": "2026-12-07",
-          "reason": "reminder",
-          "title": "2027학년도 제14기 운해장학재단 장학생 모집 안내(~12. 16.)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29554&page=2"
-        }
-      ],
-      "script": "2027학년도 제14기 운해장학재단 장학생 모집 안내\n신청서 및 서류를 12월 16일까지 제출하세요.",
-      "title": "2027학년도 제14기 운해장학재단 장학생 모집 안내(~12. 16.)"
-    },
-    {
-      "audio": "6ebb7e1c46aa39fcaad9495cc8eeb1bb21bd048e5071eb9992dae471d47acf72.mp3",
-      "channel_id": "169dc6c0fa93860f1be233fc",
-      "channel_ids": [
-        "notice-b34ee1a00417",
-        "notice-fefffa32e24c"
-      ],
-      "cues": [
-        {
-          "end_sec": 14.952,
-          "start_sec": 0,
-          "text": "2026.2학기 조기취업 출석인정 서류 제출 마감 12월 16일 15시까지. 신청서 스캔본 이메일 제출, 재직증명서 및 4대보험 확인서는 통합정보시스템에 업로드 후 지도교수에게 알림 요청."
-        }
-      ],
-      "duration_sec": 14.952,
-      "id": "169dc6c0fa93860f1be233fc",
-      "items": [
-        {
-          "channel_id": "notice-b34ee1a00417",
-          "dday": null,
-          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-07",
-          "postId": "knu-computer-sub6_1_a:29555",
-          "section": "마감 임박",
-          "title": "[2026.2학기 조기취업 출석인정] 학기말 서류 제출 안내(~12/16(수). 15시까지 제출요망)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29555&page=2"
-        },
-        {
-          "channel_id": "notice-fefffa32e24c",
-          "dday": null,
-          "detail": "컴퓨터학부 · 공지사항 · 2026-12-07",
-          "postId": "knu-computer-sub6_1_a:29555",
-          "section": "마감 임박",
-          "title": "[2026.2학기 조기취업 출석인정] 학기말 서류 제출 안내(~12/16(수). 15시까지 제출요망)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29555&page=2"
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-b34ee1a00417",
-          "deadline": "2026-12-16",
-          "postId": "knu-computer-sub6_1_a:29555",
-          "posted_at": "2026-12-07",
-          "reason": "reminder",
-          "title": "[2026.2학기 조기취업 출석인정] 학기말 서류 제출 안내(~12/16(수). 15시까지 제출요망)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29555&page=2"
-        },
-        {
-          "channel_id": "notice-fefffa32e24c",
-          "deadline": "2026-12-16",
-          "postId": "knu-computer-sub6_1_a:29555",
-          "posted_at": "2026-12-07",
-          "reason": "reminder",
-          "title": "[2026.2학기 조기취업 출석인정] 학기말 서류 제출 안내(~12/16(수). 15시까지 제출요망)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29555&page=2"
-        }
-      ],
-      "script": "2026.2학기 조기취업 출석인정 서류 제출 마감 12월 16일 15시까지. 신청서 스캔본 이메일 제출, 재직증명서 및 4대보험 확인서는 통합정보시스템에 업로드 후 지도교수에게 알림 요청.",
-      "title": "[2026.2학기 조기취업 출석인정] 학기말 서류 제출 안내(~12/16(수). 15시까지 제출요망)"
-    },
-    {
-      "audio": "b88987942d8e24e7bc482f9c136e724b470c4fef9c720fa1694e625c05a5ab36.mp3",
-      "channel_id": "153c137247c0c8fd339beb67",
-      "channel_ids": [
-        "notice-6b04da14aae1"
-      ],
-      "cues": [
-        {
-          "end_sec": 12.528,
-          "start_sec": 0,
-          "text": "2026학년도 2학기 조기취업 출석인정 대상자들은 12월 16일까지 <별지 2호> 신청서와 재직증명서, 사회보험 가입내역 확인서를 제출해야 합니다."
-        }
-      ],
-      "duration_sec": 12.528,
-      "id": "153c137247c0c8fd339beb67",
-      "items": [
-        {
-          "channel_id": "notice-6b04da14aae1",
-          "dday": null,
-          "detail": "중어중문학과 · 공지사항 · 2026-12-10",
-          "postId": "knu-chinese-notice:13717",
-          "section": "마감 임박",
-          "title": "2026학년도 2학기 조기취업 출석인정 대상자 학기말 서류 제출 안내",
-          "url": "https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13717&page=2"
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-6b04da14aae1",
-          "deadline": "2026-12-16",
-          "postId": "knu-chinese-notice:13717",
-          "posted_at": "2026-12-10",
-          "reason": "reminder",
-          "title": "2026학년도 2학기 조기취업 출석인정 대상자 학기말 서류 제출 안내",
-          "url": "https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13717&page=2"
-        }
-      ],
-      "script": "2026학년도 2학기 조기취업 출석인정 대상자들은 12월 16일까지 <별지 2호> 신청서와 재직증명서, 사회보험 가입내역 확인서를 제출해야 합니다.",
-      "title": "2026학년도 2학기 조기취업 출석인정 대상자 학기말 서류 제출 안내"
-    },
-    {
-      "audio": "3f3478f42a2373400fa53e04f470678996cc159835c2411d7ae5d0eb634de451.mp3",
+      "audio": "5b75ee88265a9d277a7d4f5ecb8c1ea7dd01ae2874d3814ec9c13fe6e69570ed.mp3",
       "channel_id": "b92cd24ad95334368d1d52ca",
       "channel_ids": [
         "notice-a363da417a07"
       ],
       "cues": [
         {
-          "end_sec": 8.544,
+          "end_sec": 7.752,
           "start_sec": 0,
-          "text": "경북대 재학생은 2026년 12월 14일 18시까지 크누큐브 등록 실적 기준으로 추천서를 메일로 제출해야 합니다."
+          "text": "경북대 재학생은 12월 14일 18시까지 크누큐브 봉사실적 기준으로 추천서를 메일로 제출해 주세요."
         }
       ],
-      "duration_sec": 8.544,
+      "duration_sec": 7.752,
       "id": "b92cd24ad95334368d1d52ca",
       "items": [
         {
@@ -817,64 +435,23 @@
           "url": "http://med.knu.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTI2MDExJnN0YXJ0UGFnZT0wJmxpc3RObz0yOTUzJnRhYmxlPWNzX2Jic19kYXRhJm5hdl9jb2RlPWtudTE2NzA1ODM3NDgmY29kZT1ub3RpY2UwMDEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==%7C%7C"
         }
       ],
-      "script": "경북대 재학생은 2026년 12월 14일 18시까지 크누큐브 등록 실적 기준으로 추천서를 메일로 제출해야 합니다.",
+      "script": "경북대 재학생은 12월 14일 18시까지 크누큐브 봉사실적 기준으로 추천서를 메일로 제출해 주세요.",
       "title": "2026학년도 한국대학사회봉사협의회 우수 대학생 봉사자 회장상 표창자 추천"
     },
     {
-      "audio": "8c310307e55a0bf67c60a4381e702d0812805558acc85deec466c0e956812de6.mp3",
-      "channel_id": "219e89f7c339d4bce73fee04",
-      "channel_ids": [
-        "notice-a363da417a07"
-      ],
-      "cues": [
-        {
-          "end_sec": 11.16,
-          "start_sec": 0,
-          "text": "대학원생은 12월 1일부터 16일까지 QR코드로 신청해, 12월 21~22일에 경하홀에서 사업계획서와 IR 피칭 교육을 받을 수 있습니다."
-        }
-      ],
-      "duration_sec": 11.16,
-      "id": "219e89f7c339d4bce73fee04",
-      "items": [
-        {
-          "channel_id": "notice-a363da417a07",
-          "dday": null,
-          "detail": "의학과 · 공지 · 2026-12-07",
-          "postId": "knu-med-notice001:25999",
-          "section": "마감 임박",
-          "title": "(대학원)『KNU Lab to IDEA(대학원생 맞춤형 사업계획서 작성 및 IR 피칭 교육)』 홍보 안내",
-          "url": "http://med.knu.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTI1OTk5JnN0YXJ0UGFnZT0xMCZsaXN0Tm89Mjk0MSZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1rbnUxNjcwNTgzNzQ4JmNvZGU9bm90aWNlMDAxJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=%7C%7C"
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-a363da417a07",
-          "deadline": "2026-12-16",
-          "postId": "knu-med-notice001:25999",
-          "posted_at": "2026-12-07",
-          "reason": "reminder",
-          "title": "(대학원)『KNU Lab to IDEA(대학원생 맞춤형 사업계획서 작성 및 IR 피칭 교육)』 홍보 안내",
-          "url": "http://med.knu.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTI1OTk5JnN0YXJ0UGFnZT0xMCZsaXN0Tm89Mjk0MSZ0YWJsZT1jc19iYnNfZGF0YSZuYXZfY29kZT1rbnUxNjcwNTgzNzQ4JmNvZGU9bm90aWNlMDAxJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=%7C%7C"
-        }
-      ],
-      "script": "대학원생은 12월 1일부터 16일까지 QR코드로 신청해, 12월 21~22일에 경하홀에서 사업계획서와 IR 피칭 교육을 받을 수 있습니다.",
-      "title": "(대학원)『KNU Lab to IDEA(대학원생 맞춤형 사업계획서 작성 및 IR 피칭 교육)』 홍보 안내"
-    },
-    {
-      "audio": "52e3a889edc16d5689e8b16b6964fd8e0c2b4317494ab5e5b26689c4941ae8cc.mp3",
+      "audio": "182d01294c83f689606e366e6fe9f146ad89059ecea08085f5dc9b63ae312b1a.mp3",
       "channel_id": "409d9a2f49d17a504939179e",
       "channel_ids": [
         "notice-aibootcamp"
       ],
       "cues": [
         {
-          "end_sec": 12.696,
+          "end_sec": 15.216,
           "start_sec": 0,
-          "text": "2026 KNU 미니 텍스코어 캠프 참가자를 모집해요. WHO·WHAT·WHY 세 줄로 신청. 12월 14일 24시까지 구글 폼 접수."
+          "text": "AI부트캠프 참여학과 학부생, 타 학과 학부생, 대학원생 60명 내외가 참가할 수 있습니다. 12월 14일 24시까지 구글 폼에서 WHO·WHAT·WHY를 작성해 신청하세요."
         }
       ],
-      "duration_sec": 12.696,
+      "duration_sec": 15.216,
       "id": "409d9a2f49d17a504939179e",
       "items": [
         {
@@ -899,7 +476,7 @@
           "url": "https://aibootcamp.knu.ac.kr/notices/2026-11-26-mini-texcorps-recruitment/"
         }
       ],
-      "script": "2026 KNU 미니 텍스코어 캠프 참가자를 모집해요. WHO·WHAT·WHY 세 줄로 신청. 12월 14일 24시까지 구글 폼 접수.",
+      "script": "AI부트캠프 참여학과 학부생, 타 학과 학부생, 대학원생 60명 내외가 참가할 수 있습니다. 12월 14일 24시까지 구글 폼에서 WHO·WHAT·WHY를 작성해 신청하세요.",
       "title": "2026 KNU 미니 텍스코어 캠프(Mini TeX-Corps Camp) 참가자를 모집합니다"
     },
     {
