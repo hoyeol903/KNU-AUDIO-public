@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "segments": [
     {
-      "audio": "cb5d931166075d6e4eacffda7bfcb98f3eef5506c6af024161a90a51164f8e30.mp3",
+      "audio": "3550a49cfd47deb3fbd95be02366778bce51fe83c39333b3af56057d46318286.mp3",
       "channel_id": "intro",
       "cues": [
         {
@@ -11,122 +11,163 @@
           "text": "안녕하세요, 좋은 아침이에요! 오늘 알아두면 좋을 학교 소식을 짧게 전해 드릴게요."
         },
         {
-          "end_sec": 14.616,
+          "end_sec": 12.24,
           "start_sec": 6.984,
-          "text": "우산은 가방에 넣어두고, 비가 오면 천천히 걸어주세요. 등굣길에는 겉옷 하나 걸치는 날씨예요."
+          "text": "아침 공기가 쌀쌀할 수 있으니, 겉옷을 편하게 걸쳐서 준비해 주세요."
         }
       ],
-      "duration_sec": 14.616,
+      "duration_sec": 12.24,
       "id": "intro",
       "items": [
         {
           "dday": null,
-          "detail": "최저 4.1° / 최고 8.0° · 비 올 확률 100%",
+          "detail": "최저 -0.2° / 최고 5.8° · 비 올 확률 0%",
           "postId": null,
           "section": "날씨",
-          "title": "이슬비",
+          "title": "부분적으로 흐림",
           "url": null
         }
       ],
-      "script": "안녕하세요, 좋은 아침이에요! 오늘 알아두면 좋을 학교 소식을 짧게 전해 드릴게요. 우산은 가방에 넣어두고, 비가 오면 천천히 걸어주세요. 등굣길에는 겉옷 하나 걸치는 날씨예요.",
+      "script": "안녕하세요, 좋은 아침이에요! 오늘 알아두면 좋을 학교 소식을 짧게 전해 드릴게요. 아침 공기가 쌀쌀할 수 있으니, 겉옷을 편하게 걸쳐서 준비해 주세요.",
       "title": "인사·날씨"
     },
     {
-      "audio": "de9ef17be3a26a626595d6c79a0789779732228092075825162a5d008693392d.mp3",
-      "channel_id": "fb876f0d7f513ee905410b33",
+      "audio": "50a64d863d6c3a9c087e9a95cc4547b5ae7fce5cc52a139f1e286e6352f9aa61.mp3",
+      "channel_id": "d8c0fb86f9f9930c0e649ed8",
       "channel_ids": [
-        "notice-a267229666ef"
+        "notice-f5bf5684020e"
       ],
       "cues": [
         {
-          "end_sec": 15.168,
+          "end_sec": 14.328,
           "start_sec": 0,
-          "text": "대학원생 네트워킹 데이, 2026.12.22. 오후 14시 중앙도서관 1층 로비에서 진행돼요. 3분 연구 발표와 연구 소개 카드 게시가 있습니다. 사전 신청: https://buly.kr/C0AuqGJ"
+          "text": "2026학년도 졸업생 및 졸업예정자 초청 취업설명회는 12월 23일 13시부터 온라인으로 진행돼요. 큐브 신청은 12월 23일 16시까지 해야 합니다. 학번과 이름을 채팅에 남기면 이수 됩니다."
         }
       ],
-      "duration_sec": 15.168,
-      "id": "fb876f0d7f513ee905410b33",
+      "duration_sec": 14.328,
+      "id": "d8c0fb86f9f9930c0e649ed8",
       "items": [
         {
-          "channel_id": "notice-a267229666ef",
+          "channel_id": "notice-f5bf5684020e",
           "dday": null,
-          "detail": "고고인류학과 · 학부공지 · 2026-12-14",
-          "postId": "knu-aran-ara1623718660:4978",
+          "detail": "간호학과 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-nurse-nur1624533209:5145",
           "section": "소식",
-          "title": "[도서관] 2026 경북대학교 도서관 「대학원생 네트워킹 데이」 행사 안내",
-          "url": "https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5Nzgmc3RhcnRQYWdlPTAmbGlzdE5vPTE0NjcmdGFibGU9ZXhfYmJzX2RhdGFfYXJhbiZuYXZfY29kZT1hcmExNjIzNzE4NjYwJmNvZGU9empXeEVrMk9wWktKJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2026학년도 졸업생 및 졸업예정자 초청 취업설명회 개최 (졸업생초청특강)",
+          "url": "https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
-          "channel_id": "notice-a267229666ef",
-          "deadline": null,
-          "postId": "knu-aran-ara1623718660:4978",
-          "posted_at": "2026-12-14",
+          "channel_id": "notice-f5bf5684020e",
+          "deadline": "2026-12-23",
+          "postId": "knu-nurse-nur1624533209:5145",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[도서관] 2026 경북대학교 도서관 「대학원생 네트워킹 데이」 행사 안내",
-          "url": "https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5Nzgmc3RhcnRQYWdlPTAmbGlzdE5vPTE0NjcmdGFibGU9ZXhfYmJzX2RhdGFfYXJhbiZuYXZfY29kZT1hcmExNjIzNzE4NjYwJmNvZGU9empXeEVrMk9wWktKJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2026학년도 졸업생 및 졸업예정자 초청 취업설명회 개최 (졸업생초청특강)",
+          "url": "https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
-      "script": "대학원생 네트워킹 데이, 2026.12.22. 오후 14시 중앙도서관 1층 로비에서 진행돼요. 3분 연구 발표와 연구 소개 카드 게시가 있습니다. 사전 신청: https://buly.kr/C0AuqGJ",
-      "title": "[도서관] 2026 경북대학교 도서관 「대학원생 네트워킹 데이」 행사 안내"
+      "script": "2026학년도 졸업생 및 졸업예정자 초청 취업설명회는 12월 23일 13시부터 온라인으로 진행돼요. 큐브 신청은 12월 23일 16시까지 해야 합니다. 학번과 이름을 채팅에 남기면 이수 됩니다.",
+      "title": "2026학년도 졸업생 및 졸업예정자 초청 취업설명회 개최 (졸업생초청특강)"
     },
     {
-      "audio": "53ea86bd67fb2283974c89e4e2ac925fabce03096d549880fc93da9fce199d3c.mp3",
-      "channel_id": "19e8075ae2ee6c508edf6255",
+      "audio": "817c4015a4d69da230253245984b24bc19fa3000ba9e26cab7d7c9d2c9cbf0ae.mp3",
+      "channel_id": "8515b1e9295606f7df709e3b",
       "channel_ids": [
-        "notice-a267229666ef"
+        "notice-8860bb9a4bc5"
       ],
       "cues": [
         {
-          "end_sec": 11.376,
+          "end_sec": 12.48,
           "start_sec": 0,
-          "text": "2026학년도 고고인류학과 인턴십 면접 대상자 공고. 12월 18일 11시, 대학원동 517호에서 면접. 10시 50분까지 학과사무실 도착."
+          "text": "2026동계방학 대구캠퍼스 생활관생 수시모집을 12월 20일 13시부터 2월 21일 12시까지 진행합니다. 생활관 정보시스템에서 신청 후 메일로 접수하세요."
         }
       ],
-      "duration_sec": 11.376,
-      "id": "19e8075ae2ee6c508edf6255",
+      "duration_sec": 12.48,
+      "id": "8515b1e9295606f7df709e3b",
       "items": [
         {
-          "channel_id": "notice-a267229666ef",
+          "channel_id": "notice-8860bb9a4bc5",
           "dday": null,
-          "detail": "고고인류학과 · 학부공지 · 2026-12-16",
-          "postId": "knu-aran-ara1623718660:4982",
+          "detail": "경제통상학부 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-econ-eco1623370509:5232",
           "section": "소식",
-          "title": "2026학년도 동계 인턴십 프로그램 면접 대상자 공고",
-          "url": "https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5ODImc3RhcnRQYWdlPTAmbGlzdE5vPTE0NzAmdGFibGU9ZXhfYmJzX2RhdGFfYXJhbiZuYXZfY29kZT1hcmExNjIzNzE4NjYwJmNvZGU9empXeEVrMk9wWktKJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMzImc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjYmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
-          "channel_id": "notice-a267229666ef",
+          "channel_id": "notice-8860bb9a4bc5",
           "deadline": null,
-          "postId": "knu-aran-ara1623718660:4982",
-          "posted_at": "2026-12-16",
+          "postId": "knu-econ-eco1623370509:5232",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "2026학년도 동계 인턴십 프로그램 면접 대상자 공고",
-          "url": "https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5ODImc3RhcnRQYWdlPTAmbGlzdE5vPTE0NzAmdGFibGU9ZXhfYmJzX2RhdGFfYXJhbiZuYXZfY29kZT1hcmExNjIzNzE4NjYwJmNvZGU9empXeEVrMk9wWktKJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMzImc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjYmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
-      "script": "2026학년도 고고인류학과 인턴십 면접 대상자 공고. 12월 18일 11시, 대학원동 517호에서 면접. 10시 50분까지 학과사무실 도착.",
-      "title": "2026학년도 동계 인턴십 프로그램 면접 대상자 공고"
+      "script": "2026동계방학 대구캠퍼스 생활관생 수시모집을 12월 20일 13시부터 2월 21일 12시까지 진행합니다. 생활관 정보시스템에서 신청 후 메일로 접수하세요.",
+      "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내"
     },
     {
-      "audio": "81bd97a17af262dc7fda2c6dffc6a287a0eca0a600fa142cadbe062900b2c5bd.mp3",
+      "audio": "aec1b29beea914ec73950c0e6fd52a3104e89cd2e82b806dd90c9a4295948b3c.mp3",
+      "channel_id": "237073faf4ccbb774fc7e86f",
+      "channel_ids": [
+        "notice-8860bb9a4bc5"
+      ],
+      "cues": [
+        {
+          "end_sec": 12.624,
+          "start_sec": 0,
+          "text": "도서관은 12월 21일부터 2월 11일까지 학부·대학원 재학생에게 책 대출 수를 확대합니다. 학부는 15권 21일, 대학원은 30권 30일까지 대출 가능해요."
+        }
+      ],
+      "duration_sec": 12.624,
+      "id": "237073faf4ccbb774fc7e86f",
+      "items": [
+        {
+          "channel_id": "notice-8860bb9a4bc5",
+          "dday": null,
+          "detail": "경제통상학부 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-econ-eco1623370509:5233",
+          "section": "소식",
+          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내",
+          "url": "https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMzMmc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjcmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-8860bb9a4bc5",
+          "deadline": null,
+          "postId": "knu-econ-eco1623370509:5233",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내",
+          "url": "https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMzMmc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjcmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "도서관은 12월 21일부터 2월 11일까지 학부·대학원 재학생에게 책 대출 수를 확대합니다. 학부는 15권 21일, 대학원은 30권 30일까지 대출 가능해요.",
+      "title": "겨울방학 특별대출(책수 확대) 이벤트 안내"
+    },
+    {
+      "audio": "66c731df9fa3a27121c9fa1a8bb18d0ebfe01bee1b5c25e22e835c391d8766fe.mp3",
       "channel_id": "a11e631e9555278ded4c25d6",
       "channel_ids": [
         "notice-7ff56c3af3e0"
       ],
       "cues": [
         {
-          "end_sec": 7.176,
+          "end_sec": 7.08,
           "start_sec": 0,
-          "text": "2026학년도 2학기 조기취업 출석인가요, 서류는 12월 18일까지 제출해 주세요."
+          "text": "2026학년도 2학기 조기취업 출석인가요, 서류 제출은 12월 18일까지 해야 해요."
         }
       ],
-      "duration_sec": 7.176,
+      "duration_sec": 7.08,
       "id": "a11e631e9555278ded4c25d6",
       "items": [
         {
@@ -151,156 +192,156 @@
           "url": "https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NjUmc3RhcnRQYWdlPTAmbGlzdE5vPTU3MiZ0YWJsZT1leF9iYnNfZGF0YV9rbnVwb2x5bWVyJm5hdl9jb2RlPWtudTE2MjM4ODg1MjAmY29kZT1aV0xhOGU1U0V1bWEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "2026학년도 2학기 조기취업 출석인가요, 서류는 12월 18일까지 제출해 주세요.",
+      "script": "2026학년도 2학기 조기취업 출석인가요, 서류 제출은 12월 18일까지 해야 해요.",
       "title": "2026학년도 2학기 조기취업 출석인정 대상자 학기말 서류 제출 안내"
     },
     {
-      "audio": "3e141c1418f78888d68464cda571c56cee8d31d4ccd154e2c5c1d926e5ea962f.mp3",
-      "channel_id": "eb4151a5ff844f3f8523f583",
-      "channel_ids": [
-        "notice-7ff56c3af3e0"
-      ],
-      "cues": [
-        {
-          "end_sec": 11.136,
-          "start_sec": 0,
-          "text": "3학년 등록 예정자, 성적증명서 발급 시작 1월 8일 10시. 신청 마감 11시까지. 추천서 기초 내용 작성 후 이메일로 제출하세요."
-        }
-      ],
-      "duration_sec": 11.136,
-      "id": "eb4151a5ff844f3f8523f583",
-      "items": [
-        {
-          "channel_id": "notice-7ff56c3af3e0",
-          "dday": null,
-          "detail": "고분자공학과 · 학사 공지사항 · 2026-12-16",
-          "postId": "knu-knupolymer-knu1623888520:1776",
-          "section": "소식",
-          "title": "2027학년도 1학기 KPX문화재단 장학생 추천 의뢰에 따른 신청",
-          "url": "https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NzYmc3RhcnRQYWdlPTAmbGlzdE5vPTU4MCZ0YWJsZT1leF9iYnNfZGF0YV9rbnVwb2x5bWVyJm5hdl9jb2RlPWtudTE2MjM4ODg1MjAmY29kZT1aV0xhOGU1U0V1bWEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-7ff56c3af3e0",
-          "deadline": null,
-          "postId": "knu-knupolymer-knu1623888520:1776",
-          "posted_at": "2026-12-16",
-          "reason": "new",
-          "title": "2027학년도 1학기 KPX문화재단 장학생 추천 의뢰에 따른 신청",
-          "url": "https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NzYmc3RhcnRQYWdlPTAmbGlzdE5vPTU4MCZ0YWJsZT1leF9iYnNfZGF0YV9rbnVwb2x5bWVyJm5hdl9jb2RlPWtudTE2MjM4ODg1MjAmY29kZT1aV0xhOGU1U0V1bWEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
-        }
-      ],
-      "script": "3학년 등록 예정자, 성적증명서 발급 시작 1월 8일 10시. 신청 마감 11시까지. 추천서 기초 내용 작성 후 이메일로 제출하세요.",
-      "title": "2027학년도 1학기 KPX문화재단 장학생 추천 의뢰에 따른 신청"
-    },
-    {
-      "audio": "b84e45c3fac11d0c8481d883c4c6aac86e146d5ced0f1483e35be7560aae2639.mp3",
-      "channel_id": "f358ce2b9598f4b6661f4564",
+      "audio": "e17b36c5f9b36d2e526da1217af26f1ac5773e74fe75b939d2e7854e50456a4f.mp3",
+      "channel_id": "e83766dc093131d557e6405b",
       "channel_ids": [
         "notice-f3ba4290e5dd"
       ],
       "cues": [
         {
-          "end_sec": 12.672,
+          "end_sec": 11.208,
           "start_sec": 0,
-          "text": "음악교육전공 수료생은 2025년 2월 전까지 수료한 자가 2026년 12월 23일부터 2027년 1월 5일까지 신청원 작성 후 학과 사무실에 제출하세요."
+          "text": "연구활동보고서를 2월 졸업자 5명이 1월 15일 17시까지 학과사무실에 제출하세요. 전공 교과목 6학점 이상 이수 여부 확인해 주세요."
         }
       ],
-      "duration_sec": 12.672,
-      "id": "f358ce2b9598f4b6661f4564",
+      "duration_sec": 11.208,
+      "id": "e83766dc093131d557e6405b",
       "items": [
         {
           "channel_id": "notice-f3ba4290e5dd",
           "dday": null,
-          "detail": "국악학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-kmusic-kmu1622609949:1590",
+          "detail": "국악학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-kmusic-kmu1622609949:1591",
           "section": "소식",
-          "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내 (재학생 해당없음, 수료생만 해당)",
-          "url": "https://home.knu.ac.kr/HOME/kmusic/sub.htm?mode=view&mv_data=aWR4PTE1OTAmc3RhcnRQYWdlPTAmbGlzdE5vPTE1NDUmdGFibGU9ZXhfYmJzX2RhdGFfa211c2ljJm5hdl9jb2RlPWttdTE2MjI2MDk5NDkmY29kZT1YQms5V0czN3pIcWwmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "학·석사 및 학·석박사통합연계과정 학생의 연구활동보고서 제출 등 안내",
+          "url": "https://home.knu.ac.kr/HOME/kmusic/sub.htm?mode=view&mv_data=aWR4PTE1OTEmc3RhcnRQYWdlPTAmbGlzdE5vPTE1NDYmdGFibGU9ZXhfYmJzX2RhdGFfa211c2ljJm5hdl9jb2RlPWttdTE2MjI2MDk5NDkmY29kZT1YQms5V0czN3pIcWwmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
           "channel_id": "notice-f3ba4290e5dd",
-          "deadline": "2027-01-05",
-          "postId": "knu-kmusic-kmu1622609949:1590",
-          "posted_at": "2026-12-16",
+          "deadline": null,
+          "postId": "knu-kmusic-kmu1622609949:1591",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내 (재학생 해당없음, 수료생만 해당)",
-          "url": "https://home.knu.ac.kr/HOME/kmusic/sub.htm?mode=view&mv_data=aWR4PTE1OTAmc3RhcnRQYWdlPTAmbGlzdE5vPTE1NDUmdGFibGU9ZXhfYmJzX2RhdGFfa211c2ljJm5hdl9jb2RlPWttdTE2MjI2MDk5NDkmY29kZT1YQms5V0czN3pIcWwmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "학·석사 및 학·석박사통합연계과정 학생의 연구활동보고서 제출 등 안내",
+          "url": "https://home.knu.ac.kr/HOME/kmusic/sub.htm?mode=view&mv_data=aWR4PTE1OTEmc3RhcnRQYWdlPTAmbGlzdE5vPTE1NDYmdGFibGU9ZXhfYmJzX2RhdGFfa211c2ljJm5hdl9jb2RlPWttdTE2MjI2MDk5NDkmY29kZT1YQms5V0czN3pIcWwmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "음악교육전공 수료생은 2025년 2월 전까지 수료한 자가 2026년 12월 23일부터 2027년 1월 5일까지 신청원 작성 후 학과 사무실에 제출하세요.",
-      "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내 (재학생 해당없음, 수료생만 해당)"
+      "script": "연구활동보고서를 2월 졸업자 5명이 1월 15일 17시까지 학과사무실에 제출하세요. 전공 교과목 6학점 이상 이수 여부 확인해 주세요.",
+      "title": "학·석사 및 학·석박사통합연계과정 학생의 연구활동보고서 제출 등 안내"
     },
     {
-      "audio": "1716cb9043ff7a5ce85cd8f962cdbd1655af51d1593df75998b9285f0ce89736.mp3",
-      "channel_id": "a8e0592739b58a0e142e22bd",
+      "audio": "4031cfe19db8b6d6a5e208d2a0585e840ee454619b32aeb6b17feb77f3c9265d.mp3",
+      "channel_id": "091ef46a3d6145f1151e794c",
+      "channel_ids": [
+        "notice-ca78d3fd3c51"
+      ],
+      "cues": [
+        {
+          "end_sec": 7.08,
+          "start_sec": 0,
+          "text": "대학원생 및 박사후연수연구원은 1월 5일까지 우수논문 장려금 신청을 해야 합니다."
+        }
+      ],
+      "duration_sec": 7.08,
+      "id": "091ef46a3d6145f1151e794c",
+      "items": [
+        {
+          "channel_id": "notice-ca78d3fd3c51",
+          "dday": null,
+          "detail": "국어교육과 · 공지사항 · 2026-12-17",
+          "postId": "knu-koredu-kor1622459695:355",
+          "section": "소식",
+          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림",
+          "url": "https://home.knu.ac.kr/HOME/koredu/sub.htm?mode=view&mv_data=aWR4PTM1NSZzdGFydFBhZ2U9MCZsaXN0Tm89MjMxJnRhYmxlPWV4X2Jic19kYXRhX2tvcmVkdSZuYXZfY29kZT1rb3IxNjIyNDU5Njk1JmNvZGU9cWtkZ08yWFBTN1l3JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-ca78d3fd3c51",
+          "deadline": "2027-01-05",
+          "postId": "knu-koredu-kor1622459695:355",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림",
+          "url": "https://home.knu.ac.kr/HOME/koredu/sub.htm?mode=view&mv_data=aWR4PTM1NSZzdGFydFBhZ2U9MCZsaXN0Tm89MjMxJnRhYmxlPWV4X2Jic19kYXRhX2tvcmVkdSZuYXZfY29kZT1rb3IxNjIyNDU5Njk1JmNvZGU9cWtkZ08yWFBTN1l3JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "대학원생 및 박사후연수연구원은 1월 5일까지 우수논문 장려금 신청을 해야 합니다.",
+      "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림"
+    },
+    {
+      "audio": "c360d11307104cdba7da5f8fb1c1cafed218973d0d4b68132ce8cbc079e511da.mp3",
+      "channel_id": "62d00803a0c0e42c202c6c89",
       "channel_ids": [
         "notice-b7eb69e8405d"
       ],
       "cues": [
         {
-          "end_sec": 6.216,
+          "end_sec": 7.32,
           "start_sec": 0,
-          "text": "수료 2년 이상인 학생은 1월 5일까지 신청원 작성 후 학과 사무실에 제출하세요."
+          "text": "대학원생, 박사후연수연구원은 12월 23일까지 우수논문 장려금 신청을 해야 합니다."
         }
       ],
-      "duration_sec": 6.216,
-      "id": "a8e0592739b58a0e142e22bd",
+      "duration_sec": 7.32,
+      "id": "62d00803a0c0e42c202c6c89",
       "items": [
         {
           "channel_id": "notice-b7eb69e8405d",
           "dday": null,
-          "detail": "금속재료공학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-material-mat1623632513:289",
+          "detail": "금속재료공학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-material-mat1623632513:290",
           "section": "소식",
-          "title": "[학과사무실]2027학년도 1학기 산업대학원 수료생 대상 무논문 석사학위 신청 안내",
-          "url": "https://home.knu.ac.kr/HOME/material/sub.htm?mode=view&mv_data=aWR4PTI4OSZzdGFydFBhZ2U9MCZsaXN0Tm89MjA4JnRhYmxlPWV4X2Jic19kYXRhX21hdGVyaWFsJm5hdl9jb2RlPW1hdDE2MjM2MzI1MTMmY29kZT1pNjRwTnBNdVg0Ukgmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[학과사무실][2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 신청 안내",
+          "url": "https://home.knu.ac.kr/HOME/material/sub.htm?mode=view&mv_data=aWR4PTI5MCZzdGFydFBhZ2U9MCZsaXN0Tm89MjA5JnRhYmxlPWV4X2Jic19kYXRhX21hdGVyaWFsJm5hdl9jb2RlPW1hdDE2MjM2MzI1MTMmY29kZT1pNjRwTnBNdVg0Ukgmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
           "channel_id": "notice-b7eb69e8405d",
-          "deadline": "2027-01-05",
-          "postId": "knu-material-mat1623632513:289",
-          "posted_at": "2026-12-16",
+          "deadline": "2026-12-23",
+          "postId": "knu-material-mat1623632513:290",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[학과사무실]2027학년도 1학기 산업대학원 수료생 대상 무논문 석사학위 신청 안내",
-          "url": "https://home.knu.ac.kr/HOME/material/sub.htm?mode=view&mv_data=aWR4PTI4OSZzdGFydFBhZ2U9MCZsaXN0Tm89MjA4JnRhYmxlPWV4X2Jic19kYXRhX21hdGVyaWFsJm5hdl9jb2RlPW1hdDE2MjM2MzI1MTMmY29kZT1pNjRwTnBNdVg0Ukgmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[학과사무실][2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 신청 안내",
+          "url": "https://home.knu.ac.kr/HOME/material/sub.htm?mode=view&mv_data=aWR4PTI5MCZzdGFydFBhZ2U9MCZsaXN0Tm89MjA5JnRhYmxlPWV4X2Jic19kYXRhX21hdGVyaWFsJm5hdl9jb2RlPW1hdDE2MjM2MzI1MTMmY29kZT1pNjRwTnBNdVg0Ukgmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "수료 2년 이상인 학생은 1월 5일까지 신청원 작성 후 학과 사무실에 제출하세요.",
-      "title": "[학과사무실]2027학년도 1학기 산업대학원 수료생 대상 무논문 석사학위 신청 안내"
+      "script": "대학원생, 박사후연수연구원은 12월 23일까지 우수논문 장려금 신청을 해야 합니다.",
+      "title": "[학과사무실][2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 신청 안내"
     },
     {
-      "audio": "38b1a0fc770b5f9c33614143907a3830d9dead77c83b1752e00a489ed07b5180.mp3",
-      "channel_id": "e06a90652b65b8902299f32e",
+      "audio": "817c4015a4d69da230253245984b24bc19fa3000ba9e26cab7d7c9d2c9cbf0ae.mp3",
+      "channel_id": "32405da64b6ac2defc630c9c",
       "channel_ids": [
         "notice-74a3f719131b"
       ],
       "cues": [
         {
-          "end_sec": 8.328,
+          "end_sec": 12.48,
           "start_sec": 0,
-          "text": "AI로봇 융합전공 추가 모집, 기말고사 종료 후 26년 12월 21일 14시까지 기계공학부 사무실 제출"
+          "text": "2026동계방학 대구캠퍼스 생활관생 수시모집을 12월 20일 13시부터 2월 21일 12시까지 진행합니다. 생활관 정보시스템에서 신청 후 메일로 접수하세요."
         }
       ],
-      "duration_sec": 8.328,
-      "id": "e06a90652b65b8902299f32e",
+      "duration_sec": 12.48,
+      "id": "32405da64b6ac2defc630c9c",
       "items": [
         {
           "channel_id": "notice-74a3f719131b",
           "dday": null,
-          "detail": "기계공학부 · 학부 공지사항 · 2026-12-16",
-          "postId": "knu-me-me1623370438:6996",
+          "detail": "기계공학부 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-me-me1623370438:7000",
           "section": "소식",
-          "title": "[대구앵커사업] AI로봇 융합전공 참여 학생 추가 모집의 건(기간연장 관련)",
-          "url": "https://home.knu.ac.kr/HOME/me/sub.htm?mode=view&mv_data=aWR4PTY5OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTIwNTMmdGFibGU9ZXhfYmJzX2RhdGFfbWUmbmF2X2NvZGU9bWUxNjIzMzcwNDM4JmNvZGU9MGJvY0hDRkhlNDNRJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/me/sub.htm?mode=view&mv_data=aWR4PTcwMDAmc3RhcnRQYWdlPTAmbGlzdE5vPTIwNTQmdGFibGU9ZXhfYmJzX2RhdGFfbWUmbmF2X2NvZGU9bWUxNjIzMzcwNDM4JmNvZGU9MGJvY0hDRkhlNDNRJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
       "kind": "notice",
@@ -308,118 +349,18 @@
         {
           "channel_id": "notice-74a3f719131b",
           "deadline": null,
-          "postId": "knu-me-me1623370438:6996",
-          "posted_at": "2026-12-16",
+          "postId": "knu-me-me1623370438:7000",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[대구앵커사업] AI로봇 융합전공 참여 학생 추가 모집의 건(기간연장 관련)",
-          "url": "https://home.knu.ac.kr/HOME/me/sub.htm?mode=view&mv_data=aWR4PTY5OTYmc3RhcnRQYWdlPTAmbGlzdE5vPTIwNTMmdGFibGU9ZXhfYmJzX2RhdGFfbWUmbmF2X2NvZGU9bWUxNjIzMzcwNDM4JmNvZGU9MGJvY0hDRkhlNDNRJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/me/sub.htm?mode=view&mv_data=aWR4PTcwMDAmc3RhcnRQYWdlPTAmbGlzdE5vPTIwNTQmdGFibGU9ZXhfYmJzX2RhdGFfbWUmbmF2X2NvZGU9bWUxNjIzMzcwNDM4JmNvZGU9MGJvY0hDRkhlNDNRJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
-      "script": "AI로봇 융합전공 추가 모집, 기말고사 종료 후 26년 12월 21일 14시까지 기계공학부 사무실 제출",
-      "title": "[대구앵커사업] AI로봇 융합전공 참여 학생 추가 모집의 건(기간연장 관련)"
+      "script": "2026동계방학 대구캠퍼스 생활관생 수시모집을 12월 20일 13시부터 2월 21일 12시까지 진행합니다. 생활관 정보시스템에서 신청 후 메일로 접수하세요.",
+      "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내"
     },
     {
-      "audio": "7bcf04d9b90d6503cf4ddc8f2d744caea8bf76c07e7eddea281434e874d5d1fa.mp3",
-      "channel_id": "6c924ad96ada0fb2f927184f",
-      "channel_ids": [
-        "notice-61c2fdac4b03"
-      ],
-      "cues": [
-        {
-          "end_sec": 13.968,
-          "start_sec": 0,
-          "text": "현대자동차가 2026년 12월 14일부터 23일까지 배터리 기술인력 채용합니다. 고등학교 졸업 이상이면 지원 가능해요. 지원서는 현대자동차 인재채용 홈페이지에서 접수하세요."
-        }
-      ],
-      "duration_sec": 13.968,
-      "id": "6c924ad96ada0fb2f927184f",
-      "items": [
-        {
-          "channel_id": "notice-61c2fdac4b03",
-          "dday": null,
-          "detail": "나노신소재공학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-amse-ams1622609715:868",
-          "section": "소식",
-          "title": "[취업] 현대자동차 2026년 배터리 기술인력 채용",
-          "url": "https://home.knu.ac.kr/HOME/amse/sub.htm?mode=view&mv_data=aWR4PTg2OCZzdGFydFBhZ2U9MCZsaXN0Tm89NDQyJnRhYmxlPWV4X2Jic19kYXRhX2Ftc2UmbmF2X2NvZGU9YW1zMTYyMjYwOTcxNSZjb2RlPWF4eTZzelJxbG5zcCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
-        },
-        {
-          "channel_id": "notice-61c2fdac4b03",
-          "dday": null,
-          "detail": "나노신소재공학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-amse-ams1622609715:869",
-          "section": "소식",
-          "title": "[취업] 현대자동차 2026년 배터리 기술인력 채용",
-          "url": "https://home.knu.ac.kr/HOME/amse/sub.htm?mode=view&mv_data=aWR4PTg2OSZzdGFydFBhZ2U9MCZsaXN0Tm89NDQzJnRhYmxlPWV4X2Jic19kYXRhX2Ftc2UmbmF2X2NvZGU9YW1zMTYyMjYwOTcxNSZjb2RlPWF4eTZzelJxbG5zcCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-61c2fdac4b03",
-          "deadline": null,
-          "postId": "knu-amse-ams1622609715:868",
-          "posted_at": "2026-12-16",
-          "reason": "new",
-          "title": "[취업] 현대자동차 2026년 배터리 기술인력 채용",
-          "url": "https://home.knu.ac.kr/HOME/amse/sub.htm?mode=view&mv_data=aWR4PTg2OCZzdGFydFBhZ2U9MCZsaXN0Tm89NDQyJnRhYmxlPWV4X2Jic19kYXRhX2Ftc2UmbmF2X2NvZGU9YW1zMTYyMjYwOTcxNSZjb2RlPWF4eTZzelJxbG5zcCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
-        },
-        {
-          "channel_id": "notice-61c2fdac4b03",
-          "deadline": null,
-          "postId": "knu-amse-ams1622609715:869",
-          "posted_at": "2026-12-16",
-          "reason": "new",
-          "title": "[취업] 현대자동차 2026년 배터리 기술인력 채용",
-          "url": "https://home.knu.ac.kr/HOME/amse/sub.htm?mode=view&mv_data=aWR4PTg2OSZzdGFydFBhZ2U9MCZsaXN0Tm89NDQzJnRhYmxlPWV4X2Jic19kYXRhX2Ftc2UmbmF2X2NvZGU9YW1zMTYyMjYwOTcxNSZjb2RlPWF4eTZzelJxbG5zcCZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
-        }
-      ],
-      "script": "현대자동차가 2026년 12월 14일부터 23일까지 배터리 기술인력 채용합니다. 고등학교 졸업 이상이면 지원 가능해요. 지원서는 현대자동차 인재채용 홈페이지에서 접수하세요.",
-      "title": "[취업] 현대자동차 2026년 배터리 기술인력 채용"
-    },
-    {
-      "audio": "03ba3c7d8b2081bf814a4813843077b85e0199c2df63c7839ff41a2f1e0df870.mp3",
-      "channel_id": "06bb6423817713aca2bba2ce",
-      "channel_ids": [
-        "notice-2fdcd3cab366"
-      ],
-      "cues": [
-        {
-          "end_sec": 10.728,
-          "start_sec": 0,
-          "text": "생활관 생활관생 수시 모집 안내. 시스템 신청 후 입주 희망일 전 주 수요일 18시까지 메일로 학번, 성명, 입주희망일 제출요함."
-        }
-      ],
-      "duration_sec": 10.728,
-      "id": "06bb6423817713aca2bba2ce",
-      "items": [
-        {
-          "channel_id": "notice-2fdcd3cab366",
-          "dday": null,
-          "detail": "노어노문학과 · 학부 공지사항 · 2026-12-16",
-          "postId": "knu-knurussian-knu1742773842:3317",
-          "section": "소식",
-          "title": "[동계방학, 수시모집] 2026학년도 동계방학 생활관생 수시 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/knurussian/sub.htm?mode=view&mv_data=aWR4PTMzMTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyNzgmdGFibGU9ZXhfYmJzX2RhdGFfa251cnVzc2lhbiZuYXZfY29kZT1rbnUxNzQyNzczODQyJmNvZGU9QnFZdFplV1VrYkd0JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-2fdcd3cab366",
-          "deadline": null,
-          "postId": "knu-knurussian-knu1742773842:3317",
-          "posted_at": "2026-12-16",
-          "reason": "new",
-          "title": "[동계방학, 수시모집] 2026학년도 동계방학 생활관생 수시 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/knurussian/sub.htm?mode=view&mv_data=aWR4PTMzMTcmc3RhcnRQYWdlPTAmbGlzdE5vPTEyNzgmdGFibGU9ZXhfYmJzX2RhdGFfa251cnVzc2lhbiZuYXZfY29kZT1rbnUxNzQyNzczODQyJmNvZGU9QnFZdFplV1VrYkd0JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        }
-      ],
-      "script": "생활관 생활관생 수시 모집 안내. 시스템 신청 후 입주 희망일 전 주 수요일 18시까지 메일로 학번, 성명, 입주희망일 제출요함.",
-      "title": "[동계방학, 수시모집] 2026학년도 동계방학 생활관생 수시 모집 안내"
-    },
-    {
-      "audio": "81db8046685ad961fa9f5703bdec1c393943a01e302aa36efeacebb288983501.mp3",
+      "audio": "bfcd9c51a730bc17c510dac63fc198395392f5e5f4ad0d95621503a1dab63815.mp3",
       "channel_id": "688f32d40c6214f13a3ce897",
       "channel_ids": [
         "notice-ddfc5b2ca163",
@@ -427,12 +368,12 @@
       ],
       "cues": [
         {
-          "end_sec": 7.392,
+          "end_sec": 8.088,
           "start_sec": 0,
-          "text": "지식재산 사업화 지원 공고, 12월 18일까지 접수. 시제품 제작 및 특허검증 지원입니다."
+          "text": "지식재산 사업화 지원 공고 기간 12월 18일까지입니다. 시제품 제작 및 특허검증을 위한 신청을 받고 있습니다."
         }
       ],
-      "duration_sec": 7.392,
+      "duration_sec": 8.088,
       "id": "688f32d40c6214f13a3ce897",
       "items": [
         {
@@ -475,74 +416,257 @@
           "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTkxNyZzdGFydFBhZ2U9MTAmbGlzdE5vPTgwNiZ0YWJsZT1leF9iYnNfZGF0YV9iY3N0MiZuYXZfY29kZT1iY3MxNjExMDYxMjk0JmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0mc2VjcmV0X21vZGU9MA=="
         }
       ],
-      "script": "지식재산 사업화 지원 공고, 12월 18일까지 접수. 시제품 제작 및 특허검증 지원입니다.",
+      "script": "지식재산 사업화 지원 공고 기간 12월 18일까지입니다. 시제품 제작 및 특허검증을 위한 신청을 받고 있습니다.",
       "title": "[안내] 2026년 제2차 경북대학교 지식재산 사업화 지원 사업 공고"
     },
     {
-      "audio": "08400ac43f322f7e1ab2f4920c1b0cdcda26067b991f72566af4ea8731fe596c.mp3",
-      "channel_id": "e0391f4f0af3541a6d139c65",
+      "audio": "5e3478d44e9923da6bba9279d6d1717c343fffda09da6782196e2eefe6540303.mp3",
+      "channel_id": "e37d0411282a8e25b5408804",
       "channel_ids": [
-        "notice-ddfc5b2ca163"
+        "notice-ddfc5b2ca163",
+        "notice-e1ec1bf0eb87"
       ],
       "cues": [
         {
-          "end_sec": 8.232,
+          "end_sec": 7.008,
           "start_sec": 0,
-          "text": "인권·젠더 교육 미이수자 명단을 안내드립니다. 2026.12.31까지 온라인 이수를 완료해 주세요."
+          "text": "대학원생, 박사후연수연구원은 12월 30일까지 우수논문 장려금 신청해야 합니다."
         }
       ],
-      "duration_sec": 8.232,
-      "id": "e0391f4f0af3541a6d139c65",
+      "duration_sec": 7.008,
+      "id": "e37d0411282a8e25b5408804",
       "items": [
         {
           "channel_id": "notice-ddfc5b2ca163",
           "dday": null,
-          "detail": "로봇공학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-robot-rob1623632307:942",
+          "detail": "로봇공학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-robot-rob1623632307:943",
           "section": "소식",
-          "title": "[학사][필수] 2026년 온라인 인권·젠더 교육 미이수자 명단(2026.12.14.기준) 및 이수 재안내 ★★",
-          "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?mode=view&mv_data=aWR4PTk0MiZzdGFydFBhZ2U9MCZsaXN0Tm89ODQzJnRhYmxlPWV4X2Jic19kYXRhX3JvYm90Jm5hdl9jb2RlPXJvYjE2MjM2MzIzMDcmY29kZT0yclQ4MThQbFhUM3Qmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[안내] [2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 안내",
+          "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?mode=view&mv_data=aWR4PTk0MyZzdGFydFBhZ2U9MCZsaXN0Tm89ODQ0JnRhYmxlPWV4X2Jic19kYXRhX3JvYm90Jm5hdl9jb2RlPXJvYjE2MjM2MzIzMDcmY29kZT0yclQ4MThQbFhUM3Qmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        },
+        {
+          "channel_id": "notice-e1ec1bf0eb87",
+          "dday": null,
+          "detail": "의생명융합공학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-bcst2-bcs1611061294:943",
+          "section": "소식",
+          "title": "[안내] [2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 안내",
+          "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTk0MyZzdGFydFBhZ2U9MCZsaXN0Tm89ODI1JnRhYmxlPWV4X2Jic19kYXRhX2Jjc3QyJm5hdl9jb2RlPWJjczE2MTEwNjEyOTQmY29kZT1ub3RpY2Umc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPSZzZWNyZXRfbW9kZT0w"
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
           "channel_id": "notice-ddfc5b2ca163",
-          "deadline": null,
-          "postId": "knu-robot-rob1623632307:942",
-          "posted_at": "2026-12-16",
+          "deadline": "2026-12-30",
+          "postId": "knu-robot-rob1623632307:943",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[학사][필수] 2026년 온라인 인권·젠더 교육 미이수자 명단(2026.12.14.기준) 및 이수 재안내 ★★",
-          "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?mode=view&mv_data=aWR4PTk0MiZzdGFydFBhZ2U9MCZsaXN0Tm89ODQzJnRhYmxlPWV4X2Jic19kYXRhX3JvYm90Jm5hdl9jb2RlPXJvYjE2MjM2MzIzMDcmY29kZT0yclQ4MThQbFhUM3Qmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[안내] [2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 안내",
+          "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?mode=view&mv_data=aWR4PTk0MyZzdGFydFBhZ2U9MCZsaXN0Tm89ODQ0JnRhYmxlPWV4X2Jic19kYXRhX3JvYm90Jm5hdl9jb2RlPXJvYjE2MjM2MzIzMDcmY29kZT0yclQ4MThQbFhUM3Qmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        },
+        {
+          "channel_id": "notice-e1ec1bf0eb87",
+          "deadline": "2026-12-30",
+          "postId": "knu-bcst2-bcs1611061294:943",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "[안내] [2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 안내",
+          "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTk0MyZzdGFydFBhZ2U9MCZsaXN0Tm89ODI1JnRhYmxlPWV4X2Jic19kYXRhX2Jjc3QyJm5hdl9jb2RlPWJjczE2MTEwNjEyOTQmY29kZT1ub3RpY2Umc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPSZzZWNyZXRfbW9kZT0w"
         }
       ],
-      "script": "인권·젠더 교육 미이수자 명단을 안내드립니다. 2026.12.31까지 온라인 이수를 완료해 주세요.",
-      "title": "[학사][필수] 2026년 온라인 인권·젠더 교육 미이수자 명단(2026.12.14.기준) 및 이수 재안내 ★★"
+      "script": "대학원생, 박사후연수연구원은 12월 30일까지 우수논문 장려금 신청해야 합니다.",
+      "title": "[안내] [2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 안내"
     },
     {
-      "audio": "f0309abca919604fd5a88d67aa126b7c0d07066ebfdf79582764b87df39071ef.mp3",
-      "channel_id": "30c7ecb87513476ab5dea369",
+      "audio": "13e16266a823bd13596b32323497236b46fc440403fc4e430ae8ec171c84199d.mp3",
+      "channel_id": "8ffbb50296fb7b3661009422",
+      "channel_ids": [
+        "notice-fe90b8f3beb7"
+      ],
+      "cues": [
+        {
+          "end_sec": 9.936,
+          "start_sec": 0,
+          "text": "무논문 석사학위 신청을 12월 31일까지 하세요. 소속학과 사무실에 신청원과 성적증명서를 제출해 주세요."
+        }
+      ],
+      "duration_sec": 9.936,
+      "id": "8ffbb50296fb7b3661009422",
+      "items": [
+        {
+          "channel_id": "notice-fe90b8f3beb7",
+          "dday": null,
+          "detail": "말/특수동물학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-spanimal-spa1622450979:2160",
+          "section": "소식",
+          "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내",
+          "url": "https://home.knu.ac.kr/HOME/spanimal/sub.htm?mode=view&mv_data=aWR4PTIxNjAmc3RhcnRQYWdlPTAmbGlzdE5vPTE0MSZ0YWJsZT1leF9iYnNfZGF0YV9zcGFuaW1hbCZuYXZfY29kZT1zcGExNjIyNDUwOTc5JmNvZGU9VnhZaUIyYjdIRklKJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-fe90b8f3beb7",
+          "deadline": "2026-12-31",
+          "postId": "knu-spanimal-spa1622450979:2160",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내",
+          "url": "https://home.knu.ac.kr/HOME/spanimal/sub.htm?mode=view&mv_data=aWR4PTIxNjAmc3RhcnRQYWdlPTAmbGlzdE5vPTE0MSZ0YWJsZT1leF9iYnNfZGF0YV9zcGFuaW1hbCZuYXZfY29kZT1zcGExNjIyNDUwOTc5JmNvZGU9VnhZaUIyYjdIRklKJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "무논문 석사학위 신청을 12월 31일까지 하세요. 소속학과 사무실에 신청원과 성적증명서를 제출해 주세요.",
+      "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내"
+    },
+    {
+      "audio": "c991337d71d06f845e43edbda99b2b939d8b4942b10da8e0657825bd48004c96.mp3",
+      "channel_id": "ad42cb24d06a72faf7a5e770",
+      "channel_ids": [
+        "notice-f4ac509b75c4"
+      ],
+      "cues": [
+        {
+          "end_sec": 7.728,
+          "start_sec": 0,
+          "text": "대학원생·박사후연수연구원은 1월 5일까지 학과사무실에 우수논문 장려금 신청서를 제출하세요."
+        }
+      ],
+      "duration_sec": 7.728,
+      "id": "ad42cb24d06a72faf7a5e770",
+      "items": [
+        {
+          "channel_id": "notice-f4ac509b75c4",
+          "dday": null,
+          "detail": "물리학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-physics-phy1645592197:4865",
+          "section": "소식",
+          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림(12.30.(수)까지 학과사무실로 제출하여 주시기 바랍니다.)",
+          "url": "https://home.knu.ac.kr/HOME/physics/sub.htm?mode=view&mv_data=aWR4PTQ4NjUmc3RhcnRQYWdlPTAmbGlzdE5vPTMyMTImdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2ljcyZuYXZfY29kZT1waHkxNjQ1NTkyMTk3JmNvZGU9S1p0RFZQaUNCN1VwJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-f4ac509b75c4",
+          "deadline": "2027-01-05",
+          "postId": "knu-physics-phy1645592197:4865",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림(12.30.(수)까지 학과사무실로 제출하여 주시기 바랍니다.)",
+          "url": "https://home.knu.ac.kr/HOME/physics/sub.htm?mode=view&mv_data=aWR4PTQ4NjUmc3RhcnRQYWdlPTAmbGlzdE5vPTMyMTImdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2ljcyZuYXZfY29kZT1waHkxNjQ1NTkyMTk3JmNvZGU9S1p0RFZQaUNCN1VwJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "대학원생·박사후연수연구원은 1월 5일까지 학과사무실에 우수논문 장려금 신청서를 제출하세요.",
+      "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림(12.30.(수)까지 학과사무실로 제출하여 주시기 바랍니다.)"
+    },
+    {
+      "audio": "1f49bc4adfd5f648ea6bd898d5d2ab9cdd681cc004fdbd1f5bd86729dcb9208d.mp3",
+      "channel_id": "5968b7bfaa648dbe5076b4cf",
+      "channel_ids": [
+        "notice-f4ac509b75c4"
+      ],
+      "cues": [
+        {
+          "end_sec": 11.616,
+          "start_sec": 0,
+          "text": "도서관은 겨울방학 동안 학부·대학원 재학생에게 책 대출 수를 확대해요. 2026.12.21부터 2027.2.11까지 진행돼요."
+        }
+      ],
+      "duration_sec": 11.616,
+      "id": "5968b7bfaa648dbe5076b4cf",
+      "items": [
+        {
+          "channel_id": "notice-f4ac509b75c4",
+          "dday": null,
+          "detail": "물리학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-physics-phy1645592197:4866",
+          "section": "소식",
+          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내",
+          "url": "https://home.knu.ac.kr/HOME/physics/sub.htm?mode=view&mv_data=aWR4PTQ4NjYmc3RhcnRQYWdlPTAmbGlzdE5vPTMyMTEmdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2ljcyZuYXZfY29kZT1waHkxNjQ1NTkyMTk3JmNvZGU9S1p0RFZQaUNCN1VwJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-f4ac509b75c4",
+          "deadline": null,
+          "postId": "knu-physics-phy1645592197:4866",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내",
+          "url": "https://home.knu.ac.kr/HOME/physics/sub.htm?mode=view&mv_data=aWR4PTQ4NjYmc3RhcnRQYWdlPTAmbGlzdE5vPTMyMTEmdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2ljcyZuYXZfY29kZT1waHkxNjQ1NTkyMTk3JmNvZGU9S1p0RFZQaUNCN1VwJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "도서관은 겨울방학 동안 학부·대학원 재학생에게 책 대출 수를 확대해요. 2026.12.21부터 2027.2.11까지 진행돼요.",
+      "title": "겨울방학 특별대출(책수 확대) 이벤트 안내"
+    },
+    {
+      "audio": "b1880867a81144e3acbd00105aac4ff0cfd99eafb3febdd1eb649e2bedc87f45.mp3",
+      "channel_id": "5cddc7d8167c4d949abbc975",
+      "channel_ids": [
+        "notice-f4ac509b75c4"
+      ],
+      "cues": [
+        {
+          "end_sec": 12.048,
+          "start_sec": 0,
+          "text": "2027년 2월 졸업예정자 중 교직과정 이수자들은 1월 11일부터 13일까지 통합정보시스템에서 신청 후, 소속학과 사무실로 서류를 제출해야 합니다."
+        }
+      ],
+      "duration_sec": 12.048,
+      "id": "5cddc7d8167c4d949abbc975",
+      "items": [
+        {
+          "channel_id": "notice-f4ac509b75c4",
+          "dday": null,
+          "detail": "물리학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-physics-phy1645592197:4867",
+          "section": "소식",
+          "title": "2027년 2월 졸업예정자에 대한 교원자격무시험검정 신청",
+          "url": "https://home.knu.ac.kr/HOME/physics/sub.htm?mode=view&mv_data=aWR4PTQ4Njcmc3RhcnRQYWdlPTAmbGlzdE5vPTMyMTImdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2ljcyZuYXZfY29kZT1waHkxNjQ1NTkyMTk3JmNvZGU9S1p0RFZQaUNCN1VwJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-f4ac509b75c4",
+          "deadline": null,
+          "postId": "knu-physics-phy1645592197:4867",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "2027년 2월 졸업예정자에 대한 교원자격무시험검정 신청",
+          "url": "https://home.knu.ac.kr/HOME/physics/sub.htm?mode=view&mv_data=aWR4PTQ4Njcmc3RhcnRQYWdlPTAmbGlzdE5vPTMyMTImdGFibGU9ZXhfYmJzX2RhdGFfcGh5c2ljcyZuYXZfY29kZT1waHkxNjQ1NTkyMTk3JmNvZGU9S1p0RFZQaUNCN1VwJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "2027년 2월 졸업예정자 중 교직과정 이수자들은 1월 11일부터 13일까지 통합정보시스템에서 신청 후, 소속학과 사무실로 서류를 제출해야 합니다.",
+      "title": "2027년 2월 졸업예정자에 대한 교원자격무시험검정 신청"
+    },
+    {
+      "audio": "1082ae52568a38427ef437210fe919bdc4ff03e249cef747c1cc57abdf3abeb0.mp3",
+      "channel_id": "6d77e9b6bc8aaa868b6aef49",
       "channel_ids": [
         "notice-2ae1ca96e3de"
       ],
       "cues": [
         {
-          "end_sec": 15.408,
+          "end_sec": 10.368,
           "start_sec": 0,
-          "text": "2027년 수성미래교육관 대학생 교육봉사자 모집해요. 활동기간 2027.1~12, 장소는 대구 수성구 유니버시아드로 180-1. 1일 4시간 멘토 및 운영 지원. 홈페이지에서 신청해요."
+          "text": "사범대학 재학생은 12월 17일부터 21일까지 지원서를 이메일로 제출하고, 22일 오후 1시 팔달초 2층 도서관에서 사전연수를 합니다."
         }
       ],
-      "duration_sec": 15.408,
-      "id": "30c7ecb87513476ab5dea369",
+      "duration_sec": 10.368,
+      "id": "6d77e9b6bc8aaa868b6aef49",
       "items": [
         {
           "channel_id": "notice-2ae1ca96e3de",
           "dday": null,
-          "detail": "사범대학 · 공지사항 · 2026-12-16",
-          "postId": "knu-education-edu1623200393:440",
+          "detail": "사범대학 · 공지사항 · 2026-12-17",
+          "postId": "knu-education-edu1623200393:441",
           "section": "소식",
-          "title": "(교육봉사)2027년 수성미래교육관 대학생 교육봉사자 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/education/sub.htm?mode=view&mv_data=aWR4PTQ0MCZzdGFydFBhZ2U9MCZsaXN0Tm89MjI1JnRhYmxlPWV4X2Jic19kYXRhX2VkdWNhdGlvbiZuYXZfY29kZT1lZHUxNjIzMjAwMzkzJmNvZGU9bzVaUW5sNTdXV0s3JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "(교육봉사) 2026학년도 대구팔달초등학교 교육봉사자 모집",
+          "url": "https://home.knu.ac.kr/HOME/education/sub.htm?mode=view&mv_data=aWR4PTQ0MSZzdGFydFBhZ2U9MCZsaXN0Tm89MjI2JnRhYmxlPWV4X2Jic19kYXRhX2VkdWNhdGlvbiZuYXZfY29kZT1lZHUxNjIzMjAwMzkzJmNvZGU9bzVaUW5sNTdXV0s3JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
       "kind": "notice",
@@ -550,30 +674,30 @@
         {
           "channel_id": "notice-2ae1ca96e3de",
           "deadline": null,
-          "postId": "knu-education-edu1623200393:440",
-          "posted_at": "2026-12-16",
+          "postId": "knu-education-edu1623200393:441",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "(교육봉사)2027년 수성미래교육관 대학생 교육봉사자 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/education/sub.htm?mode=view&mv_data=aWR4PTQ0MCZzdGFydFBhZ2U9MCZsaXN0Tm89MjI1JnRhYmxlPWV4X2Jic19kYXRhX2VkdWNhdGlvbiZuYXZfY29kZT1lZHUxNjIzMjAwMzkzJmNvZGU9bzVaUW5sNTdXV0s3JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "(교육봉사) 2026학년도 대구팔달초등학교 교육봉사자 모집",
+          "url": "https://home.knu.ac.kr/HOME/education/sub.htm?mode=view&mv_data=aWR4PTQ0MSZzdGFydFBhZ2U9MCZsaXN0Tm89MjI2JnRhYmxlPWV4X2Jic19kYXRhX2VkdWNhdGlvbiZuYXZfY29kZT1lZHUxNjIzMjAwMzkzJmNvZGU9bzVaUW5sNTdXV0s3JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
-      "script": "2027년 수성미래교육관 대학생 교육봉사자 모집해요. 활동기간 2027.1~12, 장소는 대구 수성구 유니버시아드로 180-1. 1일 4시간 멘토 및 운영 지원. 홈페이지에서 신청해요.",
-      "title": "(교육봉사)2027년 수성미래교육관 대학생 교육봉사자 모집 안내"
+      "script": "사범대학 재학생은 12월 17일부터 21일까지 지원서를 이메일로 제출하고, 22일 오후 1시 팔달초 2층 도서관에서 사전연수를 합니다.",
+      "title": "(교육봉사) 2026학년도 대구팔달초등학교 교육봉사자 모집"
     },
     {
-      "audio": "f2b741f4077e91afffdbcd916b5eb30b8a229a1001717db79437b4ec22128ff0.mp3",
+      "audio": "db05bf7c12c30941d8d3b28063dd844f8aaa8c12f9ac0797697792a624175f9a.mp3",
       "channel_id": "55e12950788870edc8953acb",
       "channel_ids": [
         "notice-bbfcc8756400"
       ],
       "cues": [
         {
-          "end_sec": 9.72,
+          "end_sec": 10.032,
           "start_sec": 0,
-          "text": "2026학년도 KNU 배리어프리 정신건강 힐링 프로그램, 12월 18일 오후 12시까지 온라인 신청 가능해요."
+          "text": "장애학생지원센터가 12월 23일 13시에 실시하는 배리어프리 정신건강 프로그램에, 12월 18일 오후 12시까지 신청해 주세요."
         }
       ],
-      "duration_sec": 9.72,
+      "duration_sec": 10.032,
       "id": "55e12950788870edc8953acb",
       "items": [
         {
@@ -598,105 +722,187 @@
           "url": "https://home.knu.ac.kr/HOME/knusw/sub.htm?mode=view&mv_data=aWR4PTkwODkmc3RhcnRQYWdlPTAmbGlzdE5vPTMxMTYmdGFibGU9ZXhfYmJzX2RhdGFfa251c3cmbmF2X2NvZGU9a251MTYyMzAyNjE3OCZjb2RlPW5SSTkwWkV2M0VkUyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
-      "script": "2026학년도 KNU 배리어프리 정신건강 힐링 프로그램, 12월 18일 오후 12시까지 온라인 신청 가능해요.",
+      "script": "장애학생지원센터가 12월 23일 13시에 실시하는 배리어프리 정신건강 프로그램에, 12월 18일 오후 12시까지 신청해 주세요.",
       "title": "2026학년도 KNU 배리어프리(Barrier-Free) 정신건강 증진 및 힐링 문화체험 프로그램"
     },
     {
-      "audio": "854c3a585ac255d46d6183cf1e3ef4210ec410e88e6f84e2f9456964180a6450.mp3",
-      "channel_id": "f50e9f3c2fe0271cc859b621",
+      "audio": "7a72c284cf9a6fc6663d5ac8494fc91b2245832ff8293262c6177308523c49a8.mp3",
+      "channel_id": "8b6a5b552bdc62be5356c2c5",
       "channel_ids": [
-        "notice-f310e00db70c"
+        "notice-472ae4378387"
       ],
       "cues": [
         {
-          "end_sec": 9.6,
+          "end_sec": 6.936,
           "start_sec": 0,
-          "text": "K-로봇 그랜드 챌린지 참가 신청 마감 12월 30일까지. 소노 비발디파크, 2월 14일~17일. 홈페이지에서 신청하세요."
+          "text": "가계곤란 학생은 12월 9일부터 1월 5일까지 학과 사무실에 서류를 제출해 주세요."
         }
       ],
-      "duration_sec": 9.6,
-      "id": "f50e9f3c2fe0271cc859b621",
+      "duration_sec": 6.936,
+      "id": "8b6a5b552bdc62be5356c2c5",
       "items": [
         {
-          "channel_id": "notice-f310e00db70c",
+          "channel_id": "notice-472ae4378387",
           "dday": null,
-          "detail": "스마트모빌리티공학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-mobility-mob1692863999:511",
+          "detail": "수학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-math-mat1623029308:3518",
           "section": "소식",
-          "title": "한국로봇종합학술대회(KRoC 2027) K-로봇 그랜드 챌린지 참가 안내 (27.2.14~17)",
-          "url": "https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTUxMSZzdGFydFBhZ2U9MCZsaXN0Tm89NDUzJnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[대학원]2027학년도 1학기 대학원 재학생 비전장학금(가계곤란) 신청 안내",
+          "url": "https://home.knu.ac.kr/HOME/math/sub.htm?mode=view&mv_data=aWR4PTM1MTgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4ODgmdGFibGU9ZXhfYmJzX2RhdGFfbWF0aCZuYXZfY29kZT1tYXQxNjIzMDI5MzA4JmNvZGU9dUR6MlNTZVJsTnJ0JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
-          "channel_id": "notice-f310e00db70c",
-          "deadline": "2026-12-30",
-          "postId": "knu-mobility-mob1692863999:511",
-          "posted_at": "2026-12-16",
+          "channel_id": "notice-472ae4378387",
+          "deadline": null,
+          "postId": "knu-math-mat1623029308:3518",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "한국로봇종합학술대회(KRoC 2027) K-로봇 그랜드 챌린지 참가 안내 (27.2.14~17)",
-          "url": "https://home.knu.ac.kr/HOME/mobility/sub.htm?mode=view&mv_data=aWR4PTUxMSZzdGFydFBhZ2U9MCZsaXN0Tm89NDUzJnRhYmxlPWV4X2Jic19kYXRhX21vYmlsaXR5Jm5hdl9jb2RlPW1vYjE2OTI4NjM5OTkmY29kZT1ZZ2JHUFpOSllySDUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[대학원]2027학년도 1학기 대학원 재학생 비전장학금(가계곤란) 신청 안내",
+          "url": "https://home.knu.ac.kr/HOME/math/sub.htm?mode=view&mv_data=aWR4PTM1MTgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4ODgmdGFibGU9ZXhfYmJzX2RhdGFfbWF0aCZuYXZfY29kZT1tYXQxNjIzMDI5MzA4JmNvZGU9dUR6MlNTZVJsTnJ0JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
-      "script": "K-로봇 그랜드 챌린지 참가 신청 마감 12월 30일까지. 소노 비발디파크, 2월 14일~17일. 홈페이지에서 신청하세요.",
-      "title": "한국로봇종합학술대회(KRoC 2027) K-로봇 그랜드 챌린지 참가 안내 (27.2.14~17)"
+      "script": "가계곤란 학생은 12월 9일부터 1월 5일까지 학과 사무실에 서류를 제출해 주세요.",
+      "title": "[대학원]2027학년도 1학기 대학원 재학생 비전장학금(가계곤란) 신청 안내"
     },
     {
-      "audio": "e4a21eae97477f3a74e1218872e20e047bd4582ca23943f189d2073929eb6fa1.mp3",
-      "channel_id": "e82f7f6709a6129643910e85",
+      "audio": "d300ebad6bcf72105db30843e2c51887db178a9ecbfaf5236b269dfcfe6d073f.mp3",
+      "channel_id": "ce753056b101d8135cc995d1",
+      "channel_ids": [
+        "notice-472ae4378387"
+      ],
+      "cues": [
+        {
+          "end_sec": 10.656,
+          "start_sec": 0,
+          "text": "석·박사 학위 예정자, 지도교수 추천자, 동창회비 납부자 중 학술논문을 제출해 주세요. 2027.1.5~8까지 신청 가능해요."
+        }
+      ],
+      "duration_sec": 10.656,
+      "id": "ce753056b101d8135cc995d1",
+      "items": [
+        {
+          "channel_id": "notice-472ae4378387",
+          "dday": null,
+          "detail": "수학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-math-mat1623029308:3519",
+          "section": "소식",
+          "title": "[대학원]「제11회 경북대학교 대학원동창회 학술상」공모 안내",
+          "url": "https://home.knu.ac.kr/HOME/math/sub.htm?mode=view&mv_data=aWR4PTM1MTkmc3RhcnRQYWdlPTAmbGlzdE5vPTI4ODkmdGFibGU9ZXhfYmJzX2RhdGFfbWF0aCZuYXZfY29kZT1tYXQxNjIzMDI5MzA4JmNvZGU9dUR6MlNTZVJsTnJ0JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-472ae4378387",
+          "deadline": null,
+          "postId": "knu-math-mat1623029308:3519",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "[대학원]「제11회 경북대학교 대학원동창회 학술상」공모 안내",
+          "url": "https://home.knu.ac.kr/HOME/math/sub.htm?mode=view&mv_data=aWR4PTM1MTkmc3RhcnRQYWdlPTAmbGlzdE5vPTI4ODkmdGFibGU9ZXhfYmJzX2RhdGFfbWF0aCZuYXZfY29kZT1tYXQxNjIzMDI5MzA4JmNvZGU9dUR6MlNTZVJsTnJ0JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "석·박사 학위 예정자, 지도교수 추천자, 동창회비 납부자 중 학술논문을 제출해 주세요. 2027.1.5~8까지 신청 가능해요.",
+      "title": "[대학원]「제11회 경북대학교 대학원동창회 학술상」공모 안내"
+    },
+    {
+      "audio": "f22020cd7d4abebd8f7b61208ed7936e16619e0a528672c8e40bc712444eeea5.mp3",
+      "channel_id": "6666eb237b316f1866dbf5a0",
+      "channel_ids": [
+        "notice-97fffffebd44"
+      ],
+      "cues": [
+        {
+          "end_sec": 8.856,
+          "start_sec": 0,
+          "text": "가정종합사회복지관, 2027년 동계 사회복지현장실습생 모집해요. 희망 학생은 첨부 파일을 참고해 주세요."
+        }
+      ],
+      "duration_sec": 8.856,
+      "id": "6666eb237b316f1866dbf5a0",
+      "items": [
+        {
+          "channel_id": "notice-97fffffebd44",
+          "dday": null,
+          "detail": "아동학부 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-knuchild-knu1623370362:1451",
+          "section": "소식",
+          "title": "2027년 동계 가정종합사회복지관 사회복지현장실습생 모집안내",
+          "url": "https://home.knu.ac.kr/HOME/knuchild/sub.htm?mode=view&mv_data=aWR4PTE0NTEmc3RhcnRQYWdlPTAmbGlzdE5vPTY4MyZ0YWJsZT1leF9iYnNfZGF0YV9rbnVjaGlsZCZuYXZfY29kZT1rbnUxNjIzMzcwMzYyJmNvZGU9cHU2dDU3Y1ZFR1hVJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-97fffffebd44",
+          "deadline": null,
+          "postId": "knu-knuchild-knu1623370362:1451",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "2027년 동계 가정종합사회복지관 사회복지현장실습생 모집안내",
+          "url": "https://home.knu.ac.kr/HOME/knuchild/sub.htm?mode=view&mv_data=aWR4PTE0NTEmc3RhcnRQYWdlPTAmbGlzdE5vPTY4MyZ0YWJsZT1leF9iYnNfZGF0YV9rbnVjaGlsZCZuYXZfY29kZT1rbnUxNjIzMzcwMzYyJmNvZGU9cHU2dDU3Y1ZFR1hVJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "가정종합사회복지관, 2027년 동계 사회복지현장실습생 모집해요. 희망 학생은 첨부 파일을 참고해 주세요.",
+      "title": "2027년 동계 가정종합사회복지관 사회복지현장실습생 모집안내"
+    },
+    {
+      "audio": "d90e27d6fb9883f1fe91dd92082f3fb69aa784c05156e0a3d661c0e2024aeaea.mp3",
+      "channel_id": "faa038d377b1f5a774a093c4",
       "channel_ids": [
         "notice-a1540deb2a6f"
       ],
       "cues": [
         {
-          "end_sec": 15.36,
+          "end_sec": 6.528,
           "start_sec": 0,
-          "text": "2027학년도 신입생 오리엔테이션은 2월 26일 오전 9시 30분, 오후 2시에 대강당에서 진행돼요. 각 단과대학별로 참가합니다. 학과 OT는 같은 날에 교차해 주세요."
+          "text": "대학원생·박사후연수연구원은 12월 30일까지 우수논문 장려금 신청해야 합니다."
         }
       ],
-      "duration_sec": 15.36,
-      "id": "e82f7f6709a6129643910e85",
+      "duration_sec": 6.528,
+      "id": "faa038d377b1f5a774a093c4",
       "items": [
         {
           "channel_id": "notice-a1540deb2a6f",
           "dday": null,
-          "detail": "윤리교육과 · 공지사항 · 2026-12-16",
-          "postId": "knu-ethedu-eth1622460163:2573",
+          "detail": "윤리교육과 · 공지사항 · 2026-12-17",
+          "postId": "knu-ethedu-eth1622460163:2574",
           "section": "소식",
-          "title": "2027학년도 학부 신입생 오리엔테이션 실시 안내",
-          "url": "https://home.knu.ac.kr/HOME/ethedu/sub.htm?mode=view&mv_data=aWR4PTI1NzMmc3RhcnRQYWdlPTAmbGlzdE5vPTE0MDkmdGFibGU9ZXhfYmJzX2RhdGFfZXRoZWR1Jm5hdl9jb2RlPWV0aDE2MjI0NjAxNjMmY29kZT1vOWx2dVY2MGt1VmYmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림",
+          "url": "https://home.knu.ac.kr/HOME/ethedu/sub.htm?mode=view&mv_data=aWR4PTI1NzQmc3RhcnRQYWdlPTAmbGlzdE5vPTE0MTAmdGFibGU9ZXhfYmJzX2RhdGFfZXRoZWR1Jm5hdl9jb2RlPWV0aDE2MjI0NjAxNjMmY29kZT1vOWx2dVY2MGt1VmYmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
           "channel_id": "notice-a1540deb2a6f",
-          "deadline": null,
-          "postId": "knu-ethedu-eth1622460163:2573",
-          "posted_at": "2026-12-16",
+          "deadline": "2026-12-30",
+          "postId": "knu-ethedu-eth1622460163:2574",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "2027학년도 학부 신입생 오리엔테이션 실시 안내",
-          "url": "https://home.knu.ac.kr/HOME/ethedu/sub.htm?mode=view&mv_data=aWR4PTI1NzMmc3RhcnRQYWdlPTAmbGlzdE5vPTE0MDkmdGFibGU9ZXhfYmJzX2RhdGFfZXRoZWR1Jm5hdl9jb2RlPWV0aDE2MjI0NjAxNjMmY29kZT1vOWx2dVY2MGt1VmYmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림",
+          "url": "https://home.knu.ac.kr/HOME/ethedu/sub.htm?mode=view&mv_data=aWR4PTI1NzQmc3RhcnRQYWdlPTAmbGlzdE5vPTE0MTAmdGFibGU9ZXhfYmJzX2RhdGFfZXRoZWR1Jm5hdl9jb2RlPWV0aDE2MjI0NjAxNjMmY29kZT1vOWx2dVY2MGt1VmYmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "2027학년도 신입생 오리엔테이션은 2월 26일 오전 9시 30분, 오후 2시에 대강당에서 진행돼요. 각 단과대학별로 참가합니다. 학과 OT는 같은 날에 교차해 주세요.",
-      "title": "2027학년도 학부 신입생 오리엔테이션 실시 안내"
+      "script": "대학원생·박사후연수연구원은 12월 30일까지 우수논문 장려금 신청해야 합니다.",
+      "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림"
     },
     {
-      "audio": "967f444f6fa727513ece5a9fa69c82cbe79e7ce2e360afaa3cf0767371794e4b.mp3",
+      "audio": "49a8d0e962251ef247da227402a77ab72b6f875803e8cb8bca451d4780f295b0.mp3",
       "channel_id": "83a6da3ae90c315352fa0853",
       "channel_ids": [
         "notice-a1c0cc5412ca"
       ],
       "cues": [
         {
-          "end_sec": 10.296,
+          "end_sec": 11.112,
           "start_sec": 0,
-          "text": "응용생명과학부 전공배정 신청 기간은 12월 9일부터 18일까지입니다. 서명이 담긴 신청서를 이메일이나 직접 방문으로 제출해 주세요."
+          "text": "응용생명과학부 전공배정 신청을 12월 18일까지 해주세요. 이메일이나 농4-207, 농1-405에서 서명한 신청서 제출하세요."
         }
       ],
-      "duration_sec": 10.296,
+      "duration_sec": 11.112,
       "id": "83a6da3ae90c315352fa0853",
       "items": [
         {
@@ -721,33 +927,33 @@
           "url": "https://home.knu.ac.kr/HOME/appbio/sub.htm?mode=view&mv_data=aWR4PTE4JnN0YXJ0UGFnZT0wJmxpc3RObz0xNCZ0YWJsZT1leF9iYnNfZGF0YV9hcHBiaW8mbmF2X2NvZGU9YXBwMTcwMDQ0NDI3MCZjb2RlPWtMVlE1bExZU2x4bSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
-      "script": "응용생명과학부 전공배정 신청 기간은 12월 9일부터 18일까지입니다. 서명이 담긴 신청서를 이메일이나 직접 방문으로 제출해 주세요.",
+      "script": "응용생명과학부 전공배정 신청을 12월 18일까지 해주세요. 이메일이나 농4-207, 농1-405에서 서명한 신청서 제출하세요.",
       "title": "2026학년도 2학기 전공배정 신청 안내"
     },
     {
-      "audio": "08400ac43f322f7e1ab2f4920c1b0cdcda26067b991f72566af4ea8731fe596c.mp3",
-      "channel_id": "243074f5ba4da03cbe8ea993",
+      "audio": "db5cad9fb02a9ee6e41e0e39991f11b6f52e14af881d91a6de6fead7415463ca.mp3",
+      "channel_id": "f41842de0ef89ab808d96f1b",
       "channel_ids": [
         "notice-e1ec1bf0eb87"
       ],
       "cues": [
         {
-          "end_sec": 8.232,
+          "end_sec": 7.68,
           "start_sec": 0,
-          "text": "인권·젠더 교육 미이수자 명단을 안내드립니다. 2026.12.31까지 온라인 이수를 완료해 주세요."
+          "text": "2027년 1월 10일까지 지원서 온라인 작성. 관련학과 졸업자 중 미취업자만 지원 가능."
         }
       ],
-      "duration_sec": 8.232,
-      "id": "243074f5ba4da03cbe8ea993",
+      "duration_sec": 7.68,
+      "id": "f41842de0ef89ab808d96f1b",
       "items": [
         {
           "channel_id": "notice-e1ec1bf0eb87",
           "dday": null,
-          "detail": "의생명융합공학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-bcst2-bcs1611061294:941",
+          "detail": "의생명융합공학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-bcst2-bcs1611061294:942",
           "section": "소식",
-          "title": "[학사][필수] 2026년 온라인 인권·젠더 교육 미이수자 명단(2026.12.14.기준) 및 이수 재안내 ★★",
-          "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTk0MSZzdGFydFBhZ2U9MCZsaXN0Tm89ODI0JnRhYmxlPWV4X2Jic19kYXRhX2Jjc3QyJm5hdl9jb2RlPWJjczE2MTEwNjEyOTQmY29kZT1ub3RpY2Umc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[안내] 2027년 감염병 대응 전임상 전문인력 양성 아카데미 교육생 모집 안내 (~2027.1.10(일)까지)",
+          "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTk0MiZzdGFydFBhZ2U9MCZsaXN0Tm89ODI1JnRhYmxlPWV4X2Jic19kYXRhX2Jjc3QyJm5hdl9jb2RlPWJjczE2MTEwNjEyOTQmY29kZT1ub3RpY2Umc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
       "kind": "notice",
@@ -755,30 +961,153 @@
         {
           "channel_id": "notice-e1ec1bf0eb87",
           "deadline": null,
-          "postId": "knu-bcst2-bcs1611061294:941",
-          "posted_at": "2026-12-16",
+          "postId": "knu-bcst2-bcs1611061294:942",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[학사][필수] 2026년 온라인 인권·젠더 교육 미이수자 명단(2026.12.14.기준) 및 이수 재안내 ★★",
-          "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTk0MSZzdGFydFBhZ2U9MCZsaXN0Tm89ODI0JnRhYmxlPWV4X2Jic19kYXRhX2Jjc3QyJm5hdl9jb2RlPWJjczE2MTEwNjEyOTQmY29kZT1ub3RpY2Umc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "[안내] 2027년 감염병 대응 전임상 전문인력 양성 아카데미 교육생 모집 안내 (~2027.1.10(일)까지)",
+          "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?mode=view&mv_data=aWR4PTk0MiZzdGFydFBhZ2U9MCZsaXN0Tm89ODI1JnRhYmxlPWV4X2Jic19kYXRhX2Jjc3QyJm5hdl9jb2RlPWJjczE2MTEwNjEyOTQmY29kZT1ub3RpY2Umc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "인권·젠더 교육 미이수자 명단을 안내드립니다. 2026.12.31까지 온라인 이수를 완료해 주세요.",
-      "title": "[학사][필수] 2026년 온라인 인권·젠더 교육 미이수자 명단(2026.12.14.기준) 및 이수 재안내 ★★"
+      "script": "2027년 1월 10일까지 지원서 온라인 작성. 관련학과 졸업자 중 미취업자만 지원 가능.",
+      "title": "[안내] 2027년 감염병 대응 전임상 전문인력 양성 아카데미 교육생 모집 안내 (~2027.1.10(일)까지)"
     },
     {
-      "audio": "c36a02624d3f93ba44da75992912e6f873f88b13951dd70ddf59344aaeb8707c.mp3",
+      "audio": "bbafdee680f672493b7fea74c64bb2224d6f1e6238d6439d88b19b880ec6d807.mp3",
+      "channel_id": "3d2fcaa842672afdab40be2b",
+      "channel_ids": [
+        "notice-ecd686f730b2"
+      ],
+      "cues": [
+        {
+          "end_sec": 12.216,
+          "start_sec": 0,
+          "text": "대학원생은 12월 17일부터 28일까지 인문대행정실로 고정좌석 신청서를 제출해야 합니다. 사용 기간은 2027년 1월 1일부터 6월 30일까지입니다."
+        }
+      ],
+      "duration_sec": 12.216,
+      "id": "3d2fcaa842672afdab40be2b",
+      "items": [
+        {
+          "channel_id": "notice-ecd686f730b2",
+          "dday": null,
+          "detail": "인문대학 · 공지사항 · 2026-12-17",
+          "postId": "knu-humanities-hum1623199741:2019",
+          "section": "소식",
+          "title": "인문한국진흥관 대학원생공동연구실(207호) 사용 신청서 제출 안내",
+          "url": "https://home.knu.ac.kr/HOME/humanities/sub.htm?mode=view&mv_data=aWR4PTIwMTkmc3RhcnRQYWdlPTAmbGlzdE5vPTg3MyZ0YWJsZT1leF9iYnNfZGF0YV9odW1hbml0aWVzJm5hdl9jb2RlPWh1bTE2MjMxOTk3NDEmY29kZT1HUnJDUjhKT0IwejQmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-ecd686f730b2",
+          "deadline": null,
+          "postId": "knu-humanities-hum1623199741:2019",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "인문한국진흥관 대학원생공동연구실(207호) 사용 신청서 제출 안내",
+          "url": "https://home.knu.ac.kr/HOME/humanities/sub.htm?mode=view&mv_data=aWR4PTIwMTkmc3RhcnRQYWdlPTAmbGlzdE5vPTg3MyZ0YWJsZT1leF9iYnNfZGF0YV9odW1hbml0aWVzJm5hdl9jb2RlPWh1bTE2MjMxOTk3NDEmY29kZT1HUnJDUjhKT0IwejQmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "script": "대학원생은 12월 17일부터 28일까지 인문대행정실로 고정좌석 신청서를 제출해야 합니다. 사용 기간은 2027년 1월 1일부터 6월 30일까지입니다.",
+      "title": "인문한국진흥관 대학원생공동연구실(207호) 사용 신청서 제출 안내"
+    },
+    {
+      "audio": "61f81b51a96252ffcb4cb9170ec925cc714cd27913b72b187d8b4f434583e5bd.mp3",
+      "channel_id": "4ab049212535f6a61fba5b94",
+      "channel_ids": [
+        "notice-ecd686f730b2"
+      ],
+      "cues": [
+        {
+          "end_sec": 14.448,
+          "start_sec": 0,
+          "text": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집을 진행합니다. 12월 20일 13시부터 2월 21일 12시까지 신청 가능해요. 생활관 정보시스템에서 신청 후 메일로 접수하세요."
+        }
+      ],
+      "duration_sec": 14.448,
+      "id": "4ab049212535f6a61fba5b94",
+      "items": [
+        {
+          "channel_id": "notice-ecd686f730b2",
+          "dday": null,
+          "detail": "인문대학 · 공지사항 · 2026-12-17",
+          "postId": "knu-humanities-hum1623199741:2020",
+          "section": "소식",
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/humanities/sub.htm?mode=view&mv_data=aWR4PTIwMjAmc3RhcnRQYWdlPTAmbGlzdE5vPTg3MyZ0YWJsZT1leF9iYnNfZGF0YV9odW1hbml0aWVzJm5hdl9jb2RlPWh1bTE2MjMxOTk3NDEmY29kZT1HUnJDUjhKT0IwejQmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-ecd686f730b2",
+          "deadline": null,
+          "postId": "knu-humanities-hum1623199741:2020",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/humanities/sub.htm?mode=view&mv_data=aWR4PTIwMjAmc3RhcnRQYWdlPTAmbGlzdE5vPTg3MyZ0YWJsZT1leF9iYnNfZGF0YV9odW1hbml0aWVzJm5hdl9jb2RlPWh1bTE2MjMxOTk3NDEmY29kZT1HUnJDUjhKT0IwejQmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "script": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집을 진행합니다. 12월 20일 13시부터 2월 21일 12시까지 신청 가능해요. 생활관 정보시스템에서 신청 후 메일로 접수하세요.",
+      "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내"
+    },
+    {
+      "audio": "4d79d82ad48cf56f2f5edbc62fed9e1cf16059c1560f16446ed5568986fe1789.mp3",
+      "channel_id": "327908789242e05a8baa391a",
+      "channel_ids": [
+        "notice-d1802616c625"
+      ],
+      "cues": [
+        {
+          "end_sec": 12.12,
+          "start_sec": 0,
+          "text": "자율전공학부 학과선택 신청은 2026.12.31~2027.1.5까지 해야 합니다. 배정단위는 붙임파일 참조하세요. 문의는 학과배정 담당자에게요."
+        }
+      ],
+      "duration_sec": 12.12,
+      "id": "327908789242e05a8baa391a",
+      "items": [
+        {
+          "channel_id": "notice-d1802616c625",
+          "dday": null,
+          "detail": "자율전공학부 · 공지사항 · 2026-12-17",
+          "postId": "knu-udm-udm1623371432:1681",
+          "section": "소식",
+          "title": "[안내][필독]★2027년 1월 자율전공학부 학과선택 시행 계획 안내★",
+          "url": "https://home.knu.ac.kr/HOME/udm/sub.htm?mode=view&mv_data=aWR4PTE2ODEmc3RhcnRQYWdlPTAmbGlzdE5vPTk1NyZ0YWJsZT1leF9iYnNfZGF0YV91ZG0mbmF2X2NvZGU9dWRtMTYyMzM3MTQzMiZjb2RlPXdCYktoWFkxbEYwSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-d1802616c625",
+          "deadline": null,
+          "postId": "knu-udm-udm1623371432:1681",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "[안내][필독]★2027년 1월 자율전공학부 학과선택 시행 계획 안내★",
+          "url": "https://home.knu.ac.kr/HOME/udm/sub.htm?mode=view&mv_data=aWR4PTE2ODEmc3RhcnRQYWdlPTAmbGlzdE5vPTk1NyZ0YWJsZT1leF9iYnNfZGF0YV91ZG0mbmF2X2NvZGU9dWRtMTYyMzM3MTQzMiZjb2RlPXdCYktoWFkxbEYwSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
+        }
+      ],
+      "script": "자율전공학부 학과선택 신청은 2026.12.31~2027.1.5까지 해야 합니다. 배정단위는 붙임파일 참조하세요. 문의는 학과배정 담당자에게요.",
+      "title": "[안내][필독]★2027년 1월 자율전공학부 학과선택 시행 계획 안내★"
+    },
+    {
+      "audio": "b0257e2ac84cdc814ee5b67d51ff28ab2aad5cc05c2e7c3b679793fabf35f5c7.mp3",
       "channel_id": "a6bde7fe6e188b6b6d9ff1f5",
       "channel_ids": [
         "notice-1cbb3d90d081"
       ],
       "cues": [
         {
-          "end_sec": 9.792,
+          "end_sec": 9.816,
           "start_sec": 0,
-          "text": "조기취업 출석인정 대상자들은 12월 18일까지 <별지 2호> 신청서와 재직증명서, 사회보험 가입내역서를 제출하세요."
+          "text": "조기취업 출석인정 대상자들은 12월 18일까지 <별지 2호> 신청서와 재직증명서, 사회보험 가입내역서를 제출해야 합니다."
         }
       ],
-      "duration_sec": 9.792,
+      "duration_sec": 9.816,
       "id": "a6bde7fe6e188b6b6d9ff1f5",
       "items": [
         {
@@ -803,23 +1132,64 @@
           "url": "https://home.knu.ac.kr/HOME/electric/sub.htm?mode=view&mv_data=aWR4PTc1NDUmc3RhcnRQYWdlPTEwJmxpc3RObz0zMTE1JnRhYmxlPWV4X2Jic19kYXRhX2VsZWN0cmljJm5hdl9jb2RlPWVsZTE2MjI3ODcxOTgmY29kZT1xaDhpeHc3OThhblkmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "조기취업 출석인정 대상자들은 12월 18일까지 <별지 2호> 신청서와 재직증명서, 사회보험 가입내역서를 제출하세요.",
+      "script": "조기취업 출석인정 대상자들은 12월 18일까지 <별지 2호> 신청서와 재직증명서, 사회보험 가입내역서를 제출해야 합니다.",
       "title": "2026학년도 2학기 조기취업 출석인정 대상자 학기말 서류 제출 안내"
     },
     {
-      "audio": "653d064c722ad28689d881d0745970f79f9c421c505256e8331bac2ed2d8bf47.mp3",
+      "audio": "6e37db40ab0daf62f0e191bc739f0b238da7651b73cdfc4e9d5d31ef81995c16.mp3",
+      "channel_id": "72ae321ab26f9f96a11f2e57",
+      "channel_ids": [
+        "notice-450caf336106"
+      ],
+      "cues": [
+        {
+          "end_sec": 16.416,
+          "start_sec": 0,
+          "text": "2026 동계방학 대구캠퍼스 생활관생 수시모집을 12월 20일 13시부터 2월 21일 12시까지 진행합니다. 신청은 생활관 시스템에서 서류 작성 후 메일로 접수해 주세요. 문의 950-4025"
+        }
+      ],
+      "duration_sec": 16.416,
+      "id": "72ae321ab26f9f96a11f2e57",
+      "items": [
+        {
+          "channel_id": "notice-450caf336106",
+          "dday": null,
+          "detail": "전자공학부 인공지능전공 · 공지사항 · 2026-12-17",
+          "postId": "knu-seeai-see1667180581:343",
+          "section": "소식",
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/seeai/sub.htm?mode=view&mv_data=aWR4PTM0MyZzdGFydFBhZ2U9MCZsaXN0Tm89MjQ3JnRhYmxlPWV4X2Jic19kYXRhX3NlZWFpJm5hdl9jb2RlPXNlZTE2NjcxODA1ODEmY29kZT1WZWpOTERSa3JIb2cmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-450caf336106",
+          "deadline": null,
+          "postId": "knu-seeai-see1667180581:343",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/seeai/sub.htm?mode=view&mv_data=aWR4PTM0MyZzdGFydFBhZ2U9MCZsaXN0Tm89MjQ3JnRhYmxlPWV4X2Jic19kYXRhX3NlZWFpJm5hdl9jb2RlPXNlZTE2NjcxODA1ODEmY29kZT1WZWpOTERSa3JIb2cmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "script": "2026 동계방학 대구캠퍼스 생활관생 수시모집을 12월 20일 13시부터 2월 21일 12시까지 진행합니다. 신청은 생활관 시스템에서 서류 작성 후 메일로 접수해 주세요. 문의 950-4025",
+      "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내"
+    },
+    {
+      "audio": "fb04450e8a176add4433949090fefae83e6d85d067a16b1a8605d23978e6f4f1.mp3",
       "channel_id": "c8025d185875cf62aeaf06de",
       "channel_ids": [
         "notice-2eb7684c7df1"
       ],
       "cues": [
         {
-          "end_sec": 11.832,
+          "end_sec": 11.4,
           "start_sec": 0,
-          "text": "조기취업 출석인정 서류는 12월 18일까지 학과사무실에 제출하세요. 취업자 및 연수대상자 모두 근무증명서와 보험내역서를 함께 제출해 주세요."
+          "text": "2026학년도 2학기 조기취업자들은 12월 18일까지 학과사무실에 <별지 2호> 신청서와 근무증명서, 사회보험 가입내역서를 제출해야 합니다."
         }
       ],
-      "duration_sec": 11.832,
+      "duration_sec": 11.4,
       "id": "c8025d185875cf62aeaf06de",
       "items": [
         {
@@ -844,131 +1214,313 @@
           "url": "https://home.knu.ac.kr/HOME/geog/sub.htm?mode=view&mv_data=aWR4PTI4ODkmc3RhcnRQYWdlPTAmbGlzdE5vPTE1MjUmdGFibGU9ZXhfYmJzX2RhdGFfZ2VvZyZuYXZfY29kZT1nZW8xNjE0MDgyNjExJmNvZGU9cE4xOE9zdlJjV1dkJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
-      "script": "조기취업 출석인정 서류는 12월 18일까지 학과사무실에 제출하세요. 취업자 및 연수대상자 모두 근무증명서와 보험내역서를 함께 제출해 주세요.",
+      "script": "2026학년도 2학기 조기취업자들은 12월 18일까지 학과사무실에 <별지 2호> 신청서와 근무증명서, 사회보험 가입내역서를 제출해야 합니다.",
       "title": "2026학년도 2학기 조기취업 출석인정 학기말 서류 제출 안내"
     },
     {
-      "audio": "016a73bbf451f69687c00e092078e789deea01136af18e0507350132aba6696a.mp3",
-      "channel_id": "c6328651233969554850c1cd",
+      "audio": "8022a68b885962f2108de86223a194ff4e67aca0fc818dfb6937fd2e36f5938e.mp3",
+      "channel_id": "bbe4436ddca7b10423f95c11",
       "channel_ids": [
-        "notice-afca571a7ef1"
+        "notice-ccc3a94a1fa5"
       ],
       "cues": [
         {
-          "end_sec": 12.504,
+          "end_sec": 9.408,
           "start_sec": 0,
-          "text": "운해장학재단 14기 지원자, 첨단기술융합대학 1명 선발. 12월 17일 12시까지 성적증명서와 자기소개서 제출. 2026년 1학기 성적 필수."
+          "text": "2027년 2월 졸업예정자들은 1월 11일부터 22일까지 통합정보시스템에서 학사학위취득 유예 신청을 해야 합니다."
         }
       ],
-      "duration_sec": 12.504,
-      "id": "c6328651233969554850c1cd",
+      "duration_sec": 9.408,
+      "id": "bbe4436ddca7b10423f95c11",
       "items": [
         {
-          "channel_id": "notice-afca571a7ef1",
+          "channel_id": "notice-ccc3a94a1fa5",
           "dday": null,
-          "detail": "첨단기술융합대학 자율학부1 · 공지사항 · 2026-12-16",
-          "postId": "knu-atcad-atc1753746498:150",
+          "detail": "토목공학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-civil-civ1614066197:3235",
           "section": "소식",
-          "title": "2027학년도 운해장학재단 제14기 운해장학생을 선발 안내(12/17(목) 12시까지 제출)",
-          "url": "https://home.knu.ac.kr/HOME/atcad/sub.htm?mode=view&mv_data=aWR4PTE1MCZzdGFydFBhZ2U9MCZsaXN0Tm89MTQ2JnRhYmxlPWV4X2Jic19kYXRhX2F0Y2FkJm5hdl9jb2RlPWF0YzE3NTM3NDY0OTgmY29kZT1zRWxDS3NqbWlyZTMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "2027년 2월 졸업예정자의 학사학위취득 유예 선발 안내",
+          "url": "https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMzUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MzImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
+        },
+        {
+          "channel_id": "notice-ccc3a94a1fa5",
+          "dday": null,
+          "detail": "토목공학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-civil-civ1614066197:3237",
+          "section": "소식",
+          "title": "2027년 2월 졸업예정자의 학사학위취득 유예 선발 안내",
+          "url": "https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMzcmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MzQmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
-          "channel_id": "notice-afca571a7ef1",
+          "channel_id": "notice-ccc3a94a1fa5",
           "deadline": null,
-          "postId": "knu-atcad-atc1753746498:150",
-          "posted_at": "2026-12-16",
+          "postId": "knu-civil-civ1614066197:3235",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "2027학년도 운해장학재단 제14기 운해장학생을 선발 안내(12/17(목) 12시까지 제출)",
-          "url": "https://home.knu.ac.kr/HOME/atcad/sub.htm?mode=view&mv_data=aWR4PTE1MCZzdGFydFBhZ2U9MCZsaXN0Tm89MTQ2JnRhYmxlPWV4X2Jic19kYXRhX2F0Y2FkJm5hdl9jb2RlPWF0YzE3NTM3NDY0OTgmY29kZT1zRWxDS3NqbWlyZTMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "2027년 2월 졸업예정자의 학사학위취득 유예 선발 안내",
+          "url": "https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMzUmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MzImdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
+        },
+        {
+          "channel_id": "notice-ccc3a94a1fa5",
+          "deadline": null,
+          "postId": "knu-civil-civ1614066197:3237",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "2027년 2월 졸업예정자의 학사학위취득 유예 선발 안내",
+          "url": "https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMzcmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MzQmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
-      "script": "운해장학재단 14기 지원자, 첨단기술융합대학 1명 선발. 12월 17일 12시까지 성적증명서와 자기소개서 제출. 2026년 1학기 성적 필수.",
-      "title": "2027학년도 운해장학재단 제14기 운해장학생을 선발 안내(12/17(목) 12시까지 제출)"
+      "script": "2027년 2월 졸업예정자들은 1월 11일부터 22일까지 통합정보시스템에서 학사학위취득 유예 신청을 해야 합니다.",
+      "title": "2027년 2월 졸업예정자의 학사학위취득 유예 선발 안내"
     },
     {
-      "audio": "445030676fcc435d9d05fb9281cc142d86730e092f863090083e9e648b05e5f1.mp3",
-      "channel_id": "b8291b53875cf6269f570c45",
+      "audio": "4eb29a7c662f2abdcb8ccede0ae8f766fb7923589ac397b3884851234b0ed375.mp3",
+      "channel_id": "08df222fe6fbbb8c6d163a2e",
       "channel_ids": [
-        "notice-afca571a7ef1"
+        "notice-ccc3a94a1fa5"
       ],
       "cues": [
         {
-          "end_sec": 13.056,
+          "end_sec": 8.064,
           "start_sec": 0,
-          "text": "2027학년도 신입생 오리엔테이션은 2월 26일 오전 9시 30분, 오후 2시에 대강당에서 진행돼요. 각 단과대학별로 차례로 참가해 주세요. 상세 내용은 1월 말에 안내됩니다."
+          "text": "선발된 장학생은 사전교육자료를 확인하고, 근로지 담당자와 협의하여 근로기간 내에 근로를 진행하세요."
         }
       ],
-      "duration_sec": 13.056,
-      "id": "b8291b53875cf6269f570c45",
+      "duration_sec": 8.064,
+      "id": "08df222fe6fbbb8c6d163a2e",
       "items": [
         {
-          "channel_id": "notice-afca571a7ef1",
+          "channel_id": "notice-ccc3a94a1fa5",
           "dday": null,
-          "detail": "첨단기술융합대학 자율학부1 · 공지사항 · 2026-12-16",
-          "postId": "knu-atcad-atc1753746498:151",
+          "detail": "토목공학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-civil-civ1614066197:3236",
           "section": "소식",
-          "title": "2027학년도 학부 신입생 대상 오리엔테이션 일정 안내(27.02.06.(금) 14시)",
-          "url": "https://home.knu.ac.kr/HOME/atcad/sub.htm?mode=view&mv_data=aWR4PTE1MSZzdGFydFBhZ2U9MCZsaXN0Tm89MTQ1JnRhYmxlPWV4X2Jic19kYXRhX2F0Y2FkJm5hdl9jb2RlPWF0YzE3NTM3NDY0OTgmY29kZT1zRWxDS3NqbWlyZTMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "2026학년도 2학기 동계방학 국가근로장학금(교내/교외) 선발 공지",
+          "url": "https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMzYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MzMmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
-          "channel_id": "notice-afca571a7ef1",
+          "channel_id": "notice-ccc3a94a1fa5",
           "deadline": null,
-          "postId": "knu-atcad-atc1753746498:151",
-          "posted_at": "2026-12-16",
+          "postId": "knu-civil-civ1614066197:3236",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "2027학년도 학부 신입생 대상 오리엔테이션 일정 안내(27.02.06.(금) 14시)",
-          "url": "https://home.knu.ac.kr/HOME/atcad/sub.htm?mode=view&mv_data=aWR4PTE1MSZzdGFydFBhZ2U9MCZsaXN0Tm89MTQ1JnRhYmxlPWV4X2Jic19kYXRhX2F0Y2FkJm5hdl9jb2RlPWF0YzE3NTM3NDY0OTgmY29kZT1zRWxDS3NqbWlyZTMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "2026학년도 2학기 동계방학 국가근로장학금(교내/교외) 선발 공지",
+          "url": "https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMzYmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MzMmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
-      "script": "2027학년도 신입생 오리엔테이션은 2월 26일 오전 9시 30분, 오후 2시에 대강당에서 진행돼요. 각 단과대학별로 차례로 참가해 주세요. 상세 내용은 1월 말에 안내됩니다.",
-      "title": "2027학년도 학부 신입생 대상 오리엔테이션 일정 안내(27.02.06.(금) 14시)"
+      "script": "선발된 장학생은 사전교육자료를 확인하고, 근로지 담당자와 협의하여 근로기간 내에 근로를 진행하세요.",
+      "title": "2026학년도 2학기 동계방학 국가근로장학금(교내/교외) 선발 공지"
     },
     {
-      "audio": "70b1284fae39a0ed174149376c184eb5709f71d6f083506ee7954802e227f4c1.mp3",
-      "channel_id": "7eaa4cf58285b9c8a1765e53",
+      "audio": "e2b7143619247afa6c7f432d4ffde1e855d61cadcd10d9dece58c99454d21d57.mp3",
+      "channel_id": "dae73c69e1cb0c8f642e452d",
       "channel_ids": [
-        "notice-afca571a7ef1"
+        "notice-3d2a3e87207a"
       ],
       "cues": [
         {
-          "end_sec": 11.448,
+          "end_sec": 14.352,
           "start_sec": 0,
-          "text": "자율학부2 학생들은 12.16~22(수~화) 14시까지 참가 신청서를 메일로 제출해야 합니다. 여권 소지자에 한해 신청 가능해요."
+          "text": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집을 진행합니다. 신청은 2026.12.20부터 2027.2.21까지 생활관 정보시스템에서 진행해 주세요."
         }
       ],
-      "duration_sec": 11.448,
-      "id": "7eaa4cf58285b9c8a1765e53",
+      "duration_sec": 14.352,
+      "id": "dae73c69e1cb0c8f642e452d",
       "items": [
         {
-          "channel_id": "notice-afca571a7ef1",
+          "channel_id": "notice-3d2a3e87207a",
           "dday": null,
-          "detail": "첨단기술융합대학 자율학부1 · 공지사항 · 2026-12-16",
-          "postId": "knu-atcad-atc1753746498:152",
+          "detail": "한문학과 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-hanmun-han1624361542:7540",
           "section": "소식",
-          "title": "[자율학부2] 2026학년도 국립대학육성사업 글로벌 역량강화 프로그램 추진 계획(신청기간: 12.16.(수)~ 12.22.(화) 14시)",
-          "url": "https://home.knu.ac.kr/HOME/atcad/sub.htm?mode=view&mv_data=aWR4PTE1MiZzdGFydFBhZ2U9MCZsaXN0Tm89MTQ2JnRhYmxlPWV4X2Jic19kYXRhX2F0Y2FkJm5hdl9jb2RlPWF0YzE3NTM3NDY0OTgmY29kZT1zRWxDS3NqbWlyZTMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc1NDAmc3RhcnRQYWdlPTAmbGlzdE5vPTMwNTImdGFibGU9ZXhfYmJzX2RhdGFfaGFubXVuJm5hdl9jb2RlPWhhbjE2MjQzNjE1NDImY29kZT1OR3pNTGpiYlhEOFMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
-          "channel_id": "notice-afca571a7ef1",
+          "channel_id": "notice-3d2a3e87207a",
           "deadline": null,
-          "postId": "knu-atcad-atc1753746498:152",
-          "posted_at": "2026-12-16",
+          "postId": "knu-hanmun-han1624361542:7540",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[자율학부2] 2026학년도 국립대학육성사업 글로벌 역량강화 프로그램 추진 계획(신청기간: 12.16.(수)~ 12.22.(화) 14시)",
-          "url": "https://home.knu.ac.kr/HOME/atcad/sub.htm?mode=view&mv_data=aWR4PTE1MiZzdGFydFBhZ2U9MCZsaXN0Tm89MTQ2JnRhYmxlPWV4X2Jic19kYXRhX2F0Y2FkJm5hdl9jb2RlPWF0YzE3NTM3NDY0OTgmY29kZT1zRWxDS3NqbWlyZTMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc1NDAmc3RhcnRQYWdlPTAmbGlzdE5vPTMwNTImdGFibGU9ZXhfYmJzX2RhdGFfaGFubXVuJm5hdl9jb2RlPWhhbjE2MjQzNjE1NDImY29kZT1OR3pNTGpiYlhEOFMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
         }
       ],
-      "script": "자율학부2 학생들은 12.16~22(수~화) 14시까지 참가 신청서를 메일로 제출해야 합니다. 여권 소지자에 한해 신청 가능해요.",
-      "title": "[자율학부2] 2026학년도 국립대학육성사업 글로벌 역량강화 프로그램 추진 계획(신청기간: 12.16.(수)~ 12.22.(화) 14시)"
+      "script": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집을 진행합니다. 신청은 2026.12.20부터 2027.2.21까지 생활관 정보시스템에서 진행해 주세요.",
+      "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내"
+    },
+    {
+      "audio": "fe1fba3a3d37029affffc8f0f795bf8ffe24c0aadfb7a0c74d3607449a6f676f.mp3",
+      "channel_id": "624aabb1f0d3413c53be1308",
+      "channel_ids": [
+        "notice-3d2a3e87207a"
+      ],
+      "cues": [
+        {
+          "end_sec": 5.568,
+          "start_sec": 0,
+          "text": "2026 뮤직 in 돔 행사 참석 안내가 12월 18일에 나왔습니다."
+        }
+      ],
+      "duration_sec": 5.568,
+      "id": "624aabb1f0d3413c53be1308",
+      "items": [
+        {
+          "channel_id": "notice-3d2a3e87207a",
+          "dday": null,
+          "detail": "한문학과 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-hanmun-han1624361542:7543",
+          "section": "소식",
+          "title": "「2026 뮤직 in 돔」행사 참석 안내(12/18)",
+          "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc1NDMmc3RhcnRQYWdlPTAmbGlzdE5vPTMwNTMmdGFibGU9ZXhfYmJzX2RhdGFfaGFubXVuJm5hdl9jb2RlPWhhbjE2MjQzNjE1NDImY29kZT1OR3pNTGpiYlhEOFMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-3d2a3e87207a",
+          "deadline": null,
+          "postId": "knu-hanmun-han1624361542:7543",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "「2026 뮤직 in 돔」행사 참석 안내(12/18)",
+          "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc1NDMmc3RhcnRQYWdlPTAmbGlzdE5vPTMwNTMmdGFibGU9ZXhfYmJzX2RhdGFfaGFubXVuJm5hdl9jb2RlPWhhbjE2MjQzNjE1NDImY29kZT1OR3pNTGpiYlhEOFMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "script": "2026 뮤직 in 돔 행사 참석 안내가 12월 18일에 나왔습니다.",
+      "title": "「2026 뮤직 in 돔」행사 참석 안내(12/18)"
+    },
+    {
+      "audio": "30812c55522046ce94acd2e864f809a1f99e0b169f1d28d05f2757e6477b01f0.mp3",
+      "channel_id": "66617a2bb4eb2c2af9701922",
+      "channel_ids": [
+        "notice-3d2a3e87207a"
+      ],
+      "cues": [
+        {
+          "end_sec": 10.992,
+          "start_sec": 0,
+          "text": "도서관에서 12월 22일 오후 2시부터 5시까지 크리스마스 매직 이벤트 진행. 참여를 원하는 분은 중앙도서관 1층 로비에 방문해 주세요."
+        }
+      ],
+      "duration_sec": 10.992,
+      "id": "66617a2bb4eb2c2af9701922",
+      "items": [
+        {
+          "channel_id": "notice-3d2a3e87207a",
+          "dday": null,
+          "detail": "한문학과 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-hanmun-han1624361542:7546",
+          "section": "소식",
+          "title": "크리스마스 매직 @ 도서관 이벤트 안내(12/22)",
+          "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc1NDYmc3RhcnRQYWdlPTAmbGlzdE5vPTMwNTQmdGFibGU9ZXhfYmJzX2RhdGFfaGFubXVuJm5hdl9jb2RlPWhhbjE2MjQzNjE1NDImY29kZT1OR3pNTGpiYlhEOFMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-3d2a3e87207a",
+          "deadline": null,
+          "postId": "knu-hanmun-han1624361542:7546",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "크리스마스 매직 @ 도서관 이벤트 안내(12/22)",
+          "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc1NDYmc3RhcnRQYWdlPTAmbGlzdE5vPTMwNTQmdGFibGU9ZXhfYmJzX2RhdGFfaGFubXVuJm5hdl9jb2RlPWhhbjE2MjQzNjE1NDImY29kZT1OR3pNTGpiYlhEOFMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "script": "도서관에서 12월 22일 오후 2시부터 5시까지 크리스마스 매직 이벤트 진행. 참여를 원하는 분은 중앙도서관 1층 로비에 방문해 주세요.",
+      "title": "크리스마스 매직 @ 도서관 이벤트 안내(12/22)"
+    },
+    {
+      "audio": "93f893fe46dadc644821b07b47c7093bd3197fdd350875f8d4948e594d7edc51.mp3",
+      "channel_id": "c7924d73fc93cd5e2ed6fcae",
+      "channel_ids": [
+        "notice-3d2a3e87207a"
+      ],
+      "cues": [
+        {
+          "end_sec": 10.176,
+          "start_sec": 0,
+          "text": "도서관은 겨울방학 동안 학부·대학원 재학생에게 책 대출 수를 확대해요. 기간은 12월 21일부터 2월 11일까지입니다."
+        }
+      ],
+      "duration_sec": 10.176,
+      "id": "c7924d73fc93cd5e2ed6fcae",
+      "items": [
+        {
+          "channel_id": "notice-3d2a3e87207a",
+          "dday": null,
+          "detail": "한문학과 · 학부 공지사항 · 2026-12-17",
+          "postId": "knu-hanmun-han1624361542:7548",
+          "section": "소식",
+          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내",
+          "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc1NDgmc3RhcnRQYWdlPTAmbGlzdE5vPTMwNTUmdGFibGU9ZXhfYmJzX2RhdGFfaGFubXVuJm5hdl9jb2RlPWhhbjE2MjQzNjE1NDImY29kZT1OR3pNTGpiYlhEOFMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-3d2a3e87207a",
+          "deadline": null,
+          "postId": "knu-hanmun-han1624361542:7548",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내",
+          "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?mode=view&mv_data=aWR4PTc1NDgmc3RhcnRQYWdlPTAmbGlzdE5vPTMwNTUmdGFibGU9ZXhfYmJzX2RhdGFfaGFubXVuJm5hdl9jb2RlPWhhbjE2MjQzNjE1NDImY29kZT1OR3pNTGpiYlhEOFMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ=="
+        }
+      ],
+      "script": "도서관은 겨울방학 동안 학부·대학원 재학생에게 책 대출 수를 확대해요. 기간은 12월 21일부터 2월 11일까지입니다.",
+      "title": "겨울방학 특별대출(책수 확대) 이벤트 안내"
+    },
+    {
+      "audio": "23e6d13e9ea9073e4fb026887a90476f104cfa885cb4668824082ed6884511e3.mp3",
+      "channel_id": "ee08d5e33e445bac4b20a5a9",
+      "channel_ids": [
+        "notice-ac0144f93d45"
+      ],
+      "cues": [
+        {
+          "end_sec": 11.712,
+          "start_sec": 0,
+          "text": "교직과정 이수예정자들은 1월 11일부터 13일까지 통합정보시스템에서 신청 후, 학과 사무실로 원서와 성적증명서, 건강검진서를 제출하세요."
+        }
+      ],
+      "duration_sec": 11.712,
+      "id": "ee08d5e33e445bac4b20a5a9",
+      "items": [
+        {
+          "channel_id": "notice-ac0144f93d45",
+          "dday": null,
+          "detail": "화학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-chem-che1622521080:7260",
+          "section": "소식",
+          "title": "[교직]2027학년도 2월(2026학년도 기)졸업예정자에 대한 교원자격무시험검정원서 제출 안내",
+          "url": "https://home.knu.ac.kr/HOME/chem/sub.htm?mode=view&mv_data=aWR4PTcyNjAmc3RhcnRQYWdlPTAmbGlzdE5vPTQwMjcmdGFibGU9ZXhfYmJzX2RhdGFfY2hlbSZuYXZfY29kZT1jaGUxNjIyNTIxMDgwJmNvZGU9TDJIbTdrdzRadmxOJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-ac0144f93d45",
+          "deadline": null,
+          "postId": "knu-chem-che1622521080:7260",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "[교직]2027학년도 2월(2026학년도 기)졸업예정자에 대한 교원자격무시험검정원서 제출 안내",
+          "url": "https://home.knu.ac.kr/HOME/chem/sub.htm?mode=view&mv_data=aWR4PTcyNjAmc3RhcnRQYWdlPTAmbGlzdE5vPTQwMjcmdGFibGU9ZXhfYmJzX2RhdGFfY2hlbSZuYXZfY29kZT1jaGUxNjIyNTIxMDgwJmNvZGU9TDJIbTdrdzRadmxOJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+        }
+      ],
+      "script": "교직과정 이수예정자들은 1월 11일부터 13일까지 통합정보시스템에서 신청 후, 학과 사무실로 원서와 성적증명서, 건강검진서를 제출하세요.",
+      "title": "[교직]2027학년도 2월(2026학년도 기)졸업예정자에 대한 교원자격무시험검정원서 제출 안내"
     },
     {
       "audio": "425096e6a7ffd2f99bc22535301433dd358197723f18229b737e760f700423cd.mp3",
@@ -991,9 +1543,9 @@
           "dday": null,
           "detail": "국제처 · 공지사항(국제화 프로그램) · 2026-12-16",
           "postId": "knu-global-glo1729572883:19228",
-          "section": "소식",
+          "section": "마감 임박",
           "title": "2027년 상반기 KOTRA 해외무역관 현장실습제 학생 모집(~12.21)",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjI4JnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjI4JnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM3JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
       "kind": "notice",
@@ -1003,79 +1555,38 @@
           "deadline": "2026-12-21",
           "postId": "knu-global-glo1729572883:19228",
           "posted_at": "2026-12-16",
-          "reason": "new",
+          "reason": "reminder",
           "title": "2027년 상반기 KOTRA 해외무역관 현장실습제 학생 모집(~12.21)",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjI4JnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjI4JnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM3JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
       "script": "2027년 상반기 KOTRA 해외무역관 현장실습제 지원서를 12월 21일 16시까지 이메일로 제출하세요.",
       "title": "2027년 상반기 KOTRA 해외무역관 현장실습제 학생 모집(~12.21)"
     },
     {
-      "audio": "c1b9dd323ad6bfed0eba54fbbff9834c0a5e855c38cbafc82e357ed89b0607d7.mp3",
-      "channel_id": "a495ea22f0ac91fb1b6f6ef1",
+      "audio": "8922de805da033c6d31346396841f966439b642dc0fb401e8c6a4167abddf75f.mp3",
+      "channel_id": "679e19aa0a8e5db91848f333",
       "channel_ids": [
         "notice-423ad5624dbc"
       ],
       "cues": [
         {
-          "end_sec": 14.328,
+          "end_sec": 9.576,
           "start_sec": 0,
-          "text": "2027년 브루나이 BDGS 장학생 지원 접수 마감은 2월 15일 오후 11시 59분까지입니다. 영어 능통자 25세 이하(학부) 또는 35세 이하(대학원)가 지원 대상입니다."
+          "text": "2026학년도 하반기 KNU 글로벌 세미나는 12월 22일 오전 9시에 Zoom에서 개최돼요. 윤소라 박사가 주제를 발표합니다."
         }
       ],
-      "duration_sec": 14.328,
-      "id": "a495ea22f0ac91fb1b6f6ef1",
+      "duration_sec": 9.576,
+      "id": "679e19aa0a8e5db91848f333",
       "items": [
         {
           "channel_id": "notice-423ad5624dbc",
           "dday": null,
-          "detail": "국제처 · 공지사항(국제화 프로그램) · 2026-12-16",
-          "postId": "knu-global-glo1729572883:19231",
+          "detail": "국제처 · 공지사항(국제화 프로그램) · 2026-12-17",
+          "postId": "knu-global-glo1729572883:19233",
           "section": "소식",
-          "title": "2027년 브루나이 정부초청(BDGS) 장학생 선발 안내",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjMxJnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0mc2VjcmV0X21vZGU9MA=="
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-423ad5624dbc",
-          "deadline": "2027-02-15",
-          "postId": "knu-global-glo1729572883:19231",
-          "posted_at": "2026-12-16",
-          "reason": "new",
-          "title": "2027년 브루나이 정부초청(BDGS) 장학생 선발 안내",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjMxJnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0mc2VjcmV0X21vZGU9MA=="
-        }
-      ],
-      "script": "2027년 브루나이 BDGS 장학생 지원 접수 마감은 2월 15일 오후 11시 59분까지입니다. 영어 능통자 25세 이하(학부) 또는 35세 이하(대학원)가 지원 대상입니다.",
-      "title": "2027년 브루나이 정부초청(BDGS) 장학생 선발 안내"
-    },
-    {
-      "audio": "6d7660cb2901dcec527899a04a152a7904e8a6de16e9d6b269d38905de2093a8.mp3",
-      "channel_id": "58c8c5d0317cbd4c8693509e",
-      "channel_ids": [
-        "notice-423ad5624dbc"
-      ],
-      "cues": [
-        {
-          "end_sec": 10.128,
-          "start_sec": 0,
-          "text": "2027학기 교환학생 지원: 평점 3.0이상, 1월 13일까지 서류 제출. 자세한 사항은 국제교류 홈페이지 참조."
-        }
-      ],
-      "duration_sec": 10.128,
-      "id": "58c8c5d0317cbd4c8693509e",
-      "items": [
-        {
-          "channel_id": "notice-423ad5624dbc",
-          "dday": null,
-          "detail": "국제처 · 공지사항(국제화 프로그램) · 2026-12-16",
-          "postId": "knu-global-glo1729572883:19229",
-          "section": "소식",
-          "title": "2027학년도 2학기 외국대학 교환학생 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjI5JnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2026학년도 하반기 KNU 글로벌 세미나 (12월) 안내",
+          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjMzJnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM3JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
       "kind": "notice",
@@ -1083,122 +1594,40 @@
         {
           "channel_id": "notice-423ad5624dbc",
           "deadline": null,
-          "postId": "knu-global-glo1729572883:19229",
-          "posted_at": "2026-12-16",
+          "postId": "knu-global-glo1729572883:19233",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "2027학년도 2학기 외국대학 교환학생 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjI5JnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
+          "title": "2026학년도 하반기 KNU 글로벌 세미나 (12월) 안내",
+          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjMzJnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM3JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
         }
       ],
-      "script": "2027학기 교환학생 지원: 평점 3.0이상, 1월 13일까지 서류 제출. 자세한 사항은 국제교류 홈페이지 참조.",
-      "title": "2027학년도 2학기 외국대학 교환학생 모집 안내"
+      "script": "2026학년도 하반기 KNU 글로벌 세미나는 12월 22일 오전 9시에 Zoom에서 개최돼요. 윤소라 박사가 주제를 발표합니다.",
+      "title": "2026학년도 하반기 KNU 글로벌 세미나 (12월) 안내"
     },
     {
-      "audio": "84fcf62dcf44c060370341f04901b9edbb8277050b4c1dd0e5fd75275509a6df.mp3",
-      "channel_id": "3e567fa303c156407fe67dd2",
-      "channel_ids": [
-        "notice-423ad5624dbc"
-      ],
-      "cues": [
-        {
-          "end_sec": 9.72,
-          "start_sec": 0,
-          "text": "2027학기 외국대학 복수학위 파견생 모집. 지원서 제출 마감 1월 20일. 성적·외국어 점수 기준 확인 후 지원."
-        }
-      ],
-      "duration_sec": 9.72,
-      "id": "3e567fa303c156407fe67dd2",
-      "items": [
-        {
-          "channel_id": "notice-423ad5624dbc",
-          "dday": null,
-          "detail": "국제처 · 공지사항(국제화 프로그램) · 2026-12-16",
-          "postId": "knu-global-glo1729572883:19230",
-          "section": "소식",
-          "title": "2027학년도 2학기 외국대학 복수학위프로그램 파견생 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjMwJnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-423ad5624dbc",
-          "deadline": null,
-          "postId": "knu-global-glo1729572883:19230",
-          "posted_at": "2026-12-16",
-          "reason": "new",
-          "title": "2027학년도 2학기 외국대학 복수학위프로그램 파견생 모집 안내",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjMwJnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        }
-      ],
-      "script": "2027학기 외국대학 복수학위 파견생 모집. 지원서 제출 마감 1월 20일. 성적·외국어 점수 기준 확인 후 지원.",
-      "title": "2027학년도 2학기 외국대학 복수학위프로그램 파견생 모집 안내"
-    },
-    {
-      "audio": "1c869bebe942f4de466d67571008ef4482d20ae01d1395aa44b1177c66f0a865.mp3",
-      "channel_id": "3f56db70763712103b9f826f",
-      "channel_ids": [
-        "notice-423ad5624dbc"
-      ],
-      "cues": [
-        {
-          "end_sec": 14.208,
-          "start_sec": 0,
-          "text": "2026년도 아이엘츠 도전 장학생 선발 안내입니다. 2027년 유학·취업 준비자라면, 주한영국문화원에서 IELTS 성적과 조건적 제안을 제출해 주세요. 마감은 1월 3일까지입니다."
-        }
-      ],
-      "duration_sec": 14.208,
-      "id": "3f56db70763712103b9f826f",
-      "items": [
-        {
-          "channel_id": "notice-423ad5624dbc",
-          "dday": null,
-          "detail": "국제처 · 공지사항(국제화 프로그램) · 2026-12-16",
-          "postId": "knu-global-glo1729572883:19232",
-          "section": "소식",
-          "title": "[주한영국문화원 IELTS] 2026년도 아이엘츠 도전 장학생 선발 안내(~27. 1. 3. 마감)",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjMyJnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-423ad5624dbc",
-          "deadline": null,
-          "postId": "knu-global-glo1729572883:19232",
-          "posted_at": "2026-12-16",
-          "reason": "new",
-          "title": "[주한영국문화원 IELTS] 2026년도 아이엘츠 도전 장학생 선발 안내(~27. 1. 3. 마감)",
-          "url": "https://home.knu.ac.kr/HOME/global/sub.htm?mode=view&mv_data=aWR4PTE5MjMyJnN0YXJ0UGFnZT0wJmxpc3RObz0zMjM1JnRhYmxlPWV4X2Jic19kYXRhX2dsb2JhbCZuYXZfY29kZT1nbG8xNzI5NTcyODgzJmNvZGU9bm90aWNlJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0="
-        }
-      ],
-      "script": "2026년도 아이엘츠 도전 장학생 선발 안내입니다. 2027년 유학·취업 준비자라면, 주한영국문화원에서 IELTS 성적과 조건적 제안을 제출해 주세요. 마감은 1월 3일까지입니다.",
-      "title": "[주한영국문화원 IELTS] 2026년도 아이엘츠 도전 장학생 선발 안내(~27. 1. 3. 마감)"
-    },
-    {
-      "audio": "7665f9a32d8268142026b5d0fd3858c2d14559be8f495f5f5e5cc75945c11f0a.mp3",
-      "channel_id": "9a1a606e7e5d7b1137232c67",
+      "audio": "dcac1f817e30d4a7bd8805a518e806b46a1f163df86b76f262a4d08dbda593ee.mp3",
+      "channel_id": "b0cec2db965780a212fb697d",
       "channel_ids": [
         "notice-d365c7a64837"
       ],
       "cues": [
         {
-          "end_sec": 12.864,
+          "end_sec": 10.536,
           "start_sec": 0,
-          "text": "2026년 12월 17일 오전 10시, 경북대 글로벌플라자 경하홀에서 'KNU-대구앵커' 창업 경진대회 성과공유회 개최. 참관 및 투표는 링크에서 가능해요."
+          "text": "AI 필드업 프로그램 신청: 경북대 재학생, 1월 3일까지 구글폼으로 신청. 참여 기간 2027년 1월 11일~2월 3일까지."
         }
       ],
-      "duration_sec": 12.864,
-      "id": "9a1a606e7e5d7b1137232c67",
+      "duration_sec": 10.536,
+      "id": "b0cec2db965780a212fb697d",
       "items": [
         {
           "channel_id": "notice-d365c7a64837",
           "dday": null,
-          "detail": "진로취업과 · 게시판 · 2026-12-15",
-          "postId": "knu-knujob-knu1623817159:6284",
+          "detail": "진로취업과 · 게시판 · 2026-12-17",
+          "postId": "knu-knujob-knu1623817159:6285",
           "section": "소식",
-          "title": "2026년 'KNU-대구앵커' 청년 연구자 창업 아이디어 경진대회(LAB to MARKET) 성과공유회 개최",
-          "url": "https://home.knu.ac.kr/HOME/knujob/sub.htm?mode=view&mv_data=aWR4PTYyODQmc3RhcnRQYWdlPTAmbGlzdE5vPTc0MCZ0YWJsZT1leF9iYnNfZGF0YV9rbnVqb2ImbmF2X2NvZGU9a251MTYyMzgxNzE1OSZjb2RlPVZzRFgyN2RtdUtuVyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
+          "title": "[진로취업과] 2026학년도 하반기 AI 실무 문제해결 프로젝트 「AI 필드업」",
+          "url": "https://home.knu.ac.kr/HOME/knujob/sub.htm?mode=view&mv_data=aWR4PTYyODUmc3RhcnRQYWdlPTAmbGlzdE5vPTc0MSZ0YWJsZT1leF9iYnNfZGF0YV9rbnVqb2ImbmF2X2NvZGU9a251MTYyMzgxNzE1OSZjb2RlPVZzRFgyN2RtdUtuVyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
       "kind": "notice",
@@ -1206,122 +1635,40 @@
         {
           "channel_id": "notice-d365c7a64837",
           "deadline": null,
-          "postId": "knu-knujob-knu1623817159:6284",
-          "posted_at": "2026-12-15",
+          "postId": "knu-knujob-knu1623817159:6285",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "2026년 'KNU-대구앵커' 청년 연구자 창업 아이디어 경진대회(LAB to MARKET) 성과공유회 개최",
-          "url": "https://home.knu.ac.kr/HOME/knujob/sub.htm?mode=view&mv_data=aWR4PTYyODQmc3RhcnRQYWdlPTAmbGlzdE5vPTc0MCZ0YWJsZT1leF9iYnNfZGF0YV9rbnVqb2ImbmF2X2NvZGU9a251MTYyMzgxNzE1OSZjb2RlPVZzRFgyN2RtdUtuVyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
+          "title": "[진로취업과] 2026학년도 하반기 AI 실무 문제해결 프로젝트 「AI 필드업」",
+          "url": "https://home.knu.ac.kr/HOME/knujob/sub.htm?mode=view&mv_data=aWR4PTYyODUmc3RhcnRQYWdlPTAmbGlzdE5vPTc0MSZ0YWJsZT1leF9iYnNfZGF0YV9rbnVqb2ImbmF2X2NvZGU9a251MTYyMzgxNzE1OSZjb2RlPVZzRFgyN2RtdUtuVyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9"
         }
       ],
-      "script": "2026년 12월 17일 오전 10시, 경북대 글로벌플라자 경하홀에서 'KNU-대구앵커' 창업 경진대회 성과공유회 개최. 참관 및 투표는 링크에서 가능해요.",
-      "title": "2026년 'KNU-대구앵커' 청년 연구자 창업 아이디어 경진대회(LAB to MARKET) 성과공유회 개최"
+      "script": "AI 필드업 프로그램 신청: 경북대 재학생, 1월 3일까지 구글폼으로 신청. 참여 기간 2027년 1월 11일~2월 3일까지.",
+      "title": "[진로취업과] 2026학년도 하반기 AI 실무 문제해결 프로젝트 「AI 필드업」"
     },
     {
-      "audio": "3b1322ff0ef36ea0dc84db4c8dcc2a285831958634d5075dc4166db7a85b6793.mp3",
-      "channel_id": "684b9c6fcc7e34c45d4b8bcb",
-      "channel_ids": [
-        "knu-academic"
-      ],
-      "cues": [
-        {
-          "end_sec": 10.08,
-          "start_sec": 0,
-          "text": "무논문 석사학위 신청은 1월 5일까지요. 수료 후 2년 이상인 학생이 신청원을 작성해 소속학과 사무실에 제출하면 됩니다."
-        }
-      ],
-      "duration_sec": 10.08,
-      "id": "684b9c6fcc7e34c45d4b8bcb",
-      "items": [
-        {
-          "channel_id": "knu-academic",
-          "dday": null,
-          "detail": "학교 학사공지 · 2026-12-16",
-          "postId": "knu-wbbs-stu_812:11797388211172",
-          "section": "소식",
-          "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내",
-          "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/stdViewBtin.action?menu_idx=42&bbs_cde=stu_812&note_div=top&bltn_no=11797388211172"
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "knu-academic",
-          "deadline": "2027-01-05",
-          "postId": "knu-wbbs-stu_812:11797388211172",
-          "posted_at": "2026-12-16",
-          "reason": "new",
-          "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내",
-          "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/stdViewBtin.action?menu_idx=42&bbs_cde=stu_812&note_div=top&bltn_no=11797388211172"
-        }
-      ],
-      "script": "무논문 석사학위 신청은 1월 5일까지요. 수료 후 2년 이상인 학생이 신청원을 작성해 소속학과 사무실에 제출하면 됩니다.",
-      "title": "2027학년도 1학기 특수대학원 수료생 대상 무논문 석사학위 신청 안내"
-    },
-    {
-      "audio": "3ddb4a6a825c8f40e21d19540a3b6ce53b18d0ad32a49e1cebcc8929b7051e8d.mp3",
-      "channel_id": "87a0ac1e4ba7dd10c06f709a",
+      "audio": "ea8669754baec69b71f6501c5722f7eba8f4b8b10be9d9eaa8fb7853fcc5f973.mp3",
+      "channel_id": "dddbaa6b0ff959d7de2cd62f",
       "channel_ids": [
         "notice-df44dd8507c1"
       ],
       "cues": [
         {
-          "end_sec": 10.08,
+          "end_sec": 13.248,
           "start_sec": 0,
-          "text": "송대건 교수 연구실, 2027 1학기 학부연구생 모집. 12월 20일까지 지원서 제출. 자기소개서 및 구글닥 작성."
+          "text": "ICT-ABB융합전공 이수자 추가 선발 연장(~12/21 16:00). 36학점 이상 이수, 비교과 1개 이상 필요. 면접은 12월 22일. 지원은 공고문 참조."
         }
       ],
-      "duration_sec": 10.08,
-      "id": "87a0ac1e4ba7dd10c06f709a",
+      "duration_sec": 13.248,
+      "id": "dddbaa6b0ff959d7de2cd62f",
       "items": [
         {
           "channel_id": "notice-df44dd8507c1",
           "dday": null,
-          "detail": "전자공학부 · 공지사항 · 2026-12-07",
-          "postId": "knu-see-notice:105948",
-          "section": "마감 임박",
-          "title": "[송대건 교수] 2027 1학기 학부연구생 모집 (~12/20)",
-          "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105948&gtid=notice&opt=&sword=&page=1&f_opt_1="
-        }
-      ],
-      "kind": "notice",
-      "notice_refs": [
-        {
-          "channel_id": "notice-df44dd8507c1",
-          "deadline": "2026-12-20",
-          "postId": "knu-see-notice:105948",
-          "posted_at": "2026-12-07",
-          "reason": "reminder",
-          "title": "[송대건 교수] 2027 1학기 학부연구생 모집 (~12/20)",
-          "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105948&gtid=notice&opt=&sword=&page=1&f_opt_1="
-        }
-      ],
-      "script": "송대건 교수 연구실, 2027 1학기 학부연구생 모집. 12월 20일까지 지원서 제출. 자기소개서 및 구글닥 작성.",
-      "title": "[송대건 교수] 2027 1학기 학부연구생 모집 (~12/20)"
-    },
-    {
-      "audio": "c9abe3bb0ecbc3fa9841fd9176abe60cbd9f2bed47baf3ef077d91c809ec6b17.mp3",
-      "channel_id": "c0a89e942d116f69ff46c835",
-      "channel_ids": [
-        "notice-df44dd8507c1"
-      ],
-      "cues": [
-        {
-          "end_sec": 14.232,
-          "start_sec": 0,
-          "text": "2026-2학기 인공지능융합대학 교과목 수강생은 12월 16일~30일까지 설문 참여 가능. 강좌번호 확인 후 링크로 응답. 기프티콘 증정(2027년 1월 예정)"
-        }
-      ],
-      "duration_sec": 14.232,
-      "id": "c0a89e942d116f69ff46c835",
-      "items": [
-        {
-          "channel_id": "notice-df44dd8507c1",
-          "dday": null,
-          "detail": "전자공학부 · 공지사항 · 2026-12-16",
-          "postId": "knu-see-notice:105980",
+          "detail": "전자공학부 · 공지사항 · 2026-12-17",
+          "postId": "knu-see-notice:105983",
           "section": "소식",
-          "title": "[인공지능혁신융합대학사업단] (!!기프티콘 증정!!) 2026-2학기 교과목 학습자 만족도 조사 안내(~12/30)",
-          "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105980&gtid=notice&opt=&sword=&page=1&f_opt_1="
+          "title": "★★[융합전공] ICT-ABB융합전공 이수 대상자(혁신인재) 추가 선발 모집기간 연장 안내(~12/21 16:00)★★",
+          "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105983&gtid=notice&opt=&sword=&page=1&f_opt_1="
         }
       ],
       "kind": "notice",
@@ -1329,110 +1676,110 @@
         {
           "channel_id": "notice-df44dd8507c1",
           "deadline": null,
-          "postId": "knu-see-notice:105980",
-          "posted_at": "2026-12-16",
+          "postId": "knu-see-notice:105983",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[인공지능혁신융합대학사업단] (!!기프티콘 증정!!) 2026-2학기 교과목 학습자 만족도 조사 안내(~12/30)",
-          "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105980&gtid=notice&opt=&sword=&page=1&f_opt_1="
+          "title": "★★[융합전공] ICT-ABB융합전공 이수 대상자(혁신인재) 추가 선발 모집기간 연장 안내(~12/21 16:00)★★",
+          "url": "https://see.knu.ac.kr/content/board/notice.html?pg=vv&fidx=105983&gtid=notice&opt=&sword=&page=1&f_opt_1="
         }
       ],
-      "script": "2026-2학기 인공지능융합대학 교과목 수강생은 12월 16일~30일까지 설문 참여 가능. 강좌번호 확인 후 링크로 응답. 기프티콘 증정(2027년 1월 예정)",
-      "title": "[인공지능혁신융합대학사업단] (!!기프티콘 증정!!) 2026-2학기 교과목 학습자 만족도 조사 안내(~12/30)"
+      "script": "ICT-ABB융합전공 이수자 추가 선발 연장(~12/21 16:00). 36학점 이상 이수, 비교과 1개 이상 필요. 면접은 12월 22일. 지원은 공고문 참조.",
+      "title": "★★[융합전공] ICT-ABB융합전공 이수 대상자(혁신인재) 추가 선발 모집기간 연장 안내(~12/21 16:00)★★"
     },
     {
-      "audio": "4598ecd4dc589568ccf092399df17d591be4110424750e3ee6585a1416ec75da.mp3",
-      "channel_id": "ef73d5522205804d5d01b058",
+      "audio": "e229c047c53384c425cd442197af3cd48565921a4207c82bd0f28e67a544ff11.mp3",
+      "channel_id": "620cf3a00ccf55372b2f3bd1",
       "channel_ids": [
         "notice-b34ee1a00417",
         "notice-fefffa32e24c"
       ],
       "cues": [
         {
-          "end_sec": 9.696,
+          "end_sec": 10.224,
           "start_sec": 0,
-          "text": "국내 대학생, 1월 29일까지 자율주행챌린지 신청 가능. 온라인 설명회 12월 22~23일 14시 중 택1 참가."
+          "text": "2027년 제4기 AI인재양성 일본취업스쿨 신청 기한 1월 31일까지입니다. 자세한 내용은 소개 페이지에서 확인하세요."
         }
       ],
-      "duration_sec": 9.696,
-      "id": "ef73d5522205804d5d01b058",
+      "duration_sec": 10.224,
+      "id": "620cf3a00ccf55372b2f3bd1",
       "items": [
         {
           "channel_id": "notice-b34ee1a00417",
           "dday": null,
-          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-computer-sub6_1_a:29579",
+          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-computer-sub6_1_a:29580",
           "section": "소식",
-          "title": "[현대자동차그룹 자율주행챌린지 2027]",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29579"
+          "title": "「AI인재양성 일본취업스쿨」의 2027년 제4기 교육생 모집",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29580"
         },
         {
           "channel_id": "notice-fefffa32e24c",
           "dday": null,
-          "detail": "컴퓨터학부 · 공지사항 · 2026-12-16",
-          "postId": "knu-computer-sub6_1_a:29579",
+          "detail": "컴퓨터학부 · 공지사항 · 2026-12-17",
+          "postId": "knu-computer-sub6_1_a:29580",
           "section": "소식",
-          "title": "[현대자동차그룹 자율주행챌린지 2027]",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29579"
+          "title": "「AI인재양성 일본취업스쿨」의 2027년 제4기 교육생 모집",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29580"
         }
       ],
       "kind": "notice",
       "notice_refs": [
         {
           "channel_id": "notice-b34ee1a00417",
-          "deadline": "2027-01-29",
-          "postId": "knu-computer-sub6_1_a:29579",
-          "posted_at": "2026-12-16",
+          "deadline": "2027-01-31",
+          "postId": "knu-computer-sub6_1_a:29580",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[현대자동차그룹 자율주행챌린지 2027]",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29579"
+          "title": "「AI인재양성 일본취업스쿨」의 2027년 제4기 교육생 모집",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29580"
         },
         {
           "channel_id": "notice-fefffa32e24c",
-          "deadline": "2027-01-29",
-          "postId": "knu-computer-sub6_1_a:29579",
-          "posted_at": "2026-12-16",
+          "deadline": "2027-01-31",
+          "postId": "knu-computer-sub6_1_a:29580",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[현대자동차그룹 자율주행챌린지 2027]",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29579"
+          "title": "「AI인재양성 일본취업스쿨」의 2027년 제4기 교육생 모집",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29580"
         }
       ],
-      "script": "국내 대학생, 1월 29일까지 자율주행챌린지 신청 가능. 온라인 설명회 12월 22~23일 14시 중 택1 참가.",
-      "title": "[현대자동차그룹 자율주행챌린지 2027]"
+      "script": "2027년 제4기 AI인재양성 일본취업스쿨 신청 기한 1월 31일까지입니다. 자세한 내용은 소개 페이지에서 확인하세요.",
+      "title": "「AI인재양성 일본취업스쿨」의 2027년 제4기 교육생 모집"
     },
     {
-      "audio": "9cfb2441f5713fc069ccd68afab28f85c191cf864be51814b967d5f147eb2219.mp3",
-      "channel_id": "4d5363c9ea7c620c5442e802",
+      "audio": "a1e31dea1dbfca15ef66a8f2b5401be8f90bfaa6261ac093694f84d289408086.mp3",
+      "channel_id": "26d9d500d4ea5e9c99f53b1d",
       "channel_ids": [
         "notice-b34ee1a00417",
         "notice-fefffa32e24c"
       ],
       "cues": [
         {
-          "end_sec": 14.136,
+          "end_sec": 10.32,
           "start_sec": 0,
-          "text": "2026-2학기 사업단 수강생은 12월 16일~30일까지 설문 참여 가능. 기프티콘 증정(2027년 1월 예정). 링크: https://forms.gle/554nd88aazHpPhcg9"
+          "text": "대구 지역 거주 청년은 2026년 12월 17일부터 모집 완료 시까지 신청 가능해요. 신청서는 구글폼과 이메일로 제출해야 합니다."
         }
       ],
-      "duration_sec": 14.136,
-      "id": "4d5363c9ea7c620c5442e802",
+      "duration_sec": 10.32,
+      "id": "26d9d500d4ea5e9c99f53b1d",
       "items": [
         {
           "channel_id": "notice-b34ee1a00417",
           "dday": null,
-          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-16",
-          "postId": "knu-computer-sub6_1_a:29578",
+          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-computer-sub6_1_a:29581",
           "section": "소식",
-          "title": "[인공지능혁신융합대학사업단] (!!기프티콘 증정!!) 2026-2학기 교과목 학습자 만족도 조사 안내(~12/30)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29578"
+          "title": "[SW교육원] 청년인재 혁신아카데미 2기 (3차 인턴십) 교육생 추가 모집(현장실습 졸업 요건 대체인정, 모집 완료 시까지)",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29581"
         },
         {
           "channel_id": "notice-fefffa32e24c",
           "dday": null,
-          "detail": "컴퓨터학부 · 공지사항 · 2026-12-16",
-          "postId": "knu-computer-sub6_1_a:29578",
+          "detail": "컴퓨터학부 · 공지사항 · 2026-12-17",
+          "postId": "knu-computer-sub6_1_a:29581",
           "section": "소식",
-          "title": "[인공지능혁신융합대학사업단] (!!기프티콘 증정!!) 2026-2학기 교과목 학습자 만족도 조사 안내(~12/30)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29578"
+          "title": "[SW교육원] 청년인재 혁신아카데미 2기 (3차 인턴십) 교육생 추가 모집(현장실습 졸업 요건 대체인정, 모집 완료 시까지)",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29581"
         }
       ],
       "kind": "notice",
@@ -1440,24 +1787,185 @@
         {
           "channel_id": "notice-b34ee1a00417",
           "deadline": null,
-          "postId": "knu-computer-sub6_1_a:29578",
-          "posted_at": "2026-12-16",
+          "postId": "knu-computer-sub6_1_a:29581",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[인공지능혁신융합대학사업단] (!!기프티콘 증정!!) 2026-2학기 교과목 학습자 만족도 조사 안내(~12/30)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29578"
+          "title": "[SW교육원] 청년인재 혁신아카데미 2기 (3차 인턴십) 교육생 추가 모집(현장실습 졸업 요건 대체인정, 모집 완료 시까지)",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29581"
         },
         {
           "channel_id": "notice-fefffa32e24c",
           "deadline": null,
-          "postId": "knu-computer-sub6_1_a:29578",
-          "posted_at": "2026-12-16",
+          "postId": "knu-computer-sub6_1_a:29581",
+          "posted_at": "2026-12-17",
           "reason": "new",
-          "title": "[인공지능혁신융합대학사업단] (!!기프티콘 증정!!) 2026-2학기 교과목 학습자 만족도 조사 안내(~12/30)",
-          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29578"
+          "title": "[SW교육원] 청년인재 혁신아카데미 2기 (3차 인턴십) 교육생 추가 모집(현장실습 졸업 요건 대체인정, 모집 완료 시까지)",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29581"
         }
       ],
-      "script": "2026-2학기 사업단 수강생은 12월 16일~30일까지 설문 참여 가능. 기프티콘 증정(2027년 1월 예정). 링크: https://forms.gle/554nd88aazHpPhcg9",
-      "title": "[인공지능혁신융합대학사업단] (!!기프티콘 증정!!) 2026-2학기 교과목 학습자 만족도 조사 안내(~12/30)"
+      "script": "대구 지역 거주 청년은 2026년 12월 17일부터 모집 완료 시까지 신청 가능해요. 신청서는 구글폼과 이메일로 제출해야 합니다.",
+      "title": "[SW교육원] 청년인재 혁신아카데미 2기 (3차 인턴십) 교육생 추가 모집(현장실습 졸업 요건 대체인정, 모집 완료 시까지)"
+    },
+    {
+      "audio": "cdcac4500a4f81ba071ff1f3dba1f7251a034c2c2b710aca816610d80148a993.mp3",
+      "channel_id": "dcdc471513d97b05b82507d1",
+      "channel_ids": [
+        "notice-b34ee1a00417",
+        "notice-fefffa32e24c"
+      ],
+      "cues": [
+        {
+          "end_sec": 11.112,
+          "start_sec": 0,
+          "text": "파이썬 조교 1명 모집. 12월 18일 오후 5시까지 학번, 이름, 전화, 이메일 제출. 2026학년도 겨울계절수업"
+        }
+      ],
+      "duration_sec": 11.112,
+      "id": "dcdc471513d97b05b82507d1",
+      "items": [
+        {
+          "channel_id": "notice-b34ee1a00417",
+          "dday": null,
+          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-computer-sub6_1_a:29582",
+          "section": "소식",
+          "title": "[긴급] 2026학년도 겨울계절수업 학생조교 모집",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29582"
+        },
+        {
+          "channel_id": "notice-fefffa32e24c",
+          "dday": null,
+          "detail": "컴퓨터학부 · 공지사항 · 2026-12-17",
+          "postId": "knu-computer-sub6_1_a:29582",
+          "section": "소식",
+          "title": "[긴급] 2026학년도 겨울계절수업 학생조교 모집",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29582"
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-b34ee1a00417",
+          "deadline": null,
+          "postId": "knu-computer-sub6_1_a:29582",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "[긴급] 2026학년도 겨울계절수업 학생조교 모집",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29582"
+        },
+        {
+          "channel_id": "notice-fefffa32e24c",
+          "deadline": null,
+          "postId": "knu-computer-sub6_1_a:29582",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "[긴급] 2026학년도 겨울계절수업 학생조교 모집",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29582"
+        }
+      ],
+      "script": "파이썬 조교 1명 모집. 12월 18일 오후 5시까지 학번, 이름, 전화, 이메일 제출. 2026학년도 겨울계절수업",
+      "title": "[긴급] 2026학년도 겨울계절수업 학생조교 모집"
+    },
+    {
+      "audio": "1828879137ce3f3b45737aae5fadf0ec38c17ed103aa03333ea9ff3564898c39.mp3",
+      "channel_id": "318817698a54b9cf2f708f12",
+      "channel_ids": [
+        "notice-b34ee1a00417",
+        "notice-fefffa32e24c"
+      ],
+      "cues": [
+        {
+          "end_sec": 13.056,
+          "start_sec": 0,
+          "text": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집을 진행합니다. 신청은 12월 20일부터 2월 21일까지 생활관 정보시스템에서 입주신청서를 작성 후 메일로 접수하세요."
+        }
+      ],
+      "duration_sec": 13.056,
+      "id": "318817698a54b9cf2f708f12",
+      "items": [
+        {
+          "channel_id": "notice-b34ee1a00417",
+          "dday": null,
+          "detail": "인공지능시스템학과 · 공지사항 · 2026-12-17",
+          "postId": "knu-computer-sub6_1_a:29583",
+          "section": "소식",
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29583"
+        },
+        {
+          "channel_id": "notice-fefffa32e24c",
+          "dday": null,
+          "detail": "컴퓨터학부 · 공지사항 · 2026-12-17",
+          "postId": "knu-computer-sub6_1_a:29583",
+          "section": "소식",
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29583"
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-b34ee1a00417",
+          "deadline": null,
+          "postId": "knu-computer-sub6_1_a:29583",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29583"
+        },
+        {
+          "channel_id": "notice-fefffa32e24c",
+          "deadline": null,
+          "postId": "knu-computer-sub6_1_a:29583",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내",
+          "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29583"
+        }
+      ],
+      "script": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집을 진행합니다. 신청은 12월 20일부터 2월 21일까지 생활관 정보시스템에서 입주신청서를 작성 후 메일로 접수하세요.",
+      "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내"
+    },
+    {
+      "audio": "063775c9369cf7bfa3b9a38dd8e6135b96c04db040098cb0679576831c62afcd.mp3",
+      "channel_id": "5b51fcb7ddc8da9ee8becb10",
+      "channel_ids": [
+        "notice-a363da417a07"
+      ],
+      "cues": [
+        {
+          "end_sec": 9.24,
+          "start_sec": 0,
+          "text": "도서관은 겨울방학 동안 학부·대학원생에게 책 대출 수를 확대해요. 12월 21일부터 2월 11일까지 진행돼요."
+        }
+      ],
+      "duration_sec": 9.24,
+      "id": "5b51fcb7ddc8da9ee8becb10",
+      "items": [
+        {
+          "channel_id": "notice-a363da417a07",
+          "dday": null,
+          "detail": "의학과 · 공지 · 2026-12-17",
+          "postId": "knu-med-notice001:26016",
+          "section": "소식",
+          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내",
+          "url": "http://med.knu.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTI2MDE2JnN0YXJ0UGFnZT0wJmxpc3RObz0yOTU2JnRhYmxlPWNzX2Jic19kYXRhJm5hdl9jb2RlPWtudTE2NzA1ODM3NDgmY29kZT1ub3RpY2UwMDEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==%7C%7C"
+        }
+      ],
+      "kind": "notice",
+      "notice_refs": [
+        {
+          "channel_id": "notice-a363da417a07",
+          "deadline": null,
+          "postId": "knu-med-notice001:26016",
+          "posted_at": "2026-12-17",
+          "reason": "new",
+          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내",
+          "url": "http://med.knu.ac.kr/pages/sub.htm?mode=view&mv_data=aWR4PTI2MDE2JnN0YXJ0UGFnZT0wJmxpc3RObz0yOTU2JnRhYmxlPWNzX2Jic19kYXRhJm5hdl9jb2RlPWtudTE2NzA1ODM3NDgmY29kZT1ub3RpY2UwMDEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==%7C%7C"
+        }
+      ],
+      "script": "도서관은 겨울방학 동안 학부·대학원생에게 책 대출 수를 확대해요. 12월 21일부터 2월 11일까지 진행돼요.",
+      "title": "겨울방학 특별대출(책수 확대) 이벤트 안내"
     },
     {
       "audio": "d0939b5ea921c9578a872290bbcd457f653c09705e077d5be8d9ac152309725a.mp3",
