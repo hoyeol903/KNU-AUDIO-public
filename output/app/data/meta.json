@@ -1570,67 +1570,1834 @@
   ],
   "cafes": [
     {
-      "days": [],
-      "groups": [],
-      "hours": null,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "groups": [
+            {
+              "head": 0,
+              "hours": "11:15~13:30",
+              "label": "중식",
+              "menu": [
+                "백미밥",
+                "매생이홍합탕",
+                "김치제육볶음★",
+                "불닭들기름국수",
+                "알배기쌈&쌈장",
+                "깍두기"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:15~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-22",
+          "groups": [
+            {
+              "head": 0,
+              "hours": "11:15~13:30",
+              "label": "중식",
+              "menu": [
+                "현미밥",
+                "두부김치국",
+                "매콤마늘돼지찜★",
+                "치즈계란찜",
+                "콩나물무침",
+                "동지팥죽/백김치"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:15~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-23",
+          "groups": [
+            {
+              "head": 0,
+              "hours": "11:15~13:30",
+              "label": "중식",
+              "menu": [
+                "보리밥",
+                "계란파개장",
+                "까망찜닭",
+                "메밀전병★",
+                "단호박견과류꿀찜",
+                "포기김치"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:15~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-24",
+          "groups": [
+            {
+              "head": 0,
+              "hours": "11:15~13:30",
+              "label": "중식",
+              "menu": [
+                "크리스마스밥",
+                "토마토스프",
+                "닭살바베큐볶음",
+                "로제파스타★",
+                "망고샐러드",
+                "딸기머핀/깍두기"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:15~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-25",
+          "groups": [
+            {
+              "head": 0,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "☆성탄절☆"
+              ],
+              "price": null
+            }
+          ],
+          "hours": null,
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-26",
+          "groups": [],
+          "hours": null,
+          "status": "empty"
+        }
+      ],
+      "groups": [
+        {
+          "head": 0,
+          "hours": "11:15~13:30",
+          "label": "중식",
+          "menu": [
+            "백미밥",
+            "매생이홍합탕",
+            "김치제육볶음★",
+            "불닭들기름국수",
+            "알배기쌈&쌈장",
+            "깍두기"
+          ],
+          "price": 6000
+        }
+      ],
+      "hours": "11:15~13:30",
       "id": "meal-46",
-      "menuFrom": null,
+      "menuFrom": "2026-12-21",
       "name": "GP감꽃 식당",
-      "status": "failed",
+      "status": "ok",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=46"
     },
     {
-      "days": [],
-      "groups": [],
-      "hours": null,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "groups": [
+            {
+              "head": 1,
+              "hours": "11:30~13:30",
+              "label": "중식",
+              "menu": [
+                "정식",
+                "기장밥/쌀밥",
+                "알탕",
+                "돼지고기두루치기★",
+                "미트볼데리야끼조림★",
+                "부추팽이겉절이",
+                "직접담근김치",
+                "온국수"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "정식",
+                "흑미밥/쌀밥",
+                "다슬기국",
+                "양념치킨",
+                "찐만두&초간장★",
+                "오이송송이",
+                "직접담근김치",
+                "도시락김"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:30~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-22",
+          "groups": [
+            {
+              "head": 1,
+              "hours": "11:30~13:30",
+              "label": "중식",
+              "menu": [
+                "정식",
+                "흑미밥/쌀밥",
+                "청양초된장찌개",
+                "닭불고기",
+                "감자고르케&케찹",
+                "새우살호박볶음",
+                "직접담근김치",
+                "온국수"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "정식",
+                "기장밥/쌀밥",
+                "북어채해장국",
+                "돈육데리야끼강정★",
+                "두부구이양념조림",
+                "멸치마늘쫑볶음",
+                "직접담근김치",
+                "도시락김"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:30~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-23",
+          "groups": [
+            {
+              "head": 1,
+              "hours": "11:30~13:30",
+              "label": "중식",
+              "menu": [
+                "정식",
+                "기장밥/쌀밥",
+                "근대국",
+                "꿔바로우★",
+                "날치알계란찜",
+                "치커리유자차무침",
+                "직접담근김치",
+                "온국수"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "정식",
+                "흑미밥/쌀밥",
+                "수제비짬뽕국",
+                "홍초불닭",
+                "햄계란구이&케찹★",
+                "청양초미역줄기볶음",
+                "직접담근김치",
+                "도시락김"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:30~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-24",
+          "groups": [
+            {
+              "head": 1,
+              "hours": "11:30~13:30",
+              "label": "중식",
+              "menu": [
+                "정식",
+                "흑미밥/쌀밥",
+                "부대찌개★",
+                "치킨너겟&허니머스타드소스",
+                "양념물어묵",
+                "모듬야채&키위드레싱",
+                "직접담근김치",
+                "온국수"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "정식",
+                "기장밥/쌀밥",
+                "소고기무국",
+                "돈육스테이크소스볶음★",
+                "비빔파스타",
+                "시금치나물무침",
+                "도시락김"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:30~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-25",
+          "groups": [
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "성탄절"
+              ],
+              "price": null
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "석식",
+              "menu": [
+                "성탄절"
+              ],
+              "price": null
+            }
+          ],
+          "hours": null,
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-26",
+          "groups": [],
+          "hours": null,
+          "status": "empty"
+        }
+      ],
+      "groups": [
+        {
+          "head": 1,
+          "hours": "11:30~13:30",
+          "label": "중식",
+          "menu": [
+            "정식",
+            "기장밥/쌀밥",
+            "알탕",
+            "돼지고기두루치기★",
+            "미트볼데리야끼조림★",
+            "부추팽이겉절이",
+            "직접담근김치",
+            "온국수"
+          ],
+          "price": 6000
+        },
+        {
+          "head": 1,
+          "hours": "17:00~19:00",
+          "label": "석식",
+          "menu": [
+            "정식",
+            "흑미밥/쌀밥",
+            "다슬기국",
+            "양념치킨",
+            "찐만두&초간장★",
+            "오이송송이",
+            "직접담근김치",
+            "도시락김"
+          ],
+          "price": 6000
+        }
+      ],
+      "hours": "11:30~13:30",
       "id": "meal-85",
-      "menuFrom": null,
+      "menuFrom": "2026-12-21",
       "name": "공학관 교직원 식당",
-      "status": "failed",
+      "status": "ok",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=85"
     },
     {
-      "days": [],
+      "days": [
+        {
+          "date": "2026-12-21",
+          "groups": [],
+          "hours": null,
+          "status": "failed"
+        },
+        {
+          "date": "2026-12-22",
+          "groups": [],
+          "hours": null,
+          "status": "failed"
+        },
+        {
+          "date": "2026-12-23",
+          "groups": [],
+          "hours": null,
+          "status": "failed"
+        },
+        {
+          "date": "2026-12-24",
+          "groups": [],
+          "hours": null,
+          "status": "failed"
+        },
+        {
+          "date": "2026-12-25",
+          "groups": [],
+          "hours": null,
+          "status": "failed"
+        },
+        {
+          "date": "2026-12-26",
+          "groups": [],
+          "hours": null,
+          "status": "failed"
+        }
+      ],
       "groups": [],
       "hours": null,
       "id": "meal-86",
-      "menuFrom": null,
+      "menuFrom": "2026-12-21",
       "name": "공학관 학생 식당",
       "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=86"
     },
     {
-      "days": [],
-      "groups": [],
+      "days": [
+        {
+          "date": "2026-12-21",
+          "groups": [
+            {
+              "head": 0,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "흰밥",
+                "순살감자탕★",
+                "치즈간장찜닭",
+                "팟타이★",
+                "비빔만두★",
+                "포기김치"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": null,
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-22",
+          "groups": [
+            {
+              "head": 0,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "흑미밥",
+                "순두부김치국",
+                "고추장불고기★",
+                "고기산적볶음★",
+                "얼갈이무생채",
+                "동지팥죽",
+                "깍두기"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": null,
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-23",
+          "groups": [
+            {
+              "head": 0,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "현미밥",
+                "맑은콩나물국",
+                "돈육칠리바베큐",
+                "조림★",
+                "허니버터연근강정",
+                "들기름막국수",
+                "포기김치"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": null,
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-24",
+          "groups": [
+            {
+              "head": 0,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "흰밥",
+                "닭개장",
+                "피자돈가스★",
+                "고추잡채★&화권",
+                "훈제오리냉채",
+                "포기김치"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": null,
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-25",
+          "groups": [
+            {
+              "head": 0,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "크리스마스"
+              ],
+              "price": null
+            }
+          ],
+          "hours": null,
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-26",
+          "groups": [],
+          "hours": null,
+          "status": "empty"
+        }
+      ],
+      "groups": [
+        {
+          "head": 0,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "흰밥",
+            "순살감자탕★",
+            "치즈간장찜닭",
+            "팟타이★",
+            "비빔만두★",
+            "포기김치"
+          ],
+          "price": 6000
+        }
+      ],
       "hours": null,
       "id": "meal-bokji",
-      "menuFrom": null,
+      "menuFrom": "2026-12-21",
       "name": "복지관 교직원 식당",
-      "status": "failed",
+      "status": "ok",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=36"
     },
     {
-      "days": [],
-      "groups": [],
-      "hours": null,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "groups": [
+            {
+              "head": 2,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "마라탕",
+                "꿔바로우★",
+                "흰밥",
+                "두부된장국",
+                "배추김치"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "게내장파스타",
+                "마늘빵"
+              ],
+              "price": 6500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "불고기비빔밥★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "순살돈가스★"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "고구마돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕치즈돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "13:00~17:00",
+              "label": "중식",
+              "menu": [
+                "라면"
+              ],
+              "price": 2800
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "우동"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "우동밥"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 0,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "흰밥",
+                "해물순두부국",
+                "홍초불닭",
+                "미니돈까스★&브라운소스",
+                "멕시칸샐러드",
+                "포기김치"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-22",
+          "groups": [
+            {
+              "head": 2,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "중국식계란볶음밥",
+                "해물짬뽕★",
+                "흰밥",
+                "들깨미역국",
+                "깍두기"
+              ],
+              "price": 6500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "돈꼬노미야끼★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "육회비빔밥"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "순살돈가스★"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "고구마돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕치즈돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "13:00~17:00",
+              "label": "중식",
+              "menu": [
+                "라면"
+              ],
+              "price": 2800
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "우동"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "우동밥"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 0,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "흰밥",
+                "부대찌개★",
+                "숯불제육불고기★",
+                "멸치견과류볶음",
+                "참나물도토리묵무침",
+                "포기김치"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-23",
+          "groups": [
+            {
+              "head": 1,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "누룽지닭백숙",
+                "흰밥",
+                "유부김치국",
+                "배추김치"
+              ],
+              "price": 6500
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "불닭볶음밥",
+                "치즈떡볶이"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "닭가슴살비빔밥"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "순살돈가스★"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "고구마돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕치즈돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "13:00~17:00",
+              "label": "중식",
+              "menu": [
+                "라면"
+              ],
+              "price": 2800
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "우동"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "우동밥"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 0,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "흰밥",
+                "소고기무국",
+                "오삼불고기★",
+                "깐풍기",
+                "두부김치",
+                "깍두기"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-24",
+          "groups": [
+            {
+              "head": 1,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "소세지오므라이스★",
+                "흰밥",
+                "콩나물국",
+                "깍두기"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "나가사끼만두전골★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "오삼비빔밥★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "순살돈가스★"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "고구마돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕치즈돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "13:00~17:00",
+              "label": "중식",
+              "menu": [
+                "라면"
+              ],
+              "price": 2800
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "우동"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "우동밥"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 0,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "흰밥",
+                "유부주머니어묵국",
+                "해물볶음우동",
+                "생선까스&타르소스",
+                "치커리오이무침",
+                "포기김치"
+              ],
+              "price": 6000
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-25",
+          "groups": [
+            {
+              "head": 1,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "크리스마스"
+              ],
+              "price": null
+            },
+            {
+              "head": 0,
+              "hours": "17:00~19:00",
+              "label": "석식",
+              "menu": [
+                "크리스마스"
+              ],
+              "price": null
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-26",
+          "groups": [],
+          "hours": null,
+          "status": "empty"
+        }
+      ],
+      "groups": [
+        {
+          "head": 2,
+          "hours": "11:00~13:30",
+          "label": "중식",
+          "menu": [
+            "마라탕",
+            "꿔바로우★",
+            "흰밥",
+            "두부된장국",
+            "배추김치"
+          ],
+          "price": 6000
+        },
+        {
+          "head": 2,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "게내장파스타",
+            "마늘빵"
+          ],
+          "price": 6500
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "불고기비빔밥★"
+          ],
+          "price": 5000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "순살돈가스★"
+          ],
+          "price": 4500
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "치즈돈가스★"
+          ],
+          "price": 5000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "고구마돈가스★"
+          ],
+          "price": 5000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "왕돈가스★"
+          ],
+          "price": 6000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "왕치즈돈가스★"
+          ],
+          "price": 6000
+        },
+        {
+          "head": 1,
+          "hours": "13:00~17:00",
+          "label": "중식",
+          "menu": [
+            "라면"
+          ],
+          "price": 2800
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "우동"
+          ],
+          "price": 4500
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "우동밥"
+          ],
+          "price": 5000
+        },
+        {
+          "head": 0,
+          "hours": "17:00~19:00",
+          "label": "석식",
+          "menu": [
+            "흰밥",
+            "해물순두부국",
+            "홍초불닭",
+            "미니돈까스★&브라운소스",
+            "멕시칸샐러드",
+            "포기김치"
+          ],
+          "price": 6000
+        }
+      ],
+      "hours": "11:00~13:30",
       "id": "meal-35",
-      "menuFrom": null,
+      "menuFrom": "2026-12-21",
       "name": "정보센터 식당",
-      "status": "failed",
+      "status": "ok",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=35"
     },
     {
-      "days": [],
-      "groups": [],
-      "hours": null,
+      "days": [
+        {
+          "date": "2026-12-21",
+          "groups": [
+            {
+              "head": 1,
+              "hours": null,
+              "label": "조식",
+              "menu": [
+                "천원의 아침밥",
+                "흰밥",
+                "부대찌개★",
+                "고추장삼겹살볶음★",
+                "깐풍강정",
+                "김가루비빔면",
+                "안흥찐빵",
+                "깍두기"
+              ],
+              "price": 1000
+            },
+            {
+              "head": 2,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "치킨유린기&",
+                "마파두부면★",
+                "흰밥",
+                "사각어묵국",
+                "배추김치"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "참치비빔밥"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "더진국",
+                "수육국밥★"
+              ],
+              "price": 6500
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "더진국",
+                "순대수육국밥★"
+              ],
+              "price": 7000
+            },
+            {
+              "head": 1,
+              "hours": "11:00~15:00",
+              "label": "중식",
+              "menu": [
+                "순살돈가스★"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "고구마돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "9:00~11:00,13:00~15:00",
+              "label": "중식",
+              "menu": [
+                "라면"
+              ],
+              "price": 2800
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-22",
+          "groups": [
+            {
+              "head": 1,
+              "hours": null,
+              "label": "조식",
+              "menu": [
+                "천원의 아침밥",
+                "(大)나가사키짬뽕&",
+                "떡갈비볶음밥★",
+                "요구르트",
+                "배추김치"
+              ],
+              "price": 1000
+            },
+            {
+              "head": 2,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "필라프&",
+                "치킨스낵랩",
+                "흰밥",
+                "떡국",
+                "배추김치"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "불고기비빔밥★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "더진국",
+                "수육국밥★"
+              ],
+              "price": 6500
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "더진국",
+                "순대수육국밥★"
+              ],
+              "price": 7000
+            },
+            {
+              "head": 1,
+              "hours": "11:00~15:00",
+              "label": "중식",
+              "menu": [
+                "순살돈가스★"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "고구마돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "9:00~11:00,13:00~15:00",
+              "label": "중식",
+              "menu": [
+                "라면"
+              ],
+              "price": 2800
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-23",
+          "groups": [
+            {
+              "head": 1,
+              "hours": null,
+              "label": "조식",
+              "menu": [
+                "천원의 아침밥",
+                "흰밥",
+                "소고기무국",
+                "치즈봉추찜닭",
+                "삼색계란찜",
+                "쌀국수냉채",
+                "초코바",
+                "배추김치"
+              ],
+              "price": 1000
+            },
+            {
+              "head": 2,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "소시지",
+                "오므라이스★",
+                "흰밥",
+                "김치무국",
+                "배추김치"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "오삼비빔밥★"
+              ],
+              "price": 5500
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "더진국",
+                "수육국밥★"
+              ],
+              "price": 6500
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "더진국",
+                "순대수육국밥★"
+              ],
+              "price": 7000
+            },
+            {
+              "head": 1,
+              "hours": "11:00~15:00",
+              "label": "중식",
+              "menu": [
+                "순살돈가스★"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "고구마돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "9:00~11:00,13:00~15:00",
+              "label": "중식",
+              "menu": [
+                "라면"
+              ],
+              "price": 2800
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-24",
+          "groups": [
+            {
+              "head": 1,
+              "hours": null,
+              "label": "조식",
+              "menu": [
+                "천원의 아침밥",
+                "흰밥",
+                "유부장국",
+                "소불고기마요",
+                "와플",
+                "요구르트",
+                "배추김치"
+              ],
+              "price": 1000
+            },
+            {
+              "head": 2,
+              "hours": "11:00~13:30",
+              "label": "중식",
+              "menu": [
+                "김치가츠동★&",
+                "핫도그",
+                "흰밥",
+                "두부된장국",
+                "배추김치"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "닭불고기비빔밥"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "더진국",
+                "수육국밥★"
+              ],
+              "price": 6500
+            },
+            {
+              "head": 2,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "더진국",
+                "순대수육국밥★"
+              ],
+              "price": 7000
+            },
+            {
+              "head": 1,
+              "hours": "11:00~15:00",
+              "label": "중식",
+              "menu": [
+                "순살돈가스★"
+              ],
+              "price": 4500
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "고구마돈가스★"
+              ],
+              "price": 5000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "치즈왕돈가스★"
+              ],
+              "price": 6000
+            },
+            {
+              "head": 1,
+              "hours": "9:00~11:00,13:00~15:00",
+              "label": "중식",
+              "menu": [
+                "라면"
+              ],
+              "price": 2800
+            }
+          ],
+          "hours": "11:00~13:30",
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-25",
+          "groups": [
+            {
+              "head": 0,
+              "hours": null,
+              "label": "조식",
+              "menu": [
+                "크리스마스"
+              ],
+              "price": null
+            },
+            {
+              "head": 0,
+              "hours": null,
+              "label": "중식",
+              "menu": [
+                "크리스마스"
+              ],
+              "price": null
+            }
+          ],
+          "hours": null,
+          "status": "ok"
+        },
+        {
+          "date": "2026-12-26",
+          "groups": [],
+          "hours": null,
+          "status": "empty"
+        }
+      ],
+      "groups": [
+        {
+          "head": 1,
+          "hours": null,
+          "label": "조식",
+          "menu": [
+            "천원의 아침밥",
+            "흰밥",
+            "부대찌개★",
+            "고추장삼겹살볶음★",
+            "깐풍강정",
+            "김가루비빔면",
+            "안흥찐빵",
+            "깍두기"
+          ],
+          "price": 1000
+        },
+        {
+          "head": 2,
+          "hours": "11:00~13:30",
+          "label": "중식",
+          "menu": [
+            "치킨유린기&",
+            "마파두부면★",
+            "흰밥",
+            "사각어묵국",
+            "배추김치"
+          ],
+          "price": 6000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "참치비빔밥"
+          ],
+          "price": 5000
+        },
+        {
+          "head": 2,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "더진국",
+            "수육국밥★"
+          ],
+          "price": 6500
+        },
+        {
+          "head": 2,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "더진국",
+            "순대수육국밥★"
+          ],
+          "price": 7000
+        },
+        {
+          "head": 1,
+          "hours": "11:00~15:00",
+          "label": "중식",
+          "menu": [
+            "순살돈가스★"
+          ],
+          "price": 4500
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "치즈돈가스★"
+          ],
+          "price": 5000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "고구마돈가스★"
+          ],
+          "price": 5000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "왕돈가스★"
+          ],
+          "price": 6000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "치즈왕돈가스★"
+          ],
+          "price": 6000
+        },
+        {
+          "head": 1,
+          "hours": "9:00~11:00,13:00~15:00",
+          "label": "중식",
+          "menu": [
+            "라면"
+          ],
+          "price": 2800
+        }
+      ],
+      "hours": "11:00~13:30",
       "id": "meal-37",
-      "menuFrom": null,
+      "menuFrom": "2026-12-21",
       "name": "카페테리아 첨성",
-      "status": "failed",
+      "status": "ok",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=37"
     }
   ],
-  "checkedAt": "01:53",
+  "checkedAt": "09:49",
   "collection": {
     "date": "2026-12-21",
     "failedBoards": [
@@ -1658,11 +3425,11 @@
         "source_board_id": "knu-chinese-notice"
       }
     ],
-    "lastCollectedAt": "2026-12-21T01:53:52+09:00",
+    "lastCollectedAt": "2026-12-21T09:46:45+09:00",
     "meals": {
-      "todayFailed": 0,
-      "todayNotCollected": 6,
-      "todaySuccess": 0,
+      "todayFailed": 1,
+      "todayNotCollected": 0,
+      "todaySuccess": 5,
       "total": 6
     },
     "physicalBoards": 140,
@@ -3452,8 +5219,8 @@
       "text": "학사일정 종료 연도 미확인"
     },
     {
-      "source": "meals",
-      "text": "오늘 식단은 로컬에서 아직 수집하지 않았습니다"
+      "source": "meal-86",
+      "text": "날짜 표만 있고 식단 표가 없습니다"
     },
     {
       "source": "notice-450caf336106",
