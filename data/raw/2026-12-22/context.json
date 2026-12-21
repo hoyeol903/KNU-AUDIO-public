@@ -1,0 +1,33 @@
+{
+  "channels": [],
+  "collected_at": "2026-12-22T02:48:46.498202+09:00",
+  "date": "2026-12-22",
+  "errors": [
+    {
+      "message": "학사일정 종료 연도 미확인",
+      "source": "schedule"
+    }
+  ],
+  "meal_week": {},
+  "request_count": 3,
+  "schedule": [],
+  "schedule_year": [],
+  "sources": [
+    {
+      "checked_at": "2026-12-22T02:48:23.665990+09:00",
+      "source": "weather",
+      "url": "https://api.open-meteo.com/v1/forecast?latitude=35.87028&longitude=128.59111&daily=weather_code%2Ctemperature_2m_min%2Ctemperature_2m_max%2Cprecipitation_probability_max&timezone=Asia%2FSeoul&start_date=2026-12-22&end_date=2026-12-22"
+    },
+    {
+      "checked_at": "2026-12-22T02:48:46.454588+09:00",
+      "source": "schedule",
+      "url": "https://www.knu.ac.kr/wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026"
+    }
+  ],
+  "weather": {
+    "rain_prob": 0,
+    "summary": "흐림",
+    "temp_max": 7.2,
+    "temp_min": -1.3
+  }
+}

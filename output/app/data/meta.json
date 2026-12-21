@@ -1,13 +1,28 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "boards": [
     {
       "category": "academic",
       "collected": true,
       "id": "knu-academic",
       "name": "학교 학사공지",
-      "saved": 72,
-      "today": [],
+      "saved": 74,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": "2027-01-05",
+          "kind": "new",
+          "postId": "knu-wbbs-stu_812:11797840699895",
+          "title": "2027년 1월 자율(전공)학부 학과 선택 신청 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-wbbs-stu_812:11797826125796",
+          "title": "2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 신청 안내"
+        }
+      ],
       "url": "https://www.knu.ac.kr/wbbs/wbbs/bbs/btin/stdList.action?menu_idx=42"
     },
     {
@@ -25,15 +40,7 @@
       "id": "notice-04f9a84e582c",
       "name": "IT대학 자율학부 · 학부 공지사항",
       "saved": 59,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-it-it1790050032:740",
-          "title": "2026학년도 신입생 대상 진로적성검사 실시 안내(1만원 상당 상품권 추첨 제공)"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032"
     },
     {
@@ -60,7 +67,15 @@
       "id": "notice-f5bf5684020e",
       "name": "간호학과 · 학부 공지사항",
       "saved": 125,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-12-17",
+          "deadline": "2026-12-23",
+          "kind": "deadline",
+          "postId": "knu-nurse-nur1624533209:5145",
+          "title": "2026학년도 졸업생 및 졸업예정자 초청 취업설명회 개최 (졸업생초청특강)"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209"
     },
     {
@@ -113,8 +128,16 @@
       "collected": true,
       "id": "notice-8860bb9a4bc5",
       "name": "경제통상학부 · 학부 공지사항",
-      "saved": 96,
-      "today": [],
+      "saved": 97,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-econ-eco1623370509:5235",
+          "title": "2027학년도 해외명문대학 썸머스쿨 참가자 모집 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/econ/sub.htm?nav_code=eco1623370509"
     },
     {
@@ -122,8 +145,23 @@
       "collected": true,
       "id": "notice-a267229666ef",
       "name": "고고인류학과 · 학부공지",
-      "saved": 163,
-      "today": [],
+      "saved": 165,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-aran-ara1623718660:4985",
+          "title": "[국립대학육성사업] 2026학년도 동계 인턴십 프로그램 최종 선발자 공고"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-aran-ara1623718660:4987",
+          "title": "2027학년도 해외명문대학 썸머스쿨 참가자 모집 안내(지원서 접수 2.10.~2.12.)"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/aran/sub.htm?nav_code=ara1623718660"
     },
     {
@@ -131,14 +169,14 @@
       "collected": true,
       "id": "notice-7ff56c3af3e0",
       "name": "고분자공학과 · 학사 공지사항",
-      "saved": 115,
+      "saved": 116,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-knupolymer-knu1623888520:1778",
-          "title": "2027년 2월 졸업예정자의 학사학위취득 유예 시행 안내"
+          "postId": "knu-knupolymer-knu1623888520:1779",
+          "title": "2027학년도 (재)선암장학재단 장학생 신청"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/knupolymer/sub.htm?nav_code=knu1623888520"
@@ -175,8 +213,16 @@
       "collected": true,
       "id": "notice-eaa2bcd13c4a",
       "name": "관광학과 · 공지사항",
-      "saved": 51,
-      "today": [],
+      "saved": 52,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-tour-tou1616116950:905",
+          "title": "2027 해외명문대학 썸머스쿨 프로그램 신청 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/tour/sub.htm?nav_code=tou1616116950"
     },
     {
@@ -184,14 +230,14 @@
       "collected": true,
       "id": "notice-f3ba4290e5dd",
       "name": "국악학과 · 공지사항",
-      "saved": 80,
+      "saved": 81,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-kmusic-kmu1622609949:1592",
-          "title": "2027년 2월 졸업예정자에 대한 교원자격무시험검정 계획"
+          "postId": "knu-kmusic-kmu1622609949:1593",
+          "title": "2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 계획 안내 (교육대학원)"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/kmusic/sub.htm?nav_code=kmu1622609949"
@@ -202,22 +248,7 @@
       "id": "notice-ca78d3fd3c51",
       "name": "국어교육과 · 공지사항",
       "saved": 123,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:357",
-          "title": "2026 신입생 진로적성검사 미검사자 명단"
-        },
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-koredu-kor1622459695:364",
-          "title": "(~1.13.(수) 17시까지 제출) 2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 계획 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/koredu/sub.htm?nav_code=kor1622459695"
     },
     {
@@ -235,7 +266,15 @@
       "id": "notice-b7eb69e8405d",
       "name": "금속재료공학과 · 공지사항",
       "saved": 37,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-12-17",
+          "deadline": "2026-12-23",
+          "kind": "deadline",
+          "postId": "knu-material-mat1623632513:290",
+          "title": "[학과사무실][2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 신청 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/material/sub.htm?nav_code=mat1623632513"
     },
     {
@@ -243,8 +282,16 @@
       "collected": true,
       "id": "notice-74a3f719131b",
       "name": "기계공학부 · 학부 공지사항",
-      "saved": 135,
-      "today": [],
+      "saved": 136,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-me-me1623370438:7003",
+          "title": "2027학년도 해외명문대학 썸머스쿨 참가자 모집 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/me/sub.htm?nav_code=me1623370438"
     },
     {
@@ -279,8 +326,23 @@
       "collected": true,
       "id": "notice-e3a4a5455384",
       "name": "농업생명과학대학 · 공지사항",
-      "saved": 66,
-      "today": [],
+      "saved": 68,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-cals-cal1623200331:519",
+          "title": "26 12 21 (식품응용공학) 2026 교육부장관상(학업성적 최우수상) 수상"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-cals-cal1623200331:521",
+          "title": "26 12 21 (응용생명과학) 4단계 BK21사업 교육부장관 표창 수상"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/cals/sub.htm?nav_code=cal1623200331"
     },
     {
@@ -342,8 +404,23 @@
       "collected": true,
       "id": "notice-ddfc5b2ca163",
       "name": "로봇공학과 · 공지사항",
-      "saved": 223,
-      "today": [],
+      "saved": 225,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-robot-rob1623632307:944",
+          "title": "[안내] 대학원생을 위한 프로그램(간식배달 이벤트, 스트레칭 운동) 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-robot-rob1623632307:945",
+          "title": "[학적] 2027년 2월 졸업예정자의 학사학위취득 유예 선발 안내(2027.1.11.~1.22. 12:00)"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/robot/sub.htm?nav_code=rob1623632307"
     },
     {
@@ -360,8 +437,16 @@
       "collected": true,
       "id": "notice-956827a355a7",
       "name": "문헌정보학과 · 학부공지사항",
-      "saved": 55,
-      "today": [],
+      "saved": 56,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-lis-lis1622460108:1218",
+          "title": "2027 해외명문대학 썸머스쿨 파견학생 모집 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/lis/sub.htm?nav_code=lis1622460108"
     },
     {
@@ -369,14 +454,14 @@
       "collected": true,
       "id": "notice-ec96ad09ef78",
       "name": "물리교육과 · 공지사항",
-      "saved": 75,
+      "saved": 76,
       "today": [
         {
-          "date": "2026-12-18",
-          "deadline": "2027-01-05",
+          "date": "2026-12-21",
+          "deadline": null,
           "kind": "new",
-          "postId": "knu-physed-phy1623371316:5063",
-          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림"
+          "postId": "knu-physed-phy1623371316:5066",
+          "title": "대학원생을 위한 프로그램(간식배달 이벤트, 스트레칭 운동) 홍보"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/physed/sub.htm?nav_code=phy1623371316"
@@ -386,14 +471,21 @@
       "collected": true,
       "id": "notice-f4ac509b75c4",
       "name": "물리학과 · 공지사항",
-      "saved": 185,
+      "saved": 187,
       "today": [
         {
-          "date": "2026-12-18",
-          "deadline": "2026-12-31",
+          "date": "2026-12-21",
+          "deadline": null,
           "kind": "new",
-          "postId": "knu-physics-phy1645592197:4868",
-          "title": "2026학년도 연구중점학과 대학원생 장학금 신청 안내(12월31일(목) 오전 11시까지-기일엄수)"
+          "postId": "knu-physics-phy1645592197:4869",
+          "title": "2027학년도 해외명문대학 썸머스쿨 참가자 모집 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-physics-phy1645592197:4870",
+          "title": "2027학년도 대학 신입생 기초학력 진단평가 시행 안내(물리학과는 수학, 물리 2개 과목 입니다.)"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/physics/sub.htm?nav_code=phy1645592197"
@@ -467,15 +559,7 @@
       "id": "notice-7502f997e5e7",
       "name": "사회과학대학 자율학부 · 공지사항",
       "saved": 34,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-coss-cos1623199778:637",
-          "title": "2026년도 12월 안전점검 중점 사항 알림"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/coss/sub.htm?nav_code=cos1623199778"
     },
     {
@@ -483,8 +567,16 @@
       "collected": true,
       "id": "notice-bbfcc8756400",
       "name": "사회복지학부 · 학부 공지사항",
-      "saved": 135,
-      "today": [],
+      "saved": 136,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-knusw-knu1623026178:9099",
+          "title": "2027학년도 해외명문대학 썸머스쿨 참가자 모집 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/knusw/sub.htm?nav_code=knu1623026178"
     },
     {
@@ -493,29 +585,7 @@
       "id": "notice-1268b7a10e0b",
       "name": "사회학과 · 학부 공지사항",
       "saved": 93,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": "2027-01-07",
-          "kind": "new",
-          "postId": "knu-socio-soc1622181477:4067",
-          "title": "2027년 신입생 대상 지방 국립대학 전액 장학금 안내"
-        },
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-socio-soc1622181477:4065",
-          "title": "2027학년도 2학기 외국대학 파견 교환학생 모집 안내"
-        },
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-socio-soc1622181477:4066",
-          "title": "2027학년도 2학기 외국대학 파견 복수학위 프로그램 참가자 모집 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/socio/sub.htm?nav_code=soc1622181477"
     },
     {
@@ -550,28 +620,21 @@
       "collected": true,
       "id": "notice-b5e6a10e952e",
       "name": "생물학과 · 공지사항",
-      "saved": 133,
+      "saved": 135,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-bio-bio1616117151:2545",
-          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림"
+          "postId": "knu-bio-bio1616117151:2548",
+          "title": "2027 해외명문대학 썸머스쿨 파견학생 모집"
         },
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-bio-bio1616117151:2546",
-          "title": "2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 계획 안내"
-        },
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-bio-bio1616117151:2547",
-          "title": "2026학년도 2학기 학부 졸업논문 발표회 일정 변경 안내"
+          "postId": "knu-bio-bio1616117151:2549",
+          "title": "[글로컬대학사업] 2026학년도 2학기 G-KNU Scholarship 전일제 유지 확인 및 등록 요청"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/bio/sub.htm?nav_code=bio1616117151"
@@ -626,8 +689,44 @@
       "collected": true,
       "id": "notice-2487b99aea65",
       "name": "소프트웨어학과 · 공지사항",
-      "saved": 76,
-      "today": [],
+      "saved": 81,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-se-se1617170620:925",
+          "title": "2026학년도 2학기 강의평가 실시 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-se-se1617170620:926",
+          "title": "2026년 동계 및 2027년 1학기 현장실습 학생(수시)모집 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-se-se1617170620:927",
+          "title": "2027학년도 1학기 대학 재입학 선발 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-se-se1617170620:928",
+          "title": "2027년 2월 졸업예정자의 학사학위취득 유예 시행 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-se-se1617170620:929",
+          "title": "2027 해외명문대학 썸머스쿨 프로그램 홍보 포스터"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/se/sub.htm?nav_code=se1617170620"
     },
     {
@@ -645,15 +744,7 @@
       "id": "notice-472ae4378387",
       "name": "수학과 · 공지사항",
       "saved": 2890,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-math-mat1623029308:3531",
-          "title": "[학부-교직] 2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 신청 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/math/sub.htm?nav_code=mat1623029308"
     },
     {
@@ -796,14 +887,21 @@
       "collected": true,
       "id": "notice-16f98ec95fc6",
       "name": "심리학과 · 학부 공지사항",
-      "saved": 66,
+      "saved": 68,
       "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-psychology-psy1614066241:1686",
+          "title": "2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 신청 안내"
+        },
         {
           "date": "2026-12-18",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-psychology-psy1614066241:1682",
-          "title": "군입대 휴학원 수기접수 안내(2026.11.25(수)~12.31.(목))"
+          "postId": "knu-psychology-psy1614066241:1684",
+          "title": "2026년 심리학과 해외학자 초청 세미나 : AI시대의 심리학과 신경과학 연구(2회차) 안내"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/psychology/sub.htm?nav_code=psy1614066241"
@@ -814,15 +912,7 @@
       "id": "notice-97fffffebd44",
       "name": "아동학부 · 학부 공지사항",
       "saved": 67,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-knuchild-knu1623370362:1452",
-          "title": "2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 신청 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/knuchild/sub.htm?nav_code=knu1623370362"
     },
     {
@@ -839,8 +929,16 @@
       "collected": true,
       "id": "notice-06dffccf1c28",
       "name": "에너지공학부 · 학부 공지사항",
-      "saved": 76,
-      "today": [],
+      "saved": 77,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-soee-soe1622609908:1899",
+          "title": "｢국제교류과｣ 2027 해외 명문대학 썸머스쿨 프로그램 모집 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/soee/sub.htm?nav_code=soe1622609908"
     },
     {
@@ -866,8 +964,23 @@
       "collected": true,
       "id": "notice-9c2e2dbd2980",
       "name": "영어교육과 · 공지사항",
-      "saved": 470,
-      "today": [],
+      "saved": 477,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-enged-eng1622787290:560",
+          "title": "2027년 2월 교원자격증 취득예정자에 대한 마약·대마·향정신성의약품 중독여부 검사 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-enged-eng1622787290:561",
+          "title": "2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 계획 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/enged/sub.htm?nav_code=eng1622787290"
     },
     {
@@ -911,8 +1024,16 @@
       "collected": true,
       "id": "notice-a1540deb2a6f",
       "name": "윤리교육과 · 공지사항",
-      "saved": 46,
-      "today": [],
+      "saved": 47,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-ethedu-eth1622460163:2576",
+          "title": "2027학년도 대학 신입생 기초학력 진단평가 시행 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/ethedu/sub.htm?nav_code=eth1622460163"
     },
     {
@@ -938,14 +1059,14 @@
       "collected": true,
       "id": "notice-7dfeec322405",
       "name": "응용화학공학부 · 공지사항",
-      "saved": 106,
+      "saved": 107,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-knuce-knu1762850029:449",
-          "title": "신입생 진로적성검사 참여 독려"
+          "postId": "knu-knuce-knu1762850029:450",
+          "title": "2027학년도 해외명문대학 썸머스쿨 참가자 모집 안내"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/knuce/sub.htm?nav_code=knu1762850029"
@@ -964,8 +1085,23 @@
       "collected": true,
       "id": "notice-e1ec1bf0eb87",
       "name": "의생명융합공학과 · 공지사항",
-      "saved": 211,
-      "today": [],
+      "saved": 213,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-bcst2-bcs1611061294:944",
+          "title": "[안내] 대학원생을 위한 프로그램(간식배달 이벤트, 스트레칭 운동) 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-bcst2-bcs1611061294:945",
+          "title": "[학적] 2027년 2월 졸업예정자의 학사학위취득 유예 선발 안내(2027.1.11.~1.22.)"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/bcst2/sub.htm?nav_code=bcs1611061294"
     },
     {
@@ -973,8 +1109,23 @@
       "collected": true,
       "id": "notice-a363da417a07",
       "name": "의학과 · 공지",
-      "saved": 133,
-      "today": [],
+      "saved": 135,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": "2027-01-22",
+          "kind": "new",
+          "postId": "knu-med-notice001:26019",
+          "title": "의료원 연계 지역사회의학 현장실습 프로그램 및 참가신청 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-med-notice001:26018",
+          "title": "(대학원) 2026학년도 2학기 G-KNU Scholarship 전일제 유지 확인 및 등록 요청(~12. 31.)"
+        }
+      ],
       "url": "http://med.knu.ac.kr/pages/sub.htm?nav_code=knu1670583748"
     },
     {
@@ -982,14 +1133,14 @@
       "collected": true,
       "id": "notice-b34ee1a00417",
       "name": "인공지능시스템학과 · 공지사항",
-      "saved": 213,
+      "saved": 214,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-computer-sub6_1_a:29584",
-          "title": "[교직]2027년 2월 졸업예정자에 대한 교원자격무시험검정 계획 안내 (~1/13.17시까지)"
+          "postId": "knu-computer-sub6_1_a:29585",
+          "title": "[긴급] (아르바이트) 리사이틀 공연 지원 스태프 2명"
         }
       ],
       "url": "https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&lang=kor"
@@ -999,14 +1150,14 @@
       "collected": true,
       "id": "notice-ecd686f730b2",
       "name": "인문대학 · 공지사항",
-      "saved": 35,
+      "saved": 36,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-humanities-hum1623199741:2021",
-          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내"
+          "postId": "knu-humanities-hum1623199741:2022",
+          "title": "2026학년도 인문교양총서 독서감상문 공모전"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/humanities/sub.htm?nav_code=hum1623199741"
@@ -1034,8 +1185,23 @@
       "collected": true,
       "id": "notice-3c7bfc3da404",
       "name": "일어일문학과 · 공지사항",
-      "saved": 87,
-      "today": [],
+      "saved": 89,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-japan-jap1695016568:474",
+          "title": "[26학번 필독] 진로적성 검사 아직인 26학번은 가능한 12월말까지 검사 이수 要!!"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-japan-jap1695016568:475",
+          "title": "2027 해외명문대학 썸머스쿨 파견학생 모집(2027.2.10(수)-12(금) 신청!"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/japan/sub.htm?nav_code=jap1695016568"
     },
     {
@@ -1089,15 +1255,7 @@
       "id": "notice-d1802616c625",
       "name": "자율전공학부 · 공지사항",
       "saved": 107,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-udm-udm1623371432:1682",
-          "title": "[안내]2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/udm/sub.htm?nav_code=udm1623371432"
     },
     {
@@ -1114,14 +1272,28 @@
       "collected": true,
       "id": "notice-df44dd8507c1",
       "name": "전자공학부 · 공지사항",
-      "saved": 381,
+      "saved": 384,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-see-notice:105984",
-          "title": "2027년도 2월 졸업예정자에 대한 교원자격무시험검정 계획 안내"
+          "postId": "knu-see-notice:105989",
+          "title": "2027년 2월 졸업예정자 부전공(SW부전공 포함), 융합전공 교과목 구분 변경 신청 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-see-notice:105990",
+          "title": "전자공학 설계 팀 프로젝트 추가 개설로 참가자 모집"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-see-notice:105991",
+          "title": "[장재원교수님 추가접수]2027학년도 전자공학종합설계 신청안내(12.21~1.3) ★3,4학년★"
         }
       ],
       "url": "https://see.knu.ac.kr/content/board/notice.html"
@@ -1150,15 +1322,7 @@
       "id": "notice-8b2d3f025a39",
       "name": "정밀기계공학과 · 공지사항",
       "saved": 55,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-pmeatknu-pme1623030157:1560",
-          "title": "2027년도 (주)한주 신규직원 채용"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/pmeatknu/sub.htm?nav_code=pme1623030157"
     },
     {
@@ -1256,8 +1420,16 @@
       "collected": true,
       "id": "notice-d7e3a598e69c",
       "name": "철학과 · 학부 공지사항",
-      "saved": 58,
-      "today": [],
+      "saved": 59,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-philosophy-phi1623391659:4290",
+          "title": "[학사] 2027년 2월(2026학년도 전기) 졸업예정자에 대한 교원자격무시험검정 신청 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/philosophy/sub.htm?nav_code=phi1623391659"
     },
     {
@@ -1275,15 +1447,7 @@
       "id": "notice-afca571a7ef1",
       "name": "첨단기술융합대학 자율학부1 · 공지사항",
       "saved": 60,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-atcad-atc1753746498:153",
-          "title": "2026학년도 신입생 대상 진로적성검사(27.02.28(화)까지)"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/atcad/sub.htm?nav_code=atc1753746498"
     },
     {
@@ -1318,21 +1482,21 @@
       "collected": true,
       "id": "notice-7414782e7dbb",
       "name": "치의학과 · 공지사항",
-      "saved": 176,
+      "saved": 178,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-dent-k1news:4615",
-          "title": "2026학년도 동계방학 대구캠퍼스 생활관생 수시모집 안내"
+          "postId": "knu-dent-k1news:4618",
+          "title": "2027 해외명문대학 썸머스쿨 파견학생 모집 공고문"
         },
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-dent-k1news:4617",
-          "title": "겨울방학 특별대출(책수 확대) 이벤트 시행(안)"
+          "postId": "knu-dent-k1news:4619",
+          "title": "2026학년도 전기(2027년 2월) 대학 졸업사정 업무 처리 계획 참조"
         }
       ],
       "url": "https://dent.knu.ac.kr/sub/board.html?bid=k1news"
@@ -1342,14 +1506,14 @@
       "collected": true,
       "id": "notice-fefffa32e24c",
       "name": "컴퓨터학부 · 공지사항",
-      "saved": 213,
+      "saved": 214,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-computer-sub6_1_a:29584",
-          "title": "[교직]2027년 2월 졸업예정자에 대한 교원자격무시험검정 계획 안내 (~1/13.17시까지)"
+          "postId": "knu-computer-sub6_1_a:29585",
+          "title": "[긴급] (아르바이트) 리사이틀 공연 지원 스태프 2명"
         }
       ],
       "url": "https://computer.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&lang=kor"
@@ -1359,14 +1523,28 @@
       "collected": true,
       "id": "notice-ccc3a94a1fa5",
       "name": "토목공학과 · 공지사항",
-      "saved": 172,
+      "saved": 175,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-civil-civ1614066197:3238",
-          "title": "2027학년도 2학기 외국대학 파견 교환학생 모집 안내"
+          "postId": "knu-civil-civ1614066197:3239",
+          "title": "2027학년도 2학기 외국대학 파견 복수학위 프로그램 참가자 모집 안내"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-civil-civ1614066197:3240",
+          "title": "[진로취업과] 온라인 제휴서비스 활용 수기 공모"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-civil-civ1614066197:3241",
+          "title": "2027학년도 해외 명문대학 썸머스쿨 프로그램 참가자 모집 공고(2.10.~2.12.)"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/civil/sub.htm?nav_code=civ1614066197"
@@ -1394,14 +1572,14 @@
       "collected": true,
       "id": "notice-3d2a3e87207a",
       "name": "한문학과 · 학부 공지사항",
-      "saved": 181,
+      "saved": 182,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-hanmun-han1624361542:7551",
-          "title": "2026학년도 한문학과 동계 인턴십 프로그램 [대구간송미술관] 면접심사 대상자 공고"
+          "postId": "knu-hanmun-han1624361542:7552",
+          "title": "[국립대학육성사업]2026학년도 한문학과 동계 인턴십(대구간송미술관) 프로그램 추가 모집 안내(~12/22 18시까지)"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/hanmun/sub.htm?nav_code=han1624361542"
@@ -1412,15 +1590,7 @@
       "id": "notice-d13e4abb0470",
       "name": "해양학전공 · 공지사항",
       "saved": 65,
-      "today": [
-        {
-          "date": "2026-12-18",
-          "deadline": "2027-12-30",
-          "kind": "new",
-          "postId": "knu-ocean-oce1623632597:1610",
-          "title": "[2026학년도 국립대학육성사업] 대학원생 우수논문 장려금 지원 사업 시행 알림"
-        }
-      ],
+      "today": [],
       "url": "https://home.knu.ac.kr/HOME/ocean/sub.htm?nav_code=oce1623632597"
     },
     {
@@ -1428,8 +1598,16 @@
       "collected": true,
       "id": "notice-4a41e1328a3e",
       "name": "행정학부 · 공지사항",
-      "saved": 137,
-      "today": [],
+      "saved": 138,
+      "today": [
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-puad-pua1623029519:4142",
+          "title": "[학사] 2027학년도 해외명문대학 썸머스쿨 참가자 모집 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/puad/sub.htm?nav_code=pua1623029519"
     },
     {
@@ -1446,21 +1624,14 @@
       "collected": true,
       "id": "notice-ac0144f93d45",
       "name": "화학과 · 공지사항",
-      "saved": 233,
+      "saved": 234,
       "today": [
         {
-          "date": "2026-12-18",
-          "deadline": "2026-12-31",
-          "kind": "new",
-          "postId": "knu-chem-che1622521080:7261",
-          "title": "[2026학년도 국립대학육성사업] 대학원생, 박사후연수연구원 우수논문 장려금 지원 사업 시행 알림"
-        },
-        {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-chem-che1622521080:7262",
-          "title": "겨울방학 특별대출(책수 확대) 이벤트 안내"
+          "postId": "knu-chem-che1622521080:7263",
+          "title": "G-KNU Scholarship 전일제 유지 확인 및 등록 안내"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/chem/sub.htm?nav_code=che1622521080"
@@ -1489,7 +1660,15 @@
       "id": "notice-6fafb52e7377",
       "name": "환경생명화학전공 · 공지사항",
       "saved": 37,
-      "today": [],
+      "today": [
+        {
+          "date": "2026-12-10",
+          "deadline": "2026-12-23",
+          "kind": "deadline",
+          "postId": "knu-kac-kac1622609930:416",
+          "title": "[생물정보학 융합전공]융합전공 운영 활성화 사업 장학금 프로그램 운영계획"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/kac/sub.htm?nav_code=kac1622609930"
     },
     {
@@ -1515,28 +1694,14 @@
       "collected": true,
       "id": "notice-423ad5624dbc",
       "name": "국제처 · 공지사항(국제화 프로그램)",
-      "saved": 77,
+      "saved": 78,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-global-glo1729572883:19234",
-          "title": "2027 해외 명문대학 썸머스쿨 프로그램 참가자 모집 공고(2.10.~2.12.)"
-        },
-        {
-          "date": "2026-12-18",
-          "deadline": null,
-          "kind": "new",
-          "postId": "knu-global-glo1729572883:19235",
-          "title": "[KNU 다양성 현황 조사] 2026 KNU Diversity Survey | “Help Us Build a More Inclusive Campus!”"
-        },
-        {
-          "date": "2026-12-16",
-          "deadline": "2026-12-21",
-          "kind": "deadline",
-          "postId": "knu-global-glo1729572883:19228",
-          "title": "2027년 상반기 KOTRA 해외무역관 현장실습제 학생 모집(~12.21)"
+          "postId": "knu-global-glo1729572883:19237",
+          "title": "2027학년도 1학기 KNU 버디 프로그램 참가자 모집 공고(2027. 1. 11.~14.)"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/global/sub.htm?nav_code=glo1729572883"
@@ -1555,14 +1720,21 @@
       "collected": true,
       "id": "notice-d365c7a64837",
       "name": "진로취업과 · 게시판",
-      "saved": 63,
+      "saved": 65,
       "today": [
         {
-          "date": "2026-12-18",
+          "date": "2026-12-21",
           "deadline": null,
           "kind": "new",
-          "postId": "knu-knujob-knu1623817159:6286",
-          "title": "[진로취업과] 온라인 제휴서비스 활용 수기 공모"
+          "postId": "knu-knujob-knu1623817159:6287",
+          "title": "[진로취업과] 2026학년도 「2027 공공기관 채용정보 박람회 캠프」"
+        },
+        {
+          "date": "2026-12-21",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-knujob-knu1623817159:6288",
+          "title": "[진로취업과] 공공기관 채용 트렌드 특강"
         }
       ],
       "url": "https://home.knu.ac.kr/HOME/knujob/sub.htm?nav_code=knu1623817159"
@@ -1684,12 +1856,12 @@
           "hours": "11:15~13:30",
           "label": "중식",
           "menu": [
-            "백미밥",
-            "매생이홍합탕",
-            "김치제육볶음★",
-            "불닭들기름국수",
-            "알배기쌈&쌈장",
-            "깍두기"
+            "현미밥",
+            "두부김치국",
+            "매콤마늘돼지찜★",
+            "치즈계란찜",
+            "콩나물무침",
+            "동지팥죽/백김치"
           ],
           "price": 6000
         }
@@ -1897,11 +2069,11 @@
           "label": "중식",
           "menu": [
             "정식",
-            "기장밥/쌀밥",
-            "알탕",
-            "돼지고기두루치기★",
-            "미트볼데리야끼조림★",
-            "부추팽이겉절이",
+            "흑미밥/쌀밥",
+            "청양초된장찌개",
+            "닭불고기",
+            "감자고르케&케찹",
+            "새우살호박볶음",
             "직접담근김치",
             "온국수"
           ],
@@ -1913,11 +2085,11 @@
           "label": "석식",
           "menu": [
             "정식",
-            "흑미밥/쌀밥",
-            "다슬기국",
-            "양념치킨",
-            "찐만두&초간장★",
-            "오이송송이",
+            "기장밥/쌀밥",
+            "북어채해장국",
+            "돈육데리야끼강정★",
+            "두부구이양념조림",
+            "멸치마늘쫑볶음",
             "직접담근김치",
             "도시락김"
           ],
@@ -2095,12 +2267,13 @@
           "hours": null,
           "label": "중식",
           "menu": [
-            "흰밥",
-            "순살감자탕★",
-            "치즈간장찜닭",
-            "팟타이★",
-            "비빔만두★",
-            "포기김치"
+            "흑미밥",
+            "순두부김치국",
+            "고추장불고기★",
+            "고기산적볶음★",
+            "얼갈이무생채",
+            "동지팥죽",
+            "깍두기"
           ],
           "price": 6000
         }
@@ -2648,21 +2821,11 @@
           "hours": "11:00~13:30",
           "label": "중식",
           "menu": [
-            "마라탕",
-            "꿔바로우★",
+            "중국식계란볶음밥",
+            "해물짬뽕★",
             "흰밥",
-            "두부된장국",
-            "배추김치"
-          ],
-          "price": 6000
-        },
-        {
-          "head": 2,
-          "hours": null,
-          "label": "중식",
-          "menu": [
-            "게내장파스타",
-            "마늘빵"
+            "들깨미역국",
+            "깍두기"
           ],
           "price": 6500
         },
@@ -2671,9 +2834,18 @@
           "hours": null,
           "label": "중식",
           "menu": [
-            "불고기비빔밥★"
+            "돈꼬노미야끼★"
           ],
-          "price": 5000
+          "price": 6000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "육회비빔밥"
+          ],
+          "price": 6000
         },
         {
           "head": 1,
@@ -2753,10 +2925,10 @@
           "label": "석식",
           "menu": [
             "흰밥",
-            "해물순두부국",
-            "홍초불닭",
-            "미니돈까스★&브라운소스",
-            "멕시칸샐러드",
+            "부대찌개★",
+            "숯불제육불고기★",
+            "멸치견과류볶음",
+            "참나물도토리묵무침",
             "포기김치"
           ],
           "price": 6000
@@ -3282,13 +3454,10 @@
           "label": "조식",
           "menu": [
             "천원의 아침밥",
-            "흰밥",
-            "부대찌개★",
-            "고추장삼겹살볶음★",
-            "깐풍강정",
-            "김가루비빔면",
-            "안흥찐빵",
-            "깍두기"
+            "(大)나가사키짬뽕&",
+            "떡갈비볶음밥★",
+            "요구르트",
+            "배추김치"
           ],
           "price": 1000
         },
@@ -3297,10 +3466,10 @@
           "hours": "11:00~13:30",
           "label": "중식",
           "menu": [
-            "치킨유린기&",
-            "마파두부면★",
+            "필라프&",
+            "치킨스낵랩",
             "흰밥",
-            "사각어묵국",
+            "떡국",
             "배추김치"
           ],
           "price": 6000
@@ -3310,7 +3479,7 @@
           "hours": null,
           "label": "중식",
           "menu": [
-            "참치비빔밥"
+            "불고기비빔밥★"
           ],
           "price": 5000
         },
@@ -3397,45 +3566,53 @@
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=37"
     }
   ],
-  "checkedAt": "09:49",
+  "checkedAt": "02:48",
   "collection": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "failedBoards": [
       {
         "name": "전자공학부 인공지능전공 · 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/seeai/sub.htm?mode=view&mv_data=aWR4PTMzMSZzdGFydFBhZ2U9MTAmbGlzdE5vPTIzNiZ0YWJsZT1leF9iYnNfZGF0YV9zZWVhaSZuYXZfY29kZT1zZWUxNjY3MTgwNTgxJmNvZGU9VmVqTkxEUmtySG9nJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected))"
+          "요청 실패: https://home.knu.ac.kr/HOME/seeai/sub.htm?mode=view&mv_data=aWR4PTMzMSZzdGFydFBhZ2U9MTAmbGlzdE5vPTIzNiZ0YWJsZT1leF9iYnNfZGF0YV9zZWVhaSZuYXZfY29kZT1zZWUxNjY3MTgwNTgxJmNvZGU9VmVqTkxEUmtySG9nJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))"
         ],
         "source_board_id": "knu-seeai-see1667180581"
       },
       {
         "name": "토목공학과 · 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))"
+          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjgmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjI4JnRhYmxlPWV4X2Jic19kYXRhX2NpdmlsJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmY29kZT1jaXRtcXJLVFlpcWUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))",
+          "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjEmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjIxJnRhYmxlPWV4X2Jic19kYXRhX2NpdmlsJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmY29kZT1jaXRtcXJLVFlpcWUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected))"
         ],
         "source_board_id": "knu-civil-civ1614066197"
       },
       {
+        "name": "인공지능시스템학과 · 공지사항 / 컴퓨터학부 · 공지사항",
+        "reasons": [
+          "목록과 상세 내용이 달라 재확인이 필요합니다"
+        ],
+        "source_board_id": "knu-computer-sub6_1_a"
+      },
+      {
         "name": "중어중문학과 · 공지사항",
         "reasons": [
-          "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7ff4c448f850>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13714&page=2: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice&wr_id=13714&page=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7ff4c3402810>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13725: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice&wr_id=13725 (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7ff4c3401310>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7f65f05024d0>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13714&page=2: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice&wr_id=13714&page=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7f65ee479090>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13725: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice&wr_id=13725 (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7f65f0406090>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-chinese-notice"
       }
     ],
-    "lastCollectedAt": "2026-12-21T09:46:45+09:00",
+    "lastCollectedAt": "2026-12-22T02:48:46+09:00",
     "meals": {
-      "todayFailed": 1,
-      "todayNotCollected": 0,
-      "todaySuccess": 5,
+      "todayFailed": 0,
+      "todayNotCollected": 6,
+      "todaySuccess": 0,
       "total": 6
     },
     "physicalBoards": 140,
-    "todayFailed": 3,
+    "todayFailed": 4,
     "todayNotCollected": 0,
-    "todaySuccess": 137
+    "todaySuccess": 136
   },
   "departments": [
     {
@@ -5219,36 +5396,40 @@
       "text": "학사일정 종료 연도 미확인"
     },
     {
-      "source": "meal-86",
-      "text": "날짜 표만 있고 식단 표가 없습니다"
+      "source": "meals",
+      "text": "오늘 식단은 로컬에서 아직 수집하지 않았습니다"
     },
     {
       "source": "notice-450caf336106",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/seeai/sub.htm?mode=view&mv_data=aWR4PTMzMSZzdGFydFBhZ2U9MTAmbGlzdE5vPTIzNiZ0YWJsZT1leF9iYnNfZGF0YV9zZWVhaSZuYXZfY29kZT1zZWUxNjY3MTgwNTgxJmNvZGU9VmVqTkxEUmtySG9nJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: ('Connection broken: IncompleteRead(6136 bytes read, 4104 more expected)', IncompleteRead(6136 bytes read, 4104 more expected)) (https://home.knu.ac.kr/HOME/seeai/sub.htm?mode=view&mv_data=aWR4PTMzMSZzdGFydFBhZ2U9MTAmbGlzdE5vPTIzNiZ0YWJsZT1leF9iYnNfZGF0YV9zZWVhaSZuYXZfY29kZT1zZWUxNjY3MTgwNTgxJmNvZGU9VmVqTkxEUmtySG9nJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/seeai/sub.htm?mode=view&mv_data=aWR4PTMzMSZzdGFydFBhZ2U9MTAmbGlzdE5vPTIzNiZ0YWJsZT1leF9iYnNfZGF0YV9zZWVhaSZuYXZfY29kZT1zZWUxNjY3MTgwNTgxJmNvZGU9VmVqTkxEUmtySG9nJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/seeai/sub.htm?mode=view&mv_data=aWR4PTMzMSZzdGFydFBhZ2U9MTAmbGlzdE5vPTIzNiZ0YWJsZT1leF9iYnNfZGF0YV9zZWVhaSZuYXZfY29kZT1zZWUxNjY3MTgwNTgxJmNvZGU9VmVqTkxEUmtySG9nJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=)"
     },
     {
       "source": "notice-ccc3a94a1fa5",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI2MjgmdGFibGU9ZXhfYmJzX2RhdGFfY2l2aWwmbmF2X2NvZGU9Y2l2MTYxNDA2NjE5NyZjb2RlPWNpdG1xcktUWWlxZSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjgmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjI4JnRhYmxlPWV4X2Jic19kYXRhX2NpdmlsJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmY29kZT1jaXRtcXJLVFlpcWUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjgmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjI4JnRhYmxlPWV4X2Jic19kYXRhX2NpdmlsJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmY29kZT1jaXRtcXJLVFlpcWUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
+    },
+    {
+      "source": "notice-ccc3a94a1fa5",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjEmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjIxJnRhYmxlPWV4X2Jic19kYXRhX2NpdmlsJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmY29kZT1jaXRtcXJLVFlpcWUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: ('Connection broken: IncompleteRead(4088 bytes read, 6152 more expected)', IncompleteRead(4088 bytes read, 6152 more expected)) (https://home.knu.ac.kr/HOME/civil/sub.htm?mode=view&mv_data=aWR4PTMyMjEmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjIxJnRhYmxlPWV4X2Jic19kYXRhX2NpdmlsJm5hdl9jb2RlPWNpdjE2MTQwNjYxOTcmY29kZT1jaXRtcXJLVFlpcWUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
+    },
+    {
+      "source": "notice-b34ee1a00417",
+      "text": "목록과 상세 내용이 달라 재확인이 필요합니다 (https://aicollege.knu.ac.kr/bbs/board.php?bo_table=sub6_1_a&wr_id=29586)"
     },
     {
       "source": "notice-6b04da14aae1",
-      "text": "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7ff4c448f850>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)')) (https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice)"
+      "text": "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7f65f05024d0>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)')) (https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice)"
     },
     {
       "source": "notice-6b04da14aae1",
-      "text": "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13714&page=2: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice&wr_id=13714&page=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7ff4c3402810>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)')) (https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13714&page=2)"
+      "text": "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13714&page=2: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice&wr_id=13714&page=2 (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7f65ee479090>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)')) (https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13714&page=2)"
     },
     {
       "source": "notice-6b04da14aae1",
-      "text": "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13725: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice&wr_id=13725 (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7ff4c3401310>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)')) (https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13725)"
+      "text": "요청 실패: https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13725: HTTPSConnectionPool(host='chinese.knu.ac.kr', port=443): Max retries exceeded with url: /bbs/board.php?bo_table=notice&wr_id=13725 (Caused by ConnectTimeoutError(<HTTPSConnection(host='chinese.knu.ac.kr', port=443) at 0x7f65f0406090>, 'Connection to chinese.knu.ac.kr timed out. (connect timeout=10)')) (https://chinese.knu.ac.kr/bbs/board.php?bo_table=notice&wr_id=13725)"
     },
     {
       "source": "notice-ddb70636c525",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "knu-it-it1790050032:740: 본문을 온전히 읽지 못했습니다 (image-only)"
     },
     {
       "source": "notice-7537783c05b0",
@@ -5279,16 +5460,16 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-eaa2bcd13c4a",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
       "source": "notice-dc7fc6a93fe8",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
       "source": "notice-e3a4a5455384",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+      "text": "knu-cals-cal1623200331:519: 본문을 온전히 읽지 못했습니다 (image-only)"
+    },
+    {
+      "source": "notice-e3a4a5455384",
+      "text": "knu-cals-cal1623200331:521: 본문을 온전히 읽지 못했습니다 (image-only)"
     },
     {
       "source": "notice-12a353fc2eb8",
@@ -5307,6 +5488,10 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-7dbc635b2399",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
       "source": "notice-9b84b4adc47a",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -5316,10 +5501,6 @@
     },
     {
       "source": "notice-b1133d4c8b3b",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-9bcb92908bc9",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -5336,7 +5517,7 @@
     },
     {
       "source": "notice-2487b99aea65",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+      "text": "knu-se-se1617170620:929: 본문을 온전히 읽지 못했습니다 (image-only)"
     },
     {
       "source": "notice-4c132ad6150a",
@@ -5383,7 +5564,7 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-9c2e2dbd2980",
+      "source": "notice-1abc9573202c",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -5395,8 +5576,20 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-ad22d5b4a9e9",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
       "source": "notice-614324804939",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-3c7bfc3da404",
+      "text": "knu-japan-jap1695016568:474: 본문을 온전히 읽지 못했습니다 (image-only)"
+    },
+    {
+      "source": "notice-3c7bfc3da404",
+      "text": "knu-japan-jap1695016568:475: 본문을 온전히 읽지 못했습니다 (image-only)"
     },
     {
       "source": "notice-7bb331bb8b0f",
@@ -5411,11 +5604,11 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-8b2d3f025a39",
-      "text": "knu-pmeatknu-pme1623030157:1560: 본문을 온전히 읽지 못했습니다 (image-only)"
+      "source": "notice-1d6a78636180",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-1d6a78636180",
+      "source": "notice-c4b1c79994bd",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -5451,6 +5644,10 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-7414782e7dbb",
+      "text": "knu-dent-k1news:4618: 본문을 온전히 읽지 못했습니다 (image-only)"
+    },
+    {
       "source": "notice-f14e44ae5bb9",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -5459,12 +5656,12 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-b46aed7f6b0f",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+      "source": "notice-3d2a3e87207a",
+      "text": "knu-hanmun-han1624361542:7552: 본문을 온전히 읽지 못했습니다 (image-only)"
     },
     {
-      "source": "notice-ac0144f93d45",
-      "text": "knu-chem-che1622521080:7262: 본문을 온전히 읽지 못했습니다 (image-only)"
+      "source": "notice-b46aed7f6b0f",
+      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
       "source": "notice-093d2d29fb09",
@@ -5476,10 +5673,6 @@
     },
     {
       "source": "notice-459a4805de72",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-aibootcamp",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
@@ -5808,10 +6001,10 @@
     "status": "failed"
   },
   "weather": {
-    "max": 6.1,
-    "min": -1.9,
-    "rain": 92,
+    "max": 7.2,
+    "min": -1.3,
+    "rain": 0,
     "status": "ok",
-    "summary": "눈"
+    "summary": "흐림"
   }
 }
