@@ -1,0 +1,21 @@
+{
+  "app_file_sha256": {
+    "021f3bb1ac5b6a0c337c734beeb286c3279fb972d314875a2e3b28ed589519ef.mp3": "84c1266869d0853badeba794d4e7b5c6dcc4cc2bea5f9626f46339ebd7c7a765",
+    "86a3eee17c68afdf6d6a2bf3216f98acc948f193957c0aab0f185a661cf39848.mp3": "86a3eee17c68afdf6d6a2bf3216f98acc948f193957c0aab0f185a661cf39848",
+    "aca49a912cb9a8e0c94a9202bcf60ced0d71689496f90ab18fc9ae0247bd71a3.mp3": "aca49a912cb9a8e0c94a9202bcf60ced0d71689496f90ab18fc9ae0247bd71a3",
+    "d0939b5ea921c9578a872290bbcd457f653c09705e077d5be8d9ac152309725a.mp3": "d0939b5ea921c9578a872290bbcd457f653c09705e077d5be8d9ac152309725a",
+    "segments.json": "ec77705e8fdca7e8ba86d88ea07fc664a71cc0481142337c1a9da4d0511cade0"
+  },
+  "audio_failures": 0,
+  "bundle_sha256": "1d3b39f9d3ae3503982ad51c01b5ebe69e663794acbc4179cfc833d401dee15b",
+  "github_sha": "d28de5efbdb32e2964d5ab474e49829193698d64",
+  "gpu": "Tesla T4",
+  "input_date": "2026-12-23",
+  "input_sha256": "1bcc7d51f6932a9a5c81d5685fd46cb85d7f374a5399638b506b5945168dfe27",
+  "kernel_id": "muyahoyeol/knu-audio-briefing-51107132999-1-b1",
+  "kernel_version": 1,
+  "run_attempt": "1",
+  "run_id": "51107132999",
+  "skipped_notices": 0,
+  "verified": true
+}
