@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-23",
+  "asOf": "2026-12-24",
   "boards": [
     {
       "category": "academic",
@@ -42,8 +42,16 @@
       "collected": true,
       "id": "notice-56d213db968e",
       "name": "간호학과 · 공지사항",
-      "saved": 36,
-      "today": [],
+      "saved": 37,
+      "today": [
+        {
+          "date": "2026-12-22",
+          "deadline": "2027-01-06",
+          "kind": "new",
+          "postId": "knu-nurse-nur1624533185:5151",
+          "title": "[경북대학교] 2026학년도 강사 논문게재 및 예술활동 장려금 지급 신청 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185"
     },
     {
@@ -51,8 +59,23 @@
       "collected": true,
       "id": "notice-f5bf5684020e",
       "name": "간호학과 · 학부 공지사항",
-      "saved": 125,
-      "today": [],
+      "saved": 127,
+      "today": [
+        {
+          "date": "2026-12-23",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-nurse-nur1624533209:5155",
+          "title": "2027학년도 대학 신입생 기초학력 진단평가 시행 안내"
+        },
+        {
+          "date": "2026-12-23",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-nurse-nur1624533209:5156",
+          "title": "2027학년도 1학기 타대학 수학 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209"
     },
     {
@@ -96,8 +119,23 @@
       "collected": true,
       "id": "notice-a6afbe817dd2",
       "name": "경영학부 · 학부 공지사항",
-      "saved": 89,
-      "today": [],
+      "saved": 91,
+      "today": [
+        {
+          "date": "2026-12-23",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-kbiz-kbi1623370557:5949",
+          "title": "2027년 2월 졸업예정자의 학사학위취득 유예 신청 안내"
+        },
+        {
+          "date": "2026-12-23",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-kbiz-kbi1623370557:5950",
+          "title": "27. 2월 졸업대상자 중 교양 초과학점에 대한 교과구분 변경 신청 안내"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/kbiz/sub.htm?nav_code=kbi1623370557"
     },
     {
@@ -105,8 +143,30 @@
       "collected": true,
       "id": "notice-8860bb9a4bc5",
       "name": "경제통상학부 · 학부 공지사항",
-      "saved": 97,
-      "today": [],
+      "saved": 100,
+      "today": [
+        {
+          "date": "2026-12-23",
+          "deadline": "2026-12-29",
+          "kind": "new",
+          "postId": "knu-econ-eco1623370509:5242",
+          "title": "2027학년도 대구캠퍼스 학생 통학버스 운행 의견 조회"
+        },
+        {
+          "date": "2026-12-23",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-econ-eco1623370509:5241",
+          "title": "2027년 2월 졸업예정자의 학사학위취득 유예 신청 안내"
+        },
+        {
+          "date": "2026-12-22",
+          "deadline": null,
+          "kind": "new",
+          "postId": "knu-econ-eco1623370509:5238",
+          "title": "26학번 신입생 진로적성검사 안내 (기프티콘 추첨!)"
+        }
+      ],
       "url": "https://home.knu.ac.kr/HOME/econ/sub.htm?nav_code=eco1623370509"
     },
     {
@@ -1405,12 +1465,12 @@
           "hours": "11:15~13:30",
           "label": "중식",
           "menu": [
-            "보리밥",
-            "계란파개장",
-            "까망찜닭",
-            "메밀전병★",
-            "단호박견과류꿀찜",
-            "포기김치"
+            "크리스마스밥",
+            "토마토스프",
+            "닭살바베큐볶음",
+            "로제파스타★",
+            "망고샐러드",
+            "딸기머핀/깍두기"
           ],
           "price": 6000
         }
@@ -1618,11 +1678,11 @@
           "label": "중식",
           "menu": [
             "정식",
-            "기장밥/쌀밥",
-            "근대국",
-            "꿔바로우★",
-            "날치알계란찜",
-            "치커리유자차무침",
+            "흑미밥/쌀밥",
+            "부대찌개★",
+            "치킨너겟&허니머스타드소스",
+            "양념물어묵",
+            "모듬야채&키위드레싱",
             "직접담근김치",
             "온국수"
           ],
@@ -1634,12 +1694,11 @@
           "label": "석식",
           "menu": [
             "정식",
-            "흑미밥/쌀밥",
-            "수제비짬뽕국",
-            "홍초불닭",
-            "햄계란구이&케찹★",
-            "청양초미역줄기볶음",
-            "직접담근김치",
+            "기장밥/쌀밥",
+            "소고기무국",
+            "돈육스테이크소스볶음★",
+            "비빔파스타",
+            "시금치나물무침",
             "도시락김"
           ],
           "price": 6000
@@ -1816,12 +1875,11 @@
           "hours": null,
           "label": "중식",
           "menu": [
-            "현미밥",
-            "맑은콩나물국",
-            "돈육칠리바베큐",
-            "조림★",
-            "허니버터연근강정",
-            "들기름막국수",
+            "흰밥",
+            "닭개장",
+            "피자돈가스★",
+            "고추잡채★&화권",
+            "훈제오리냉채",
             "포기김치"
           ],
           "price": 6000
@@ -2370,20 +2428,10 @@
           "hours": "11:00~13:30",
           "label": "중식",
           "menu": [
-            "누룽지닭백숙",
+            "소세지오므라이스★",
             "흰밥",
-            "유부김치국",
-            "배추김치"
-          ],
-          "price": 6500
-        },
-        {
-          "head": 2,
-          "hours": null,
-          "label": "중식",
-          "menu": [
-            "불닭볶음밥",
-            "치즈떡볶이"
+            "콩나물국",
+            "깍두기"
           ],
           "price": 6000
         },
@@ -2392,7 +2440,16 @@
           "hours": null,
           "label": "중식",
           "menu": [
-            "닭가슴살비빔밥"
+            "나가사끼만두전골★"
+          ],
+          "price": 6000
+        },
+        {
+          "head": 1,
+          "hours": null,
+          "label": "중식",
+          "menu": [
+            "오삼비빔밥★"
           ],
           "price": 5000
         },
@@ -2474,11 +2531,11 @@
           "label": "석식",
           "menu": [
             "흰밥",
-            "소고기무국",
-            "오삼불고기★",
-            "깐풍기",
-            "두부김치",
-            "깍두기"
+            "유부주머니어묵국",
+            "해물볶음우동",
+            "생선까스&타르소스",
+            "치커리오이무침",
+            "포기김치"
           ],
           "price": 6000
         }
@@ -3004,11 +3061,10 @@
           "menu": [
             "천원의 아침밥",
             "흰밥",
-            "소고기무국",
-            "치즈봉추찜닭",
-            "삼색계란찜",
-            "쌀국수냉채",
-            "초코바",
+            "유부장국",
+            "소불고기마요",
+            "와플",
+            "요구르트",
             "배추김치"
           ],
           "price": 1000
@@ -3018,10 +3074,10 @@
           "hours": "11:00~13:30",
           "label": "중식",
           "menu": [
-            "소시지",
-            "오므라이스★",
+            "김치가츠동★&",
+            "핫도그",
             "흰밥",
-            "김치무국",
+            "두부된장국",
             "배추김치"
           ],
           "price": 6000
@@ -3031,9 +3087,9 @@
           "hours": null,
           "label": "중식",
           "menu": [
-            "오삼비빔밥★"
+            "닭불고기비빔밥"
           ],
-          "price": 5500
+          "price": 5000
         },
         {
           "head": 2,
@@ -3118,134 +3174,103 @@
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=37"
     }
   ],
-  "checkedAt": "01:16",
+  "checkedAt": "01:33",
   "collection": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "failedBoards": [
       {
         "name": "IT대학 · 게시판",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1623310437 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1aa1090>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1623310437 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec53f0890>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-it-it1623310437"
       },
       {
         "name": "IT대학 자율학부 · 학부 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1790050032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a3ec1750>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a3ec3cd0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1ba6510>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1bb1310>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1ba5f10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1790050032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec54f1a50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec54f3e10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec54ff850>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec77a6790>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-it-it1790050032"
       },
       {
-        "name": "가정교육과 · 학부 공지사항",
-        "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/homeedu/sub.htm?nav_code=hom1622521250 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1da9b50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
-        ],
-        "source_board_id": "knu-homeedu-hom1622521250"
-      },
-      {
-        "name": "간호학과 · 공지사항",
-        "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533185 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a22bec50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
-        ],
-        "source_board_id": "knu-nurse-nur1624533185"
-      },
-      {
         "name": "간호학과 · 학부 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533209 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a38bb1d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a20b1510>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a20cc6d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a38c84d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a20cda90>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMTAmc3RhcnRQYWdlPTEwJmxpc3RObz0yODA2JnRhYmxlPWV4X2Jic19kYXRhX251cnNlJm5hdl9jb2RlPW51cjE2MjQ1MzMyMDkmY29kZT1JS3ZHM1pxazNUeVMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMTAmc3RhcnRQYWdlPTEwJmxpc3RObz0yODA2JnRhYmxlPWV4X2Jic19kYXRhX251cnNlJm5hdl9jb2RlPW51cjE2MjQ1MzMyMDkmY29kZT1JS3ZHM1pxazNUeVMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec4d46950>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-nurse-nur1624533209"
       },
       {
         "name": "건설방재공학과 · 공지사항",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/disaster/sub.htm?nav_code=dis1616717237: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/disaster/sub.htm?nav_code=dis1616717237 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec6a69e90>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-disaster-dis1616717237"
       },
       {
         "name": "건축학부 · 학년별공지사항",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/arch/sub.htm?nav_code=arc1623110358: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/arch/sub.htm?nav_code=arc1623110358 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec717eed0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-arch-arc1623110358"
       },
       {
-        "name": "경상대학 · 공지사항",
-        "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
-        ],
-        "source_board_id": "knu-ceba-ceb1748499674"
-      },
-      {
-        "name": "경상대학 자율학부 · 공지사항",
-        "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
-        ],
-        "source_board_id": "knu-biz-biz1623200446"
-      },
-      {
-        "name": "경영학부 · 학부 공지사항",
-        "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
-        ],
-        "source_board_id": "knu-kbiz-kbi1623370557"
-      },
-      {
         "name": "경제통상학부 · 학부 공지사항",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMjQmc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjMmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMjQmc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjMmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0= (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7598650>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDQmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjYwJnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDQmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjYwJnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec759a9d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDMmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjU5JnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDMmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjU5JnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec5e4a910>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-econ-eco1623370509"
       },
       {
         "name": "고고인류학과 · 학부공지",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MzEmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ4JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected))",
+          "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5Mjcmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ3JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5Mjcmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ3JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7bfad90>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjQmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ2JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjQmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ2JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7bf8750>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjMmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjMmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec54f2790>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjEmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ0JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjEmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ0JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7155710>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ4NDUmc3RhcnRQYWdlPTUwJmxpc3RObz0xNDA1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ4NDUmc3RhcnRQYWdlPTUwJmxpc3RObz0xNDA1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7157710>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-aran-ara1623718660"
       },
       {
         "name": "고분자공학과 · 학사 공지사항",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/knupolymer/sub.htm?nav_code=knu1623888520: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/knupolymer/sub.htm?nav_code=knu1623888520 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec4af9f10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NDQmc3RhcnRQYWdlPTIwJmxpc3RObz01NTgmdGFibGU9ZXhfYmJzX2RhdGFfa251cG9seW1lciZuYXZfY29kZT1rbnUxNjIzODg4NTIwJmNvZGU9WldMYThlNVNFdW1hJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NDQmc3RhcnRQYWdlPTIwJmxpc3RObz01NTgmdGFibGU9ZXhfYmJzX2RhdGFfa251cG9seW1lciZuYXZfY29kZT1rbnUxNjIzODg4NTIwJmNvZGU9WldMYThlNVNFdW1hJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0= (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec715f890>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NzAmc3RhcnRQYWdlPTAmbGlzdE5vPTU3NSZ0YWJsZT1leF9iYnNfZGF0YV9rbnVwb2x5bWVyJm5hdl9jb2RlPWtudTE2MjM4ODg1MjAmY29kZT1aV0xhOGU1U0V1bWEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NzAmc3RhcnRQYWdlPTAmbGlzdE5vPTU3NSZ0YWJsZT1leF9iYnNfZGF0YV9rbnVwb2x5bWVyJm5hdl9jb2RlPWtudTE2MjM4ODg1MjAmY29kZT1aV0xhOGU1U0V1bWEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec715c4d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-knupolymer-knu1623888520"
       },
       {
         "name": "곤충생명과학과 · 공지사항",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/ento/sub.htm?nav_code=ent1625131133: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/ento/sub.htm?nav_code=ent1625131133 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec65d6550>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-ento-ent1625131133"
       },
       {
         "name": "공과대학 자율학부 · 공지사항",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/engineer/sub.htm?nav_code=eng1729076802: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/engineer/sub.htm?nav_code=eng1729076802 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec60f0490>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-engineer-eng1729076802"
       },
       {
         "name": "과학기술대학 · 공지사항",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/cst/sub.htm?nav_code=cst1614760898: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/cst/sub.htm?nav_code=cst1614760898 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7bfa2d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-cst-cst1614760898"
       },
       {
         "name": "관광학과 · 공지사항",
         "reasons": [
-          "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀"
+          "요청 실패: https://home.knu.ac.kr/HOME/tour/sub.htm?nav_code=tou1616116950: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/tour/sub.htm?nav_code=tou1616116950 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec6a69950>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-tour-tou1616116950"
       },
@@ -4111,7 +4136,7 @@
         "source_board_id": "knu-aibootcamp-notices"
       }
     ],
-    "lastCollectedAt": "2026-12-23T01:15:52+09:00",
+    "lastCollectedAt": "2026-12-24T01:32:58+09:00",
     "meals": {
       "todayFailed": 0,
       "todayNotCollected": 6,
@@ -4119,9 +4144,9 @@
       "total": 6
     },
     "physicalBoards": 140,
-    "todayFailed": 140,
+    "todayFailed": 135,
     "todayNotCollected": 0,
-    "todaySuccess": 0
+    "todaySuccess": 5
   },
   "departments": [
     {
@@ -5902,7 +5927,7 @@
   "issues": [
     {
       "source": "schedule",
-      "text": "요청 실패: https://www.knu.ac.kr/wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026: HTTPSConnectionPool(host='www.knu.ac.kr', port=443): Max retries exceeded with url: /wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.knu.ac.kr', port=443) at 0x7f75a4e1f690>, 'Connection to www.knu.ac.kr timed out. (connect timeout=10)'))"
+      "text": "요청 실패: https://www.knu.ac.kr/wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026: HTTPSConnectionPool(host='www.knu.ac.kr', port=443): Max retries exceeded with url: /wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.knu.ac.kr', port=443) at 0x7f6ec88dd050>, 'Connection to www.knu.ac.kr timed out. (connect timeout=10)'))"
     },
     {
       "source": "meals",
@@ -5910,103 +5935,99 @@
     },
     {
       "source": "notice-ddb70636c525",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1623310437 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1aa1090>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1623310437 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec53f0890>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1790050032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a3ec1750>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1790050032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec54f1a50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a3ec3cd0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec54f3e10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1ba6510>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec54ff850>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1bb1310>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1ba5f10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-7537783c05b0",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/homeedu/sub.htm?nav_code=hom1622521250 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a1da9b50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250)"
-    },
-    {
-      "source": "notice-56d213db968e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533185 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a22bec50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec77a6790>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533209 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a38bb1d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209)"
-    },
-    {
-      "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a20b1510>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a20cc6d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a38c84d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
-    },
-    {
-      "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f75a20cda90>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDUmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjEmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMTAmc3RhcnRQYWdlPTEwJmxpc3RObz0yODA2JnRhYmxlPWV4X2Jic19kYXRhX251cnNlJm5hdl9jb2RlPW51cjE2MjQ1MzMyMDkmY29kZT1JS3ZHM1pxazNUeVMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMTAmc3RhcnRQYWdlPTEwJmxpc3RObz0yODA2JnRhYmxlPWV4X2Jic19kYXRhX251cnNlJm5hdl9jb2RlPW51cjE2MjQ1MzMyMDkmY29kZT1JS3ZHM1pxazNUeVMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec4d46950>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMTAmc3RhcnRQYWdlPTEwJmxpc3RObz0yODA2JnRhYmxlPWV4X2Jic19kYXRhX251cnNlJm5hdl9jb2RlPW51cjE2MjQ1MzMyMDkmY29kZT1JS3ZHM1pxazNUeVMmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
     },
     {
       "source": "notice-fd04b6b6208e",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/disaster/sub.htm?nav_code=dis1616717237)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/disaster/sub.htm?nav_code=dis1616717237: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/disaster/sub.htm?nav_code=dis1616717237 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec6a69e90>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/disaster/sub.htm?nav_code=dis1616717237)"
     },
     {
       "source": "notice-0158c1288046",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/arch/sub.htm?nav_code=arc1623110358)"
-    },
-    {
-      "source": "notice-541aff0da509",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/CEBA/sub.htm?nav_code=CEB1748499674)"
-    },
-    {
-      "source": "notice-78e12cb6bc22",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/biz/sub.htm?nav_code=biz1623200446)"
-    },
-    {
-      "source": "notice-a6afbe817dd2",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/kbiz/sub.htm?nav_code=kbi1623370557)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/arch/sub.htm?nav_code=arc1623110358: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/arch/sub.htm?nav_code=arc1623110358 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec717eed0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/arch/sub.htm?nav_code=arc1623110358)"
     },
     {
       "source": "notice-8860bb9a4bc5",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/econ/sub.htm?nav_code=eco1623370509)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMjQmc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjMmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMjQmc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjMmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0= (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7598650>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMjQmc3RhcnRQYWdlPTAmbGlzdE5vPTI2NjMmdGFibGU9ZXhfYmJzX2RhdGFfZWNvbiZuYXZfY29kZT1lY28xNjIzMzcwNTA5JmNvZGU9WGNXUmx6dkN1emk1JnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=)"
+    },
+    {
+      "source": "notice-8860bb9a4bc5",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDQmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjYwJnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDQmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjYwJnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec759a9d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDQmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjYwJnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-8860bb9a4bc5",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDMmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjU5JnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDMmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjU5JnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec5e4a910>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/econ/sub.htm?mode=view&mv_data=aWR4PTUyMDMmc3RhcnRQYWdlPTEwJmxpc3RObz0yNjU5JnRhYmxlPWV4X2Jic19kYXRhX2Vjb24mbmF2X2NvZGU9ZWNvMTYyMzM3MDUwOSZjb2RlPVhjV1JsenZDdXppNSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-a267229666ef",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/aran/sub.htm?nav_code=ara1623718660)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MzEmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ4JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: ('Connection broken: IncompleteRead(8184 bytes read, 2056 more expected)', IncompleteRead(8184 bytes read, 2056 more expected)) (https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MzEmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ4JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-a267229666ef",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5Mjcmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ3JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5Mjcmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ3JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7bfad90>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5Mjcmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ3JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-a267229666ef",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjQmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ2JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjQmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ2JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7bf8750>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjQmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ2JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-a267229666ef",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjMmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjMmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec54f2790>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjMmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-a267229666ef",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjEmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ0JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjEmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ0JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7155710>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ5MjEmc3RhcnRQYWdlPTIwJmxpc3RObz0xNDQ0JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+    },
+    {
+      "source": "notice-a267229666ef",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ4NDUmc3RhcnRQYWdlPTUwJmxpc3RObz0xNDA1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ4NDUmc3RhcnRQYWdlPTUwJmxpc3RObz0xNDA1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7157710>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/aran/sub.htm?mode=view&mv_data=aWR4PTQ4NDUmc3RhcnRQYWdlPTUwJmxpc3RObz0xNDA1JnRhYmxlPWV4X2Jic19kYXRhX2FyYW4mbmF2X2NvZGU9YXJhMTYyMzcxODY2MCZjb2RlPXpqV3hFazJPcFpLSiZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-7ff56c3af3e0",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/knupolymer/sub.htm?nav_code=knu1623888520)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/knupolymer/sub.htm?nav_code=knu1623888520: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/knupolymer/sub.htm?nav_code=knu1623888520 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec4af9f10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/knupolymer/sub.htm?nav_code=knu1623888520)"
+    },
+    {
+      "source": "notice-7ff56c3af3e0",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NDQmc3RhcnRQYWdlPTIwJmxpc3RObz01NTgmdGFibGU9ZXhfYmJzX2RhdGFfa251cG9seW1lciZuYXZfY29kZT1rbnUxNjIzODg4NTIwJmNvZGU9WldMYThlNVNFdW1hJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NDQmc3RhcnRQYWdlPTIwJmxpc3RObz01NTgmdGFibGU9ZXhfYmJzX2RhdGFfa251cG9seW1lciZuYXZfY29kZT1rbnUxNjIzODg4NTIwJmNvZGU9WldMYThlNVNFdW1hJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0= (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec715f890>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NDQmc3RhcnRQYWdlPTIwJmxpc3RObz01NTgmdGFibGU9ZXhfYmJzX2RhdGFfa251cG9seW1lciZuYXZfY29kZT1rbnUxNjIzODg4NTIwJmNvZGU9WldMYThlNVNFdW1hJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=)"
+    },
+    {
+      "source": "notice-7ff56c3af3e0",
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NzAmc3RhcnRQYWdlPTAmbGlzdE5vPTU3NSZ0YWJsZT1leF9iYnNfZGF0YV9rbnVwb2x5bWVyJm5hdl9jb2RlPWtudTE2MjM4ODg1MjAmY29kZT1aV0xhOGU1U0V1bWEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NzAmc3RhcnRQYWdlPTAmbGlzdE5vPTU3NSZ0YWJsZT1leF9iYnNfZGF0YV9rbnVwb2x5bWVyJm5hdl9jb2RlPWtudTE2MjM4ODg1MjAmY29kZT1aV0xhOGU1U0V1bWEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec715c4d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/knupolymer/sub.htm?mode=view&mv_data=aWR4PTE3NzAmc3RhcnRQYWdlPTAmbGlzdE5vPTU3NSZ0YWJsZT1leF9iYnNfZGF0YV9rbnVwb2x5bWVyJm5hdl9jb2RlPWtudTE2MjM4ODg1MjAmY29kZT1aV0xhOGU1U0V1bWEmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
     },
     {
       "source": "notice-8d0ba20b8a78",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/ento/sub.htm?nav_code=ent1625131133)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/ento/sub.htm?nav_code=ent1625131133: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/ento/sub.htm?nav_code=ent1625131133 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec65d6550>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/ento/sub.htm?nav_code=ent1625131133)"
     },
     {
       "source": "notice-ab33c8b6f3d1",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/engineer/sub.htm?nav_code=eng1729076802)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/engineer/sub.htm?nav_code=eng1729076802: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/engineer/sub.htm?nav_code=eng1729076802 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec60f0490>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/engineer/sub.htm?nav_code=eng1729076802)"
     },
     {
       "source": "notice-cd772685aa0f",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/cst/sub.htm?nav_code=cst1614760898)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/cst/sub.htm?nav_code=cst1614760898: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/cst/sub.htm?nav_code=cst1614760898 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec7bfa2d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/cst/sub.htm?nav_code=cst1614760898)"
     },
     {
       "source": "notice-eaa2bcd13c4a",
-      "text": "FetchError: 앞선 게시판 5곳이 연달아 연결되지 않아 건너뜀 (https://home.knu.ac.kr/HOME/tour/sub.htm?nav_code=tou1616116950)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/tour/sub.htm?nav_code=tou1616116950: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/tour/sub.htm?nav_code=tou1616116950 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f6ec6a69950>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/tour/sub.htm?nav_code=tou1616116950)"
     },
     {
       "source": "notice-f3ba4290e5dd",
@@ -6509,24 +6530,8 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-04f9a84e582c",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
       "source": "notice-7537783c05b0",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-56d213db968e",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-f5bf5684020e",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-f5bf5684020e",
-      "text": "knu-nurse-nur1624533209:5145: 선정 후보의 오늘 상세 확인이 없어 제외했습니다"
     },
     {
       "source": "notice-fd04b6b6208e",
@@ -6537,16 +6542,8 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-a6afbe817dd2",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
       "source": "notice-8860bb9a4bc5",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-a267229666ef",
-      "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+      "text": "knu-econ-eco1623370509:5238: 본문을 온전히 읽지 못했습니다 (image-only)"
     },
     {
       "source": "notice-7ff56c3af3e0",
@@ -6583,10 +6580,6 @@
     {
       "source": "notice-b7eb69e8405d",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
-    },
-    {
-      "source": "notice-b7eb69e8405d",
-      "text": "knu-material-mat1623632513:290: 선정 후보의 오늘 상세 확인이 없어 제외했습니다"
     },
     {
       "source": "notice-74a3f719131b",
@@ -7053,10 +7046,6 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-6fafb52e7377",
-      "text": "knu-kac-kac1622609930:416: 선정 후보의 오늘 상세 확인이 없어 제외했습니다"
-    },
-    {
       "source": "notice-459a4805de72",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -7398,10 +7387,10 @@
     "status": "failed"
   },
   "weather": {
-    "max": 7.3,
-    "min": 1.0,
-    "rain": 0,
+    "max": 11.0,
+    "min": 2.8,
+    "rain": 14,
     "status": "ok",
-    "summary": "흐림"
+    "summary": "약한 이슬비"
   }
 }
