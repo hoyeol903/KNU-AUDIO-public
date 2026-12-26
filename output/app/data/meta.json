@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-26",
+  "asOf": "2026-12-27",
   "boards": [
     {
       "category": "academic",
@@ -1291,1582 +1291,110 @@
   ],
   "cafes": [
     {
-      "days": [
-        {
-          "date": "2026-12-21",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "백미밥",
-                "매생이홍합탕",
-                "김치제육볶음★",
-                "불닭들기름국수",
-                "알배기쌈&쌈장",
-                "깍두기"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-22",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "현미밥",
-                "두부김치국",
-                "매콤마늘돼지찜★",
-                "치즈계란찜",
-                "콩나물무침",
-                "동지팥죽/백김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-23",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "보리밥",
-                "계란파개장",
-                "까망찜닭",
-                "메밀전병★",
-                "단호박견과류꿀찜",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-24",
-          "groups": [
-            {
-              "head": 0,
-              "hours": "11:15~13:30",
-              "label": "중식",
-              "menu": [
-                "크리스마스밥",
-                "토마토스프",
-                "닭살바베큐볶음",
-                "로제파스타★",
-                "망고샐러드",
-                "딸기머핀/깍두기"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:15~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-25",
-          "groups": [
-            {
-              "head": 0,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "☆성탄절☆"
-              ],
-              "price": null
-            }
-          ],
-          "hours": null,
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-26",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-46",
-      "menuFrom": "2026-12-21",
+      "menuFrom": null,
       "name": "GP감꽃 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=46"
     },
     {
-      "days": [
-        {
-          "date": "2026-12-21",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "알탕",
-                "돼지고기두루치기★",
-                "미트볼데리야끼조림★",
-                "부추팽이겉절이",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "다슬기국",
-                "양념치킨",
-                "찐만두&초간장★",
-                "오이송송이",
-                "직접담근김치",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-22",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "청양초된장찌개",
-                "닭불고기",
-                "감자고르케&케찹",
-                "새우살호박볶음",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "북어채해장국",
-                "돈육데리야끼강정★",
-                "두부구이양념조림",
-                "멸치마늘쫑볶음",
-                "직접담근김치",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-23",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "근대국",
-                "꿔바로우★",
-                "날치알계란찜",
-                "치커리유자차무침",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "수제비짬뽕국",
-                "홍초불닭",
-                "햄계란구이&케찹★",
-                "청양초미역줄기볶음",
-                "직접담근김치",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-24",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:30~13:30",
-              "label": "중식",
-              "menu": [
-                "정식",
-                "흑미밥/쌀밥",
-                "부대찌개★",
-                "치킨너겟&허니머스타드소스",
-                "양념물어묵",
-                "모듬야채&키위드레싱",
-                "직접담근김치",
-                "온국수"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "정식",
-                "기장밥/쌀밥",
-                "소고기무국",
-                "돈육스테이크소스볶음★",
-                "비빔파스타",
-                "시금치나물무침",
-                "도시락김"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:30~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-25",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "성탄절"
-              ],
-              "price": null
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "석식",
-              "menu": [
-                "성탄절"
-              ],
-              "price": null
-            }
-          ],
-          "hours": null,
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-26",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-85",
-      "menuFrom": "2026-12-21",
+      "menuFrom": null,
       "name": "공학관 교직원 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=85"
     },
     {
-      "days": [
-        {
-          "date": "2026-12-21",
-          "groups": [],
-          "hours": null,
-          "status": "failed"
-        },
-        {
-          "date": "2026-12-22",
-          "groups": [],
-          "hours": null,
-          "status": "failed"
-        },
-        {
-          "date": "2026-12-23",
-          "groups": [],
-          "hours": null,
-          "status": "failed"
-        },
-        {
-          "date": "2026-12-24",
-          "groups": [],
-          "hours": null,
-          "status": "failed"
-        },
-        {
-          "date": "2026-12-25",
-          "groups": [],
-          "hours": null,
-          "status": "failed"
-        },
-        {
-          "date": "2026-12-26",
-          "groups": [],
-          "hours": null,
-          "status": "failed"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-86",
-      "menuFrom": "2026-12-21",
+      "menuFrom": null,
       "name": "공학관 학생 식당",
       "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=86"
     },
     {
-      "days": [
-        {
-          "date": "2026-12-21",
-          "groups": [
-            {
-              "head": 0,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "흰밥",
-                "순살감자탕★",
-                "치즈간장찜닭",
-                "팟타이★",
-                "비빔만두★",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": null,
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-22",
-          "groups": [
-            {
-              "head": 0,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "흑미밥",
-                "순두부김치국",
-                "고추장불고기★",
-                "고기산적볶음★",
-                "얼갈이무생채",
-                "동지팥죽",
-                "깍두기"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": null,
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-23",
-          "groups": [
-            {
-              "head": 0,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "현미밥",
-                "맑은콩나물국",
-                "돈육칠리바베큐",
-                "조림★",
-                "허니버터연근강정",
-                "들기름막국수",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": null,
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-24",
-          "groups": [
-            {
-              "head": 0,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "흰밥",
-                "닭개장",
-                "피자돈가스★",
-                "고추잡채★&화권",
-                "훈제오리냉채",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": null,
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-25",
-          "groups": [
-            {
-              "head": 0,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "크리스마스"
-              ],
-              "price": null
-            }
-          ],
-          "hours": null,
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-26",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-bokji",
-      "menuFrom": "2026-12-21",
+      "menuFrom": null,
       "name": "복지관 교직원 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=36"
     },
     {
-      "days": [
-        {
-          "date": "2026-12-21",
-          "groups": [
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "마라탕",
-                "꿔바로우★",
-                "흰밥",
-                "두부된장국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "게내장파스타",
-                "마늘빵"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "불고기비빔밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "해물순두부국",
-                "홍초불닭",
-                "미니돈까스★&브라운소스",
-                "멕시칸샐러드",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-22",
-          "groups": [
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "중국식계란볶음밥",
-                "해물짬뽕★",
-                "흰밥",
-                "들깨미역국",
-                "깍두기"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "돈꼬노미야끼★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "육회비빔밥"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "부대찌개★",
-                "숯불제육불고기★",
-                "멸치견과류볶음",
-                "참나물도토리묵무침",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-23",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "누룽지닭백숙",
-                "흰밥",
-                "유부김치국",
-                "배추김치"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "불닭볶음밥",
-                "치즈떡볶이"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "닭가슴살비빔밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "소고기무국",
-                "오삼불고기★",
-                "깐풍기",
-                "두부김치",
-                "깍두기"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-24",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "소세지오므라이스★",
-                "흰밥",
-                "콩나물국",
-                "깍두기"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "나가사끼만두전골★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "오삼비빔밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕치즈돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "13:00~17:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "우동밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "흰밥",
-                "유부주머니어묵국",
-                "해물볶음우동",
-                "생선까스&타르소스",
-                "치커리오이무침",
-                "포기김치"
-              ],
-              "price": 6000
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-25",
-          "groups": [
-            {
-              "head": 1,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "크리스마스"
-              ],
-              "price": null
-            },
-            {
-              "head": 0,
-              "hours": "17:00~19:00",
-              "label": "석식",
-              "menu": [
-                "크리스마스"
-              ],
-              "price": null
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-26",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-35",
-      "menuFrom": "2026-12-21",
+      "menuFrom": null,
       "name": "정보센터 식당",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=35"
     },
     {
-      "days": [
-        {
-          "date": "2026-12-21",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "흰밥",
-                "부대찌개★",
-                "고추장삼겹살볶음★",
-                "깐풍강정",
-                "김가루비빔면",
-                "안흥찐빵",
-                "깍두기"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "치킨유린기&",
-                "마파두부면★",
-                "흰밥",
-                "사각어묵국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "참치비빔밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:00",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-22",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "(大)나가사키짬뽕&",
-                "떡갈비볶음밥★",
-                "요구르트",
-                "배추김치"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "필라프&",
-                "치킨스낵랩",
-                "흰밥",
-                "떡국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "불고기비빔밥★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:00",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-23",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "흰밥",
-                "소고기무국",
-                "치즈봉추찜닭",
-                "삼색계란찜",
-                "쌀국수냉채",
-                "초코바",
-                "배추김치"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "소시지",
-                "오므라이스★",
-                "흰밥",
-                "김치무국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "오삼비빔밥★"
-              ],
-              "price": 5500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:00",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-24",
-          "groups": [
-            {
-              "head": 1,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "천원의 아침밥",
-                "흰밥",
-                "유부장국",
-                "소불고기마요",
-                "와플",
-                "요구르트",
-                "배추김치"
-              ],
-              "price": 1000
-            },
-            {
-              "head": 2,
-              "hours": "11:00~13:30",
-              "label": "중식",
-              "menu": [
-                "김치가츠동★&",
-                "핫도그",
-                "흰밥",
-                "두부된장국",
-                "배추김치"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "닭불고기비빔밥"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "수육국밥★"
-              ],
-              "price": 6500
-            },
-            {
-              "head": 2,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "더진국",
-                "순대수육국밥★"
-              ],
-              "price": 7000
-            },
-            {
-              "head": 1,
-              "hours": "11:00~15:00",
-              "label": "중식",
-              "menu": [
-                "순살돈가스★"
-              ],
-              "price": 4500
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "고구마돈가스★"
-              ],
-              "price": 5000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "치즈왕돈가스★"
-              ],
-              "price": 6000
-            },
-            {
-              "head": 1,
-              "hours": "9:00~11:00,13:00~15:00",
-              "label": "중식",
-              "menu": [
-                "라면"
-              ],
-              "price": 2800
-            }
-          ],
-          "hours": "11:00~13:30",
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-25",
-          "groups": [
-            {
-              "head": 0,
-              "hours": null,
-              "label": "조식",
-              "menu": [
-                "크리스마스"
-              ],
-              "price": null
-            },
-            {
-              "head": 0,
-              "hours": null,
-              "label": "중식",
-              "menu": [
-                "크리스마스"
-              ],
-              "price": null
-            }
-          ],
-          "hours": null,
-          "status": "ok"
-        },
-        {
-          "date": "2026-12-26",
-          "groups": [],
-          "hours": null,
-          "status": "empty"
-        }
-      ],
+      "days": [],
       "groups": [],
       "hours": null,
       "id": "meal-37",
-      "menuFrom": "2026-12-21",
+      "menuFrom": null,
       "name": "카페테리아 첨성",
-      "status": "empty",
+      "status": "failed",
       "url": "https://coop.knu.ac.kr/sub03/sub01_01.html?shop_sqno=37"
     }
   ],
   "checkedAt": "01:16",
   "collection": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "failedBoards": [
       {
         "name": "IT대학 · 게시판",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1623310437 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee6aafd0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1623310437 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47c00b7a50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-it-it1623310437"
       },
       {
         "name": "IT대학 자율학부 · 학부 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1790050032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80f0acdc50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80f0acff50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee7cf990>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee7ded10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee7cee90>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1790050032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47be8ca610>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47be8d8f10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47c0bd4610>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47c0bd6e10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47be8d9e10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-it-it1790050032"
       },
       {
         "name": "가정교육과 · 학부 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/homeedu/sub.htm?nav_code=hom1622521250 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee9ca010>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/homeedu/sub.htm?nav_code=hom1622521250 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47c10ce550>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-homeedu-hom1622521250"
       },
       {
         "name": "간호학과 · 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533185 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eeac5b10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0= (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eeadd190>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533185 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47befcb090>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0= (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47bebbd5d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-nurse-nur1624533185"
       },
       {
         "name": "간호학과 · 학부 공지사항",
         "reasons": [
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533209 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eecc5050>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eecc7e50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eecdbc10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
-          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eecf43d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
+          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533209 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47bedb8f50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47bedbb6d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47bedd3010>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))",
+          "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47beddd790>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)'))"
         ],
         "source_board_id": "knu-nurse-nur1624533209"
       },
@@ -3816,7 +2344,7 @@
         "source_board_id": "knu-aibootcamp-notices"
       }
     ],
-    "lastCollectedAt": "2026-12-26T01:15:31+09:00",
+    "lastCollectedAt": "2026-12-27T01:15:28+09:00",
     "meals": {
       "todayFailed": 0,
       "todayNotCollected": 6,
@@ -5607,7 +4135,7 @@
   "issues": [
     {
       "source": "schedule",
-      "text": "요청 실패: https://www.knu.ac.kr/wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026: HTTPSConnectionPool(host='www.knu.ac.kr', port=443): Max retries exceeded with url: /wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.knu.ac.kr', port=443) at 0x7f80f1a089d0>, 'Connection to www.knu.ac.kr timed out. (connect timeout=10)'))"
+      "text": "요청 실패: https://www.knu.ac.kr/wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026: HTTPSConnectionPool(host='www.knu.ac.kr', port=443): Max retries exceeded with url: /wbbs/wbbs/user/yearSchedule/index.action?menu_idx=43&vo.search_year=2026 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.knu.ac.kr', port=443) at 0x7f47c1b25850>, 'Connection to www.knu.ac.kr timed out. (connect timeout=10)'))"
     },
     {
       "source": "meals",
@@ -5615,55 +4143,55 @@
     },
     {
       "source": "notice-ddb70636c525",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1623310437 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee6aafd0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1623310437 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47c00b7a50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1623310437)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1790050032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80f0acdc50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?nav_code=it1790050032 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47be8ca610>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?nav_code=it1790050032)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80f0acff50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ== (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47be8d8f10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTcyOSZzdGFydFBhZ2U9MTAmbGlzdE5vPTE2MyZ0YWJsZT1leF9iYnNfZGF0YV9pdCZuYXZfY29kZT1pdDE3OTAwNTAwMzImY29kZT1LWjBjUjQ5TWZ2OEUmc2VhcmNoX2l0ZW09JnNlYXJjaF9vcmRlcj0mb3JkZXJfbGlzdD0mbGlzdF9zY2FsZT0mdmlld19sZXZlbD0mdmlld19jYXRlPSZ2aWV3X2NhdGUyPQ==)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee7cf990>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47c0bd4610>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczMCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY0JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee7ded10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47c0bd6e10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczNCZzdGFydFBhZ2U9MCZsaXN0Tm89MTY4JnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-04f9a84e582c",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee7cee90>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47be8d9e10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/it/sub.htm?mode=view&mv_data=aWR4PTczOCZzdGFydFBhZ2U9MCZsaXN0Tm89MTczJnRhYmxlPWV4X2Jic19kYXRhX2l0Jm5hdl9jb2RlPWl0MTc5MDA1MDAzMiZjb2RlPUtaMGNSNDlNZnY4RSZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-7537783c05b0",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/homeedu/sub.htm?nav_code=hom1622521250 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80ee9ca010>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/homeedu/sub.htm?nav_code=hom1622521250 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47c10ce550>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/homeedu/sub.htm?nav_code=hom1622521250)"
     },
     {
       "source": "notice-56d213db968e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533185 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eeac5b10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533185 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47befcb090>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533185)"
     },
     {
       "source": "notice-56d213db968e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0= (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eeadd190>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0= (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47bebbd5d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNTEmc3RhcnRQYWdlPTAmbGlzdE5vPTQ1MSZ0YWJsZT1leF9iYnNfZGF0YV9udXJzZSZuYXZfY29kZT1udXIxNjI0NTMzMTg1JmNvZGU9VkhUVkZRbFk0bHplJnNlYXJjaF9pdGVtPSZzZWFyY2hfb3JkZXI9Jm9yZGVyX2xpc3Q9Jmxpc3Rfc2NhbGU9JnZpZXdfbGV2ZWw9JnZpZXdfY2F0ZT0mdmlld19jYXRlMj0=)"
     },
     {
       "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533209 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eecc5050>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?nav_code=nur1624533209 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47bedb8f50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?nav_code=nur1624533209)"
     },
     {
       "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eecc7e50>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47bedbb6d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjMmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eecdbc10>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47bedd3010>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxMjgmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-f5bf5684020e",
-      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f80eecf43d0>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
+      "text": "요청 실패: https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9: HTTPSConnectionPool(host='home.knu.ac.kr', port=443): Max retries exceeded with url: /HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9 (Caused by ConnectTimeoutError(<HTTPSConnection(host='home.knu.ac.kr', port=443) at 0x7f47beddd790>, 'Connection to home.knu.ac.kr timed out. (connect timeout=10)')) (https://home.knu.ac.kr/HOME/nurse/sub.htm?mode=view&mv_data=aWR4PTUxNDAmc3RhcnRQYWdlPTAmbGlzdE5vPTI4MjMmdGFibGU9ZXhfYmJzX2RhdGFfbnVyc2UmbmF2X2NvZGU9bnVyMTYyNDUzMzIwOSZjb2RlPUlLdkczWnFrM1R5UyZzZWFyY2hfaXRlbT0mc2VhcmNoX29yZGVyPSZvcmRlcl9saXN0PSZsaXN0X3NjYWxlPSZ2aWV3X2xldmVsPSZ2aWV3X2NhdGU9JnZpZXdfY2F0ZTI9)"
     },
     {
       "source": "notice-fd04b6b6208e",
@@ -6246,10 +4774,6 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
-      "source": "notice-8860bb9a4bc5",
-      "text": "knu-econ-eco1623370509:5242: 선정 후보의 오늘 상세 확인이 없어 제외했습니다"
-    },
-    {
       "source": "notice-a267229666ef",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -6336,6 +4860,10 @@
     {
       "source": "notice-ddfc5b2ca163",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-ddfc5b2ca163",
+      "text": "knu-robot-rob1623632307:943: 선정 후보의 오늘 상세 확인이 없어 제외했습니다"
     },
     {
       "source": "notice-fe90b8f3beb7",
@@ -6450,6 +4978,10 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-f310e00db70c",
+      "text": "knu-mobility-mob1692863999:511: 선정 후보의 오늘 상세 확인이 없어 제외했습니다"
+    },
+    {
       "source": "notice-cc19e513d407",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -6550,6 +5082,10 @@
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
     {
+      "source": "notice-a1540deb2a6f",
+      "text": "knu-ethedu-eth1622460163:2574: 선정 후보의 오늘 상세 확인이 없어 제외했습니다"
+    },
+    {
       "source": "notice-74558916c320",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
     },
@@ -6568,6 +5104,10 @@
     {
       "source": "notice-e1ec1bf0eb87",
       "text": "오늘 확인한 상세 자료가 없습니다. 저장된 과거 자료는 선정하지 않았습니다"
+    },
+    {
+      "source": "notice-e1ec1bf0eb87",
+      "text": "knu-bcst2-bcs1611061294:943: 선정 후보의 오늘 상세 확인이 없어 제외했습니다"
     },
     {
       "source": "notice-a363da417a07",
@@ -7095,10 +5635,10 @@
     "status": "failed"
   },
   "weather": {
-    "max": -4.8,
-    "min": -10.7,
+    "max": 1.7,
+    "min": -9.7,
     "rain": 0,
     "status": "ok",
-    "summary": "맑음"
+    "summary": "부분적으로 흐림"
   }
 }
